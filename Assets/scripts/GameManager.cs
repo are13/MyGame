@@ -25,6 +25,7 @@ public class GameManager : MonoBehaviour
     public ContainerManager containerManager;
     public DragManager dragManager;
     public ItemEntityManager itemEntityManager;
+    public GameSaveManager gameSaveManager;
 
     public GameObject frozenUI;
 
@@ -32,6 +33,7 @@ public class GameManager : MonoBehaviour
     public Player player;
 
     public bool isFrozen;
+    public bool isTranforming = false;
 
     void Awake()
     {
@@ -71,13 +73,20 @@ public class GameManager : MonoBehaviour
     public void transformScene(String name)
     {
         
+        if (isTranforming)
+        {
+            return;
+        }
         StartCoroutine(FadeAndLoad(name));
+        // saveCurrentScene()
     }
 
-    private IEnumerator FadeAndLoad(String name)
+    private IEnumerator FadeAndLoad(string name)
     {
         
         yield return StartCoroutine(Fade(0f,1f));
+
+        gameSaveManager.saving(false);
 
         AsyncOperation loading = SceneManager.LoadSceneAsync(name);
 
@@ -90,6 +99,7 @@ public class GameManager : MonoBehaviour
         yield return null;
 
         yield return StartCoroutine(Fade(1f,0f));
+        isTranforming = false;
     }
 
     private IEnumerator Fade(float from,float to)
