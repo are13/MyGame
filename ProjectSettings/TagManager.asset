@@ -12,6 +12,7 @@ TagManager:
   - item
   - zoom
   - NPC
+  - Particle
   layers:
   - Default
   - TransparentFX
@@ -26,7 +27,7 @@ TagManager:
   - NPC
   - Trigger
   - camara
-  - 
+  - Particle
   - 
   - 
   - 

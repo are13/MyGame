@@ -1,0 +1,7709 @@
+fileFormatVersion: 2
+guid: 6a8d9cebd1c69d847bf79e9c94341080
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8170530485830898397
+    second: chest-open_0
+  - first:
+      213: -3955405179273215861
+    second: chest-open_1
+  - first:
+      213: -5520497526689848012
+    second: chest-open_2
+  - first:
+      213: -6501674303634450134
+    second: chest-open_3
+  - first:
+      213: -1615863585852495946
+    second: chest-open_4
+  - first:
+      213: -5522825112479550234
+    second: chest-open_5
+  - first:
+      213: -8818634120271702382
+    second: chest-open_6
+  - first:
+      213: 4296708009332074775
+    second: chest-open_7
+  - first:
+      213: 3779915328175841957
+    second: chest-open_8
+  - first:
+      213: 6024542788916349728
+    second: chest-open_9
+  - first:
+      213: -5609083567714742230
+    second: chest-open_10
+  - first:
+      213: -9162504113975860170
+    second: chest-open_11
+  - first:
+      213: 8823641789846126783
+    second: chest-open_12
+  - first:
+      213: -3960599003745297230
+    second: chest-open_13
+  - first:
+      213: 3888984610498969710
+    second: chest-open_14
+  - first:
+      213: -1570194155460226995
+    second: chest-open_15
+  - first:
+      213: -4888103480575046832
+    second: chest-open_16
+  - first:
+      213: -180301697218721543
+    second: chest-open_17
+  - first:
+      213: 681910204049444478
+    second: chest-open_18
+  - first:
+      213: -5715348782480463206
+    second: chest-open_19
+  - first:
+      213: -5386273849307087901
+    second: chest-open_20
+  - first:
+      213: 3370893888416746061
+    second: chest-open_21
+  - first:
+      213: -127719567619246365
+    second: chest-open_22
+  - first:
+      213: 8631679621648187223
+    second: chest-open_23
+  - first:
+      213: -6273261657534764536
+    second: chest-open_24
+  - first:
+      213: 414395298194146064
+    second: chest-open_25
+  - first:
+      213: 3684755620691746595
+    second: chest-open_26
+  - first:
+      213: -1711029985007225083
+    second: chest-open_27
+  - first:
+      213: -5318748508462767796
+    second: chest-open_28
+  - first:
+      213: 1660509751432508909
+    second: chest-open_29
+  - first:
+      213: 3628625767578602454
+    second: chest-open_30
+  - first:
+      213: -7282809604766287639
+    second: chest-open_31
+  - first:
+      213: 9096765806624909370
+    second: chest-open_32
+  - first:
+      213: 7389666300957761311
+    second: chest-open_33
+  - first:
+      213: 6380646509296476644
+    second: chest-open_34
+  - first:
+      213: 9096588631803712887
+    second: chest-open_35
+  - first:
+      213: 6856453543950714194
+    second: chest-open_36
+  - first:
+      213: -3354312535620341466
+    second: chest-open_37
+  - first:
+      213: -5705943289348563893
+    second: chest-open_38
+  - first:
+      213: 3527017841614294344
+    second: chest-open_39
+  - first:
+      213: -8853016826872499513
+    second: chest-open_40
+  - first:
+      213: 7904793867479687056
+    second: chest-open_41
+  - first:
+      213: 9100588502711359103
+    second: chest-open_42
+  - first:
+      213: 2796030819460887084
+    second: chest-open_43
+  - first:
+      213: 7175837724036029496
+    second: chest-open_44
+  - first:
+      213: 1995446615362766689
+    second: chest-open_45
+  - first:
+      213: -3039836638302456830
+    second: chest-open_46
+  - first:
+      213: -5643286264803073470
+    second: chest-open_47
+  - first:
+      213: -5863061260372490389
+    second: chest-open_48
+  - first:
+      213: -206303992190279587
+    second: chest-open_49
+  - first:
+      213: -6427346862441774726
+    second: chest-open_50
+  - first:
+      213: 3157495884900083739
+    second: chest-open_51
+  - first:
+      213: 2935892330955561493
+    second: chest-open_52
+  - first:
+      213: 2061477242079831925
+    second: chest-open_53
+  - first:
+      213: -7597922276819316589
+    second: chest-open_54
+  - first:
+      213: -1840474426218327519
+    second: chest-open_55
+  - first:
+      213: -486808971453888455
+    second: chest-open_56
+  - first:
+      213: -6409145631784725169
+    second: chest-open_57
+  - first:
+      213: 2316156541603400982
+    second: chest-open_58
+  - first:
+      213: 5910760825996415198
+    second: chest-open_59
+  - first:
+      213: 4904773655847413540
+    second: chest-open_60
+  - first:
+      213: 301109152948832133
+    second: chest-open_61
+  - first:
+      213: 8401179997187392370
+    second: chest-open_62
+  - first:
+      213: 3395126365505356849
+    second: chest-open_63
+  - first:
+      213: 8959171761211131129
+    second: chest-open_64
+  - first:
+      213: -4574922230664388049
+    second: chest-open_65
+  - first:
+      213: 3777270833537877073
+    second: chest-open_66
+  - first:
+      213: -5493043460117743295
+    second: chest-open_67
+  - first:
+      213: 6780239914757494409
+    second: chest-open_68
+  - first:
+      213: -4551471212570836817
+    second: chest-open_69
+  - first:
+      213: -5346879745559066166
+    second: chest-open_70
+  - first:
+      213: -7491861657848315518
+    second: chest-open_71
+  - first:
+      213: 1137916017054357660
+    second: chest-open_72
+  - first:
+      213: -2425853874185756345
+    second: chest-open_73
+  - first:
+      213: 376185402882810133
+    second: chest-open_74
+  - first:
+      213: -3064793653641916213
+    second: chest-open_75
+  - first:
+      213: -6558774657945041762
+    second: chest-open_76
+  - first:
+      213: -9011145644082627869
+    second: chest-open_77
+  - first:
+      213: -6703092933038010963
+    second: chest-open_78
+  - first:
+      213: 708389079026239251
+    second: chest-open_79
+  - first:
+      213: 8314455843822472787
+    second: chest-open_80
+  - first:
+      213: -3832614537831125393
+    second: chest-open_81
+  - first:
+      213: 9094382389219926984
+    second: chest-open_82
+  - first:
+      213: -5179905940574191733
+    second: chest-open_83
+  - first:
+      213: 4861361659724621196
+    second: chest-open_84
+  - first:
+      213: -125412720596682328
+    second: chest-open_85
+  - first:
+      213: -1712780431637298496
+    second: chest-open_86
+  - first:
+      213: 998139351318536155
+    second: chest-open_87
+  - first:
+      213: 6963521773896961734
+    second: chest-open_88
+  - first:
+      213: 140223742098628614
+    second: chest-open_89
+  - first:
+      213: -2645658474334943651
+    second: chest-open_90
+  - first:
+      213: -60669964417840934
+    second: chest-open_91
+  - first:
+      213: 5200431624606842170
+    second: chest-open_92
+  - first:
+      213: -1178069776323346485
+    second: chest-open_93
+  - first:
+      213: -3330074944960947346
+    second: chest-open_94
+  - first:
+      213: -761849196543444629
+    second: chest-open_95
+  - first:
+      213: -4840228114824875342
+    second: chest-open_96
+  - first:
+      213: 5857349711861888446
+    second: chest-open_97
+  - first:
+      213: 4506643119839791041
+    second: chest-open_98
+  - first:
+      213: -6190505545470078863
+    second: chest-open_99
+  - first:
+      213: 4736093286492424859
+    second: chest-open_100
+  - first:
+      213: -7137645641385373291
+    second: chest-open_101
+  - first:
+      213: -4718370909948955086
+    second: chest-open_102
+  - first:
+      213: 1045721039509515193
+    second: chest-open_103
+  - first:
+      213: -208665044665189092
+    second: chest-open_104
+  - first:
+      213: 4449592888112715416
+    second: chest-open_105
+  - first:
+      213: -3064323767994872552
+    second: chest-open_106
+  - first:
+      213: -3648811798650320671
+    second: chest-open_107
+  - first:
+      213: -3416577195958661281
+    second: chest-open_108
+  - first:
+      213: 9083350608402737900
+    second: chest-open_109
+  - first:
+      213: -2779613931408037193
+    second: chest-open_110
+  - first:
+      213: -2622940302173320357
+    second: chest-open_111
+  - first:
+      213: 7732987273503982503
+    second: chest-open_112
+  - first:
+      213: -6070059385711071110
+    second: chest-open_113
+  - first:
+      213: -1990698852158047165
+    second: chest-open_114
+  - first:
+      213: -1768475846926278670
+    second: chest-open_115
+  - first:
+      213: -189098067850422160
+    second: chest-open_116
+  - first:
+      213: 2554552833700698871
+    second: chest-open_117
+  - first:
+      213: -732157943061590305
+    second: chest-open_118
+  - first:
+      213: -1524175387279615362
+    second: chest-open_119
+  - first:
+      213: 2586505396141009690
+    second: chest-open_120
+  - first:
+      213: -7679554781415914935
+    second: chest-open_121
+  - first:
+      213: -8181722338676328819
+    second: chest-open_122
+  - first:
+      213: -4898224340756533929
+    second: chest-open_123
+  - first:
+      213: -2029258765802071198
+    second: chest-open_124
+  - first:
+      213: -4172260823401174501
+    second: chest-open_125
+  - first:
+      213: 3264782694139950092
+    second: chest-open_126
+  - first:
+      213: -615018856011685942
+    second: chest-open_127
+  - first:
+      213: -4051871983831868989
+    second: chest-open_128
+  - first:
+      213: 210967207796873766
+    second: chest-open_129
+  - first:
+      213: -3826290516381858046
+    second: chest-open_130
+  - first:
+      213: -814985014134510019
+    second: chest-open_131
+  - first:
+      213: 1881045883414153300
+    second: chest-open_132
+  - first:
+      213: -2460537584890993207
+    second: chest-open_133
+  - first:
+      213: 4827545522283123001
+    second: chest-open_134
+  - first:
+      213: 4575051889560998664
+    second: chest-open_135
+  - first:
+      213: 5555131058937823377
+    second: chest-open_136
+  - first:
+      213: -8740764044513004292
+    second: chest-open_137
+  - first:
+      213: -6612466037426717959
+    second: chest-open_138
+  - first:
+      213: 1099663553971972880
+    second: chest-open_139
+  - first:
+      213: 8879120358034046906
+    second: chest-open_140
+  - first:
+      213: 8793619235237979728
+    second: chest-open_141
+  - first:
+      213: 932851298653995185
+    second: chest-open_142
+  - first:
+      213: 7706829009917285938
+    second: chest-open_143
+  - first:
+      213: 2654374750645692860
+    second: chest-open_144
+  - first:
+      213: 6503457828237392773
+    second: chest-open_145
+  - first:
+      213: 8277083836370880709
+    second: chest-open_146
+  - first:
+      213: 3294672657294635092
+    second: chest-open_147
+  - first:
+      213: -3914656202355126831
+    second: chest-open_148
+  - first:
+      213: -6060529415573965804
+    second: chest-open_149
+  - first:
+      213: 474045387509146579
+    second: chest-open_150
+  - first:
+      213: 1470478548569360228
+    second: chest-open_151
+  - first:
+      213: 6528818004277856402
+    second: chest-open_152
+  - first:
+      213: 1390716792212879030
+    second: chest-open_153
+  - first:
+      213: 6644910844925530933
+    second: chest-open_154
+  - first:
+      213: -4587496928712204018
+    second: chest-open_155
+  - first:
+      213: -8700872758183226063
+    second: chest-open_156
+  - first:
+      213: -8071036030269843599
+    second: chest-open_157
+  - first:
+      213: -3981252859243885170
+    second: chest-open_158
+  - first:
+      213: 2180812652201999923
+    second: chest-open_159
+  - first:
+      213: 4355782303362592855
+    second: chest-open_160
+  - first:
+      213: -8937368162750651990
+    second: chest-open_161
+  - first:
+      213: -8184163856827749453
+    second: chest-open_162
+  - first:
+      213: -2235214464032428162
+    second: chest-open_163
+  - first:
+      213: 8494854025667468949
+    second: chest-open_164
+  - first:
+      213: -348695146314035296
+    second: chest-open_165
+  - first:
+      213: 3491666801780197358
+    second: chest-open_166
+  - first:
+      213: 4418995818310171599
+    second: chest-open_167
+  - first:
+      213: 4315482340789719281
+    second: chest-open_168
+  - first:
+      213: -2895229893291189801
+    second: chest-open_169
+  - first:
+      213: -7737693443325113260
+    second: chest-open_170
+  - first:
+      213: -6933466927241569002
+    second: chest-open_171
+  - first:
+      213: -5263251099598273232
+    second: chest-open_172
+  - first:
+      213: 3707514471976152043
+    second: chest-open_173
+  - first:
+      213: 2799592245913888807
+    second: chest-open_174
+  - first:
+      213: -5246421653878463855
+    second: chest-open_175
+  - first:
+      213: 7524825320787318515
+    second: chest-open_176
+  - first:
+      213: 2808467566215505212
+    second: chest-open_177
+  - first:
+      213: 4917972742583586826
+    second: chest-open_178
+  - first:
+      213: -8540760956625742065
+    second: chest-open_179
+  - first:
+      213: 4267070876704417305
+    second: chest-open_180
+  - first:
+      213: -63156419552504823
+    second: chest-open_181
+  - first:
+      213: -7250671689485380102
+    second: chest-open_182
+  - first:
+      213: -7339119158853200999
+    second: chest-open_183
+  - first:
+      213: -6768957827054771590
+    second: chest-open_184
+  - first:
+      213: 7877837621814964831
+    second: chest-open_185
+  - first:
+      213: -5113946704255975764
+    second: chest-open_186
+  - first:
+      213: 5412663536578546108
+    second: chest-open_187
+  - first:
+      213: 2122656715296854129
+    second: chest-open_188
+  - first:
+      213: -5897834240977397154
+    second: chest-open_189
+  - first:
+      213: -7163923360846038878
+    second: chest-open_190
+  - first:
+      213: -9009256790910381718
+    second: chest-open_191
+  - first:
+      213: -8495174953756110738
+    second: chest-open_192
+  - first:
+      213: -6914776451585693398
+    second: chest-open_193
+  - first:
+      213: 717176977380811297
+    second: chest-open_194
+  - first:
+      213: -8386821250764521968
+    second: chest-open_195
+  - first:
+      213: 8808837906121053712
+    second: chest-open_196
+  - first:
+      213: 3770997079505193018
+    second: chest-open_197
+  - first:
+      213: -8804796207091336649
+    second: chest-open_198
+  - first:
+      213: 7734759549233844551
+    second: chest-open_199
+  - first:
+      213: -12876583863655451
+    second: chest-open_200
+  - first:
+      213: 5579801022142980948
+    second: chest-open_201
+  - first:
+      213: -1569580114335739497
+    second: chest-open_202
+  - first:
+      213: -6245331226449144766
+    second: chest-open_203
+  - first:
+      213: 6879346275102417391
+    second: chest-open_204
+  - first:
+      213: 1939554387507494858
+    second: chest-open_205
+  - first:
+      213: 2746318783294373557
+    second: chest-open_206
+  - first:
+      213: 1576202969019334190
+    second: chest-open_207
+  - first:
+      213: -2344900467400638504
+    second: chest-open_208
+  - first:
+      213: 6023543768464503908
+    second: chest-open_209
+  - first:
+      213: -1667045411295853210
+    second: chest-open_210
+  - first:
+      213: -5897794515383614054
+    second: chest-open_211
+  - first:
+      213: 8122293596618138195
+    second: chest-open_212
+  - first:
+      213: 39412405362393741
+    second: chest-open_213
+  - first:
+      213: 4548142319503269048
+    second: chest-open_214
+  - first:
+      213: 799943217886084317
+    second: chest-open_215
+  - first:
+      213: 4115514770150112762
+    second: chest-open_216
+  - first:
+      213: -6452975546963687967
+    second: chest-open_217
+  - first:
+      213: -6745671575710904652
+    second: chest-open_218
+  - first:
+      213: -6827000982248303500
+    second: chest-open_219
+  - first:
+      213: 8167011835762690740
+    second: chest-open_220
+  - first:
+      213: 4973877397076089472
+    second: chest-open_221
+  - first:
+      213: 7006315213550048961
+    second: chest-open_222
+  - first:
+      213: -6418033951429324935
+    second: chest-open_223
+  - first:
+      213: 1542930857670850475
+    second: chest-open_224
+  - first:
+      213: 3245670675536723993
+    second: chest-open_225
+  - first:
+      213: -7438814404873887694
+    second: chest-open_226
+  - first:
+      213: 1293309699286897014
+    second: chest-open_227
+  - first:
+      213: 2231382427300164928
+    second: chest-open_228
+  - first:
+      213: -6315455792434479688
+    second: chest-open_229
+  - first:
+      213: -4693675381261673877
+    second: chest-open_230
+  - first:
+      213: 4753896624430443499
+    second: chest-open_231
+  - first:
+      213: 9141212177951826075
+    second: chest-open_232
+  - first:
+      213: -1284118179341376824
+    second: chest-open_233
+  - first:
+      213: -3118609056459174820
+    second: chest-open_234
+  - first:
+      213: -5441269881462562183
+    second: chest-open_235
+  - first:
+      213: -653384573738449504
+    second: chest-open_236
+  - first:
+      213: 5691765875652008001
+    second: chest-open_237
+  - first:
+      213: 1928359138368650244
+    second: chest-open_238
+  - first:
+      213: 284382566167707808
+    second: chest-open_239
+  - first:
+      213: -7769074822078561952
+    second: chest-open_240
+  - first:
+      213: -2978852561175206072
+    second: chest-open_241
+  - first:
+      213: -1018057046083589964
+    second: chest-open_242
+  - first:
+      213: -2979957821161553686
+    second: chest-open_243
+  - first:
+      213: -8882538145497033746
+    second: chest-open_244
+  - first:
+      213: 1663640090963198750
+    second: chest-open_245
+  - first:
+      213: 5501807679988011404
+    second: chest-open_246
+  - first:
+      213: 3154134145776556626
+    second: chest-open_247
+  - first:
+      213: 3120762659210733461
+    second: chest-open_248
+  - first:
+      213: -4935849440954040390
+    second: chest-open_249
+  - first:
+      213: -4971084807336049699
+    second: chest-open_250
+  - first:
+      213: 8455737467291986142
+    second: chest-open_251
+  - first:
+      213: 6197408682133902983
+    second: chest-open_252
+  - first:
+      213: -5971127077357968502
+    second: chest-open_253
+  - first:
+      213: 801514166122722403
+    second: chest-open_254
+  - first:
+      213: 5201191822416190221
+    second: chest-open_255
+  - first:
+      213: 47456308819462751
+    second: chest-open_256
+  - first:
+      213: -6001739106605251354
+    second: chest-open_257
+  - first:
+      213: -6259361564902891820
+    second: chest-open_258
+  - first:
+      213: -1007412806286727803
+    second: chest-open_259
+  - first:
+      213: 6182189228944896695
+    second: chest-open_260
+  - first:
+      213: -5264984396978055115
+    second: chest-open_261
+  - first:
+      213: 3769629062608728497
+    second: chest-open_262
+  - first:
+      213: 6694278040855496432
+    second: chest-open_263
+  - first:
+      213: -8209502645494396770
+    second: chest-open_264
+  - first:
+      213: -8920841715527225106
+    second: chest-open_265
+  - first:
+      213: 7887082167773491291
+    second: chest-open_266
+  - first:
+      213: -7166807772103098605
+    second: chest-open_267
+  - first:
+      213: -220951193099192697
+    second: chest-open_268
+  - first:
+      213: 7465119626881964863
+    second: chest-open_269
+  - first:
+      213: -9033580527811080256
+    second: chest-open_270
+  - first:
+      213: 1538670322601264183
+    second: chest-open_271
+  - first:
+      213: -7025388093371986962
+    second: chest-open_272
+  - first:
+      213: -1119265555478992652
+    second: chest-open_273
+  - first:
+      213: -5696913876024169296
+    second: chest-open_274
+  - first:
+      213: 1499851041852476101
+    second: chest-open_275
+  - first:
+      213: -7462076770616320653
+    second: chest-open_276
+  - first:
+      213: -4664395185506756284
+    second: chest-open_277
+  - first:
+      213: 9147610339166185736
+    second: chest-open_278
+  - first:
+      213: 1731194999811315828
+    second: chest-open_279
+  - first:
+      213: -2665203626810918093
+    second: chest-open_280
+  - first:
+      213: -6052818574613367329
+    second: chest-open_281
+  - first:
+      213: -5741310773556090273
+    second: chest-open_282
+  - first:
+      213: -4858655671649297388
+    second: chest-open_283
+  - first:
+      213: 3212115475014223579
+    second: chest-open_284
+  - first:
+      213: 7241427889110197119
+    second: chest-open_285
+  - first:
+      213: 2988360035919352443
+    second: chest-open_286
+  - first:
+      213: 2477149465680726745
+    second: chest-open_287
+  - first:
+      213: -6944114084459488398
+    second: chest-open_288
+  - first:
+      213: 1409215345293984738
+    second: chest-open_289
+  - first:
+      213: 4283620821768949449
+    second: chest-open_290
+  - first:
+      213: -2853512865634078101
+    second: chest-open_291
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chest-open_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1469
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd25372003e836170800000000000000
+      internalID: 8170530485830898397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_1
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1469
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b800ea232f39b19c0800000000000000
+      internalID: -3955405179273215861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1469
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435aa329fb04363b0800000000000000
+      internalID: -5520497526689848012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_3
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1469
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29559e0ba965c5a0800000000000000
+      internalID: -6501674303634450134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_4
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1469
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7e5cf31ac4399e0800000000000000
+      internalID: -1615863585852495946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_5
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1469
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4bc0642dbfa53b0800000000000000
+      internalID: -5522825112479550234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_6
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1469
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296d011adfaed9580800000000000000
+      internalID: -8818634120271702382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_7
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1469
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71960d76b29f0ab30800000000000000
+      internalID: 4296708009332074775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_8
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 1469
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2a9f0d6f4f47430800000000000000
+      internalID: 3779915328175841957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_9
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1469
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b00834fb97b9350800000000000000
+      internalID: 6024542788916349728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_10
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1355
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20d1ee96388822b0800000000000000
+      internalID: -5609083567714742230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_11
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1355
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e969ad0f38d080800000000000000
+      internalID: -9162504113975860170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_12
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1355
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0021d457fd37a70800000000000000
+      internalID: 8823641789846126783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_13
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1356
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcdef3b0302909c0800000000000000
+      internalID: -3960599003745297230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_14
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1356
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6080c506e278f530800000000000000
+      internalID: 3888984610498969710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_15
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1351
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40166f1cbc853ae0800000000000000
+      internalID: -1570194155460226995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_16
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1352
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b49fe58c7f92cb0800000000000000
+      internalID: -4888103480575046832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_17
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1353
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8c0e8cf807f7df0800000000000000
+      internalID: -180301697218721543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_18
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1353
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ec419b7b1a67900800000000000000
+      internalID: 681910204049444478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_19
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1353
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a6ac440900fa0b0800000000000000
+      internalID: -5715348782480463206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_20
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1238
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb3315c87c1045b0800000000000000
+      internalID: -5386273849307087901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_21
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1238
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a8d9ab122d7ce20800000000000000
+      internalID: 3370893888416746061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1237
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6303ddabf3a3ef0800000000000000
+      internalID: -127719567619246365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_23
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1236
+        width: 68
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f715f12e2e9c770800000000000000
+      internalID: 8631679621648187223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_24
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 1236
+        width: 70
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80aef8772c5e0f8a0800000000000000
+      internalID: -6273261657534764536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_25
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1232
+        width: 114
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0134471045a30c500800000000000000
+      internalID: 414395298194146064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_26
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1232
+        width: 112
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f947fd6b1e22330800000000000000
+      internalID: 3684755620691746595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_27
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1232
+        width: 108
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5073a974b433148e0800000000000000
+      internalID: -1711029985007225083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_28
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1232
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41207759620036b0800000000000000
+      internalID: -5318748508462767796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_29
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1232
+        width: 102
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5f43832d05b0710800000000000000
+      internalID: 1660509751432508909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_30
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1120
+        width: 98
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db0a5b09e77b5230800000000000000
+      internalID: 3628625767578602454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_31
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1120
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e83a1d10434eea90800000000000000
+      internalID: -7282809604766287639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_32
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1120
+        width: 92
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a382ccced443e3e70800000000000000
+      internalID: 9096765806624909370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_33
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1121
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f134d395e5d8660800000000000000
+      internalID: 7389666300957761311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_34
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1121
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1e3ffa13c9c8850800000000000000
+      internalID: 6380646509296476644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_35
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1121
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77554823a239d3e70800000000000000
+      internalID: 9096588631803712887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_36
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1122
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2558622db24072f50800000000000000
+      internalID: 6856453543950714194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_37
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1123
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621b5b055861371d0800000000000000
+      internalID: -3354312535620341466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_38
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 1123
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cdad94fca60d0b0800000000000000
+      internalID: -5705943289348563893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_39
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1124
+        width: 95
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d82ed3a0c72f030800000000000000
+      internalID: 3527017841614294344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_40
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1014
+        width: 102
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c275bbe914c32580800000000000000
+      internalID: -8853016826872499513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_41
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1032
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f10dd142873bd60800000000000000
+      internalID: 7904793867479687056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_42
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1014
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f765d17b609cb4e70800000000000000
+      internalID: 9100588502711359103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_43
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1014
+        width: 116
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22b20f573f7dc620800000000000000
+      internalID: 2796030819460887084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_44
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1017
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cd30b0462b59360800000000000000
+      internalID: 7175837724036029496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_45
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1014
+        width: 106
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16704f4df1041bb10800000000000000
+      internalID: 1995446615362766689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_46
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1019
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204b3c6eea450d5d0800000000000000
+      internalID: -3039836638302456830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_47
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1014
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426294aa050fa1b0800000000000000
+      internalID: -5643286264803073470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_48
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 1021
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67c427f8d832aea0800000000000000
+      internalID: -5863061260372490389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_49
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1014
+        width: 113
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e0c5bc9f032df0800000000000000
+      internalID: -206303992190279587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_50
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1022
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71cfe7051a7dc6a0800000000000000
+      internalID: -6427346862441774726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_51
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1014
+        width: 118
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b182a3737cda1db20800000000000000
+      internalID: 3157495884900083739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_52
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1021
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a566d15826eb820800000000000000
+      internalID: 2935892330955561493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_53
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1014
+        width: 121
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57768b621a6db9c10800000000000000
+      internalID: 2061477242079831925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_54
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 1022
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390582bd1f1ce8690800000000000000
+      internalID: -7597922276819316589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_55
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1014
+        width: 124
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122d017b2425576e0800000000000000
+      internalID: -1840474426218327519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_56
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1021
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9388407d1d18e39f0800000000000000
+      internalID: -486808971453888455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_57
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1014
+        width: 129
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4599b741042e07a0800000000000000
+      internalID: -6409145631784725169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_58
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 906
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dc7726a14a42020800000000000000
+      internalID: 2316156541603400982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_59
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 902
+        width: 132
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed09fc997ad370250800000000000000
+      internalID: 5910760825996415198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_60
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 905
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427aa7447a1411440800000000000000
+      internalID: 4904773655847413540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_61
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 902
+        width: 134
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5874224ed21cd2400800000000000000
+      internalID: 301109152948832133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_62
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 905
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273c87232bcf69470800000000000000
+      internalID: 8401179997187392370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_63
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 902
+        width: 136
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1348287f079ed1f20800000000000000
+      internalID: 3395126365505356849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_64
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 905
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f443b4cf3f555c70800000000000000
+      internalID: 8959171761211131129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_65
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 902
+        width: 139
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22263e587c9280c0800000000000000
+      internalID: -4574922230664388049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_66
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 903
+        width: 157
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154087d6fcf8b6430800000000000000
+      internalID: 3777270833537877073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_67
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 903
+        width: 158
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14936ef831ac4c3b0800000000000000
+      internalID: -5493043460117743295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_68
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 903
+        width: 158
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9869b0b7740481e50800000000000000
+      internalID: 6780239914757494409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_69
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 903
+        width: 159
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa08c410c0de5d0c0800000000000000
+      internalID: -4551471212570836817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_70
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 903
+        width: 159
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9883d43311cc5b0800000000000000
+      internalID: -5346879745559066166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_71
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 903
+        width: 159
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2810599048f870890800000000000000
+      internalID: -7491861657848315518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_72
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 791
+        width: 159
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9890cca690bacf00800000000000000
+      internalID: 1137916017054357660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_73
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 791
+        width: 159
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741272011c2a55ed0800000000000000
+      internalID: -2425853874185756345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_74
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 791
+        width: 159
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511648c71aa783500800000000000000
+      internalID: 376185402882810133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_75
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 790
+        width: 159
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc05dc4f86aa775d0800000000000000
+      internalID: -3064793653641916213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_76
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 790
+        width: 159
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e940a5fc23d8af4a0800000000000000
+      internalID: -6558774657945041762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_77
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 790
+        width: 161
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea7521a7caf1f280800000000000000
+      internalID: -9011145644082627869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_78
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 790
+        width: 159
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad86dded74d9f2a0800000000000000
+      internalID: -6703092933038010963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_79
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 790
+        width: 159
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317002a3d14b4d900800000000000000
+      internalID: 708389079026239251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_80
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 790
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e85bfb981e26370800000000000000
+      internalID: 8314455843822472787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_81
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 790
+        width: 159
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ee3974261dfcac0800000000000000
+      internalID: -3832614537831125393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_82
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 678
+        width: 159
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3a501599cb53e70800000000000000
+      internalID: 9094382389219926984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_83
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 678
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fb32acdf64d18b0800000000000000
+      internalID: -5179905940574191733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_84
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 679
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85e6944ca6077340800000000000000
+      internalID: 4861361659724621196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_85
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 679
+        width: 159
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9f48a8bc1724ef0800000000000000
+      internalID: -125412720596682328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_86
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 679
+        width: 159
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2c40aa54bfa38e0800000000000000
+      internalID: -1712780431637298496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_87
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 680
+        width: 159
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf1eaf937a1add00800000000000000
+      internalID: 998139351318536155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_88
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 680
+        width: 159
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce83d6b82663a060800000000000000
+      internalID: 6963521773896961734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_89
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 680
+        width: 159
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6006dd020cc22f100800000000000000
+      internalID: 140223742098628614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_90
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 681
+        width: 159
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56834882abb84bd0800000000000000
+      internalID: -2645658474334943651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_91
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 681
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8c6522df4782ff0800000000000000
+      internalID: -60669964417840934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_92
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 569
+        width: 159
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3df56f6205ab2840800000000000000
+      internalID: 5200431624606842170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_93
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 569
+        width: 164
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf7f95b7c7a6afe0800000000000000
+      internalID: -1178069776323346485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_94
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 568
+        width: 172
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b9c262b7239c1d0800000000000000
+      internalID: -3330074944960947346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_95
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 568
+        width: 171
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b697c93313e5d65f0800000000000000
+      internalID: -761849196543444629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_96
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 568
+        width: 168
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b231089c2e04dcb0800000000000000
+      internalID: -4840228114824875342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_97
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 618
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5b3c4878c794150800000000000000
+      internalID: 5857349711861888446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_98
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 568
+        width: 154
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7428f4a00da8e30800000000000000
+      internalID: 4506643119839791041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_99
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 623
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1709b2e4108e61aa0800000000000000
+      internalID: -6190505545470078863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_100
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a4e7c40cbf9b140800000000000000
+      internalID: 4736093286492424859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_101
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 569
+        width: 166
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5911c942b1df1fc90800000000000000
+      internalID: -7137645641385373291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_102
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 569
+        width: 164
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236b4f908aaf48eb0800000000000000
+      internalID: -4718370909948955086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_103
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 569
+        width: 162
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbed16beb5238e00800000000000000
+      internalID: 1045721039509515193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_104
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 583
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1db0b75f3caa1df0800000000000000
+      internalID: -208665044665189092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_105
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 588
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8961013282120cd30800000000000000
+      internalID: 4449592888112715416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_106
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 583
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d01ebb4c55975d0800000000000000
+      internalID: -3064323767994872552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_107
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 589
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e881395001dc5dc0800000000000000
+      internalID: -3648811798650320671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_108
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 568
+        width: 151
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f0f2f5421e590d0800000000000000
+      internalID: -3416577195958661281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_109
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 513
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea6c20b04b8e0e70800000000000000
+      internalID: 9083350608402737900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_110
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 491
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba62bd3bd3dc69d0800000000000000
+      internalID: -2779613931408037193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_111
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 492
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b47ed21b1799bd0800000000000000
+      internalID: -2622940302173320357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_112
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 493
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a342d144f6115b60800000000000000
+      internalID: 7732987273503982503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_113
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 494
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a707a253621d2cba0800000000000000
+      internalID: -6070059385711071110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_114
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 504
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c775ee0fd9f54e0800000000000000
+      internalID: -1990698852158047165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_115
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 494
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffd916469c1577e0800000000000000
+      internalID: -1768475846926278670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_116
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 505
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07810162f40306df0800000000000000
+      internalID: -189098067850422160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_117
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 495
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa92b48448937320800000000000000
+      internalID: 2554552833700698871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_118
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 496
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde455cda3ad6d5f0800000000000000
+      internalID: -732157943061590305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_119
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 457
+        width: 148
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a1ec98f8a09dae0800000000000000
+      internalID: -1524175387279615362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_120
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 457
+        width: 141
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bad9234fc15e320800000000000000
+      internalID: 2586505396141009690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_121
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 457
+        width: 88
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9424d844d9dbc6590800000000000000
+      internalID: -7679554781415914935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_122
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 457
+        width: 136
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86b150b1eea47e80800000000000000
+      internalID: -8181722338676328819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_123
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 492
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75de80bf9e2060cb0800000000000000
+      internalID: -4898224340756533929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_124
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 488
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b150b67ef96d3e0800000000000000
+      internalID: -2029258765802071198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_125
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 457
+        width: 122
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ae4eef2e62916c0800000000000000
+      internalID: -4172260823401174501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_126
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 493
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04fd011096de4d20800000000000000
+      internalID: 3264782694139950092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_127
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 490
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf9145eb930777f0800000000000000
+      internalID: -615018856011685942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_128
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 491
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9185006ebd4c7c0800000000000000
+      internalID: -4051871983831868989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_129
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 494
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a1df7ce818de200800000000000000
+      internalID: 210967207796873766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_130
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 491
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2070d934c0946eac0800000000000000
+      internalID: -3826290516381858046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_131
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 492
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eee37927790b4f0800000000000000
+      internalID: -814985014134510019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_132
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 494
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4588c17c341da1a10800000000000000
+      internalID: 1881045883414153300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_133
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 457
+        width: 114
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c523106a1a6addd0800000000000000
+      internalID: -2460537584890993207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_134
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 493
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93196b83313eef240800000000000000
+      internalID: 4827545522283123001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_135
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 495
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80353423479dd7f30800000000000000
+      internalID: 4575051889560998664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_136
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 493
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1908ab8044ac71d40800000000000000
+      internalID: 5555131058937823377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_137
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 456
+        width: 83
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4bb4d796192b680800000000000000
+      internalID: -8740764044513004292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_138
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 494
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa78dd5c2dcb34a0800000000000000
+      internalID: -6612466037426717959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_139
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 458
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b61f21d2ac24f00800000000000000
+      internalID: 1099663553971972880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_140
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 482
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abffe8a0ce8f83b70800000000000000
+      internalID: 8879120358034046906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_141
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 457
+        width: 121
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056e6669a16390a70800000000000000
+      internalID: 8793619235237979728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_142
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 457
+        width: 120
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0888c405722fc00800000000000000
+      internalID: 932851298653995185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_143
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 484
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2369bc8e62824fa60800000000000000
+      internalID: 7706829009917285938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_144
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 485
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9a001b5cb36d420800000000000000
+      internalID: 2654374750645692860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_145
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 471
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bb2df107ce04a50800000000000000
+      internalID: 6503457828237392773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_146
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 456
+        width: 103
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8830335eb1ed270800000000000000
+      internalID: 8277083836370880709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_147
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 487
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4503d3d635709bd20800000000000000
+      internalID: 3294672657294635092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_148
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 478
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddc7d8bce85ca9c0800000000000000
+      internalID: -3914656202355126831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_149
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 479
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41478e94b9ca4eba0800000000000000
+      internalID: -6060529415573965804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_150
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 488
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d325e1b4c5249600800000000000000
+      internalID: 474045387509146579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_151
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 471
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4670f41f270386410800000000000000
+      internalID: 1470478548569360228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_152
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 471
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298082c32650b9a50800000000000000
+      internalID: 6528818004277856402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_153
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 471
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6f40fdd81dc4310800000000000000
+      internalID: 1390716792212879030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_154
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 471
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5335deb0537773c50800000000000000
+      internalID: 6644910844925530933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_155
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 462
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01e9e359dfe550c0800000000000000
+      internalID: -4587496928712204018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_156
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 474
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1359d9c535a404780800000000000000
+      internalID: -8700872758183226063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_157
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 474
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177136e1e7bedff80800000000000000
+      internalID: -8071036030269843599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_158
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 474
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d82cb3e9fbfb8c0800000000000000
+      internalID: -3981252859243885170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_159
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 463
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e7d208d8dc34e10800000000000000
+      internalID: 2180812652201999923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_160
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 475
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7503cde4de8d27c30800000000000000
+      internalID: 4355782303362592855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_161
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 468
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1ac58120718f380800000000000000
+      internalID: -8937368162750651990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_162
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 467
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbe03275520c6e80800000000000000
+      internalID: -8184163856827749453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_163
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 468
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f2882a94ceaf0e0800000000000000
+      internalID: -2235214464032428162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_164
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 463
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ed4ba8ab8c3e570800000000000000
+      internalID: 8494854025667468949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_165
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 463
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af8c05ac9f292bf0800000000000000
+      internalID: -348695146314035296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_166
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 463
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee70222e474e47030800000000000000
+      internalID: 3491666801780197358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_167
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 462
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb705ea84d635d30800000000000000
+      internalID: 4418995818310171599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_168
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 463
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f01e35135ca3eb30800000000000000
+      internalID: 4315482340789719281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_169
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 398
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9594b60c312d7d0800000000000000
+      internalID: -2895229893291189801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_170
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 403
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cccb13fc03e9490800000000000000
+      internalID: -7737693443325113260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_171
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 408
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd8d3909067cf90800000000000000
+      internalID: -6933466927241569002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_172
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 409
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035c2c4c20d25f6b0800000000000000
+      internalID: -5263251099598273232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_173
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 336
+        width: 95
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb22cdd4ccb37330800000000000000
+      internalID: 3707514471976152043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_174
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 399
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728a2a590562ad620800000000000000
+      internalID: 2799592245913888807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_175
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 336
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19228a27d47f037b0800000000000000
+      internalID: -5246421653878463855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_176
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 336
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f69462d2cc8d6860800000000000000
+      internalID: 7524825320787318515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_177
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 337
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c352b7f1f5ea9f620800000000000000
+      internalID: 2808467566215505212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_178
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 393
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a009fb02726204440800000000000000
+      internalID: 4917972742583586826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_179
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 337
+        width: 84
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f071ccc292f197980800000000000000
+      internalID: -8540760956625742065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_180
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 394
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916a16dba5ea73b30800000000000000
+      internalID: 4267070876704417305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_181
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 338
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904994f229f9f1ff0800000000000000
+      internalID: -63156419552504823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_182
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 395
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af51e3d9380706b90800000000000000
+      internalID: -7250671689485380102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_183
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 401
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9939a446206362a90800000000000000
+      internalID: -7339119158853200999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_184
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 395
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72ecc248b4df02a0800000000000000
+      internalID: -6768957827054771590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_185
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 396
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f523d761493b35d60800000000000000
+      internalID: 7877837621814964831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_186
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 337
+        width: 72
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caefa8c319c9709b0800000000000000
+      internalID: -5113946704255975764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_187
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 389
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9497a1fc4ad1b40800000000000000
+      internalID: 5412663536578546108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_188
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 338
+        width: 64
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170dd574901357d10800000000000000
+      internalID: 2122656715296854129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_189
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 390
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a1862810fa62ea0800000000000000
+      internalID: -5897834240977397154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_190
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 339
+        width: 62
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a836aec8a1a49c90800000000000000
+      internalID: -7163923360846038878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_191
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 391
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61d2878ea0b8f280800000000000000
+      internalID: -9009256790910381718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_192
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 339
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60529093631b1a80800000000000000
+      internalID: -8495174953756110738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_193
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 360
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29affd0477c900a0800000000000000
+      internalID: -6914776451585693398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_194
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 356
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1222fd149ace3f900800000000000000
+      internalID: 717176977380811297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_195
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 360
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ebb79f1860c9b80800000000000000
+      internalID: -8386821250764521968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_196
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 286
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016575687674f3a70800000000000000
+      internalID: 8808837906121053712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_197
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 287
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3841fc3dd5455430800000000000000
+      internalID: 3770997079505193018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_198
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 278
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a3d9cdf741fc580800000000000000
+      internalID: -8804796207091336649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_199
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741d42b54d2675b60800000000000000
+      internalID: 7734759549233844551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_200
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 279
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3e2e0b0d042dff0800000000000000
+      internalID: -12876583863655451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_201
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 240
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453a132777f6f6d40800000000000000
+      internalID: 5579801022142980948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_202
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 280
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7915086b33bb73ae0800000000000000
+      internalID: -1569580114335739497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_203
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 280
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24418d6b6502459a0800000000000000
+      internalID: -6245331226449144766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_204
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 281
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1e2662df8587f50800000000000000
+      internalID: 6879346275102417391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_205
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 274
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf3fe1707eaaea10800000000000000
+      internalID: 1939554387507494858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_206
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 229
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be7e3ef162ec1620800000000000000
+      internalID: 2746318783294373557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_207
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 231
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e305ecf3ccfd510800000000000000
+      internalID: 1576202969019334190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_208
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfffeed27d357fd0800000000000000
+      internalID: -2344900467400638504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_209
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 276
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4643850b42de79350800000000000000
+      internalID: 6023543768464503908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_210
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 233
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6650443e7077dd8e0800000000000000
+      internalID: -1667045411295853210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_211
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 276
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a950058d223d62ea0800000000000000
+      internalID: -5897794515383614054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_212
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 235
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352aadb0efe28b070800000000000000
+      internalID: 8122293596618138195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_213
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 277
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d828e55bf550c8000800000000000000
+      internalID: 39412405362393741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_214
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 278
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcd9eda75f3e1f30800000000000000
+      internalID: 4548142319503269048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_215
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 239
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc359e4e18f91b00800000000000000
+      internalID: 799943217886084317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_216
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 240
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdbba6e0ee3d1930800000000000000
+      internalID: 4115514770150112762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_217
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 273
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e582faedec6276a0800000000000000
+      internalID: -6452975546963687967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_218
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 241
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be4d46217f8262a0800000000000000
+      internalID: -6745671575710904652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_219
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 275
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474d8d317ce9141a0800000000000000
+      internalID: -6827000982248303500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_220
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 241
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bacb037efd075170800000000000000
+      internalID: 8167011835762690740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_221
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 263
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a9011d323c60540800000000000000
+      internalID: 4973877397076089472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_222
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 264
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d010d09e6b3160800000000000000
+      internalID: 7006315213550048961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_223
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 266
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f88a810209ee6a0800000000000000
+      internalID: -6418033951429324935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_224
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 241
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7b574b077996510800000000000000
+      internalID: 1542930857670850475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_225
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910c4497840fa0d20800000000000000
+      internalID: 3245670675536723993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_226
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 166
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230ee6716b504c890800000000000000
+      internalID: -7438814404873887694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_227
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 172
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671109ab152c2f110800000000000000
+      internalID: 1293309699286897014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_228
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 155
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0457649ce7677fe10800000000000000
+      internalID: 2231382427300164928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_229
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 173
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd7241ea6efa58a0800000000000000
+      internalID: -6315455792434479688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_230
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 165
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ad6e0eb17bcdeb0800000000000000
+      internalID: -4693675381261673877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_231
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 166
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebea1eeacb39f140800000000000000
+      internalID: 4753896624430443499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_232
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 168
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b902b4b2b0c1cde70800000000000000
+      internalID: 9141212177951826075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_233
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 170
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c26cb6c155ed2ee0800000000000000
+      internalID: -1284118179341376824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_234
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 130
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c4f64169978b4d0800000000000000
+      internalID: -3118609056459174820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_235
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 164
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97264643fd9bc74b0800000000000000
+      internalID: -5441269881462562183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_236
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 130
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a589942136bee6f0800000000000000
+      internalID: -653384573738449504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_237
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 158
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1489dea58e63dfe40800000000000000
+      internalID: 5691765875652008001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_238
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 137
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c77d16b68e2ca10800000000000000
+      internalID: 1928359138368650244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_239
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 138
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a08dbcef6452f300800000000000000
+      internalID: 284382566167707808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_240
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 158
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06183949c93be2490800000000000000
+      internalID: -7769074822078561952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_241
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 159
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847a3e4d06df8a6d0800000000000000
+      internalID: -2978852561175206072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_242
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 161
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8aa1fa2822fd1f0800000000000000
+      internalID: -1018057046083589964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_243
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 164
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0c400762015a6d0800000000000000
+      internalID: -2979957821161553686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_244
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 156
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3dacd4e92eab480800000000000000
+      internalID: -8882538145497033746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_245
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 155
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13c5ff29df661710800000000000000
+      internalID: 1663640090963198750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_246
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 164
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8193346fe85a5c40800000000000000
+      internalID: 5501807679988011404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_247
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 165
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a11f45b4cb5cb20800000000000000
+      internalID: 3154134145776556626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_248
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 150
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5972f82aa1d2f4b20800000000000000
+      internalID: 3120762659210733461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_249
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 151
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfbf1fa517508bb0800000000000000
+      internalID: -4935849440954040390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_250
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 152
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3c466a4b8230bb0800000000000000
+      internalID: -4971084807336049699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_251
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 153
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed866e31d60d85570800000000000000
+      internalID: 8455737467291986142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_252
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 139
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78653827c5e910650800000000000000
+      internalID: 6197408682133902983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_253
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 154
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83ac5d3f8b422da0800000000000000
+      internalID: -5971127077357968502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_254
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 149
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364303233ec8f1b00800000000000000
+      internalID: 801514166122722403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_255
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 145
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b98c7c7685e2840800000000000000
+      internalID: 5201191822416190221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_256
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 156
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a098de24998a000800000000000000
+      internalID: 47456308819462751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_257
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 153
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e44934c41a85bca0800000000000000
+      internalID: -6001739106605251354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_258
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 157
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4deda3bf1d74229a0800000000000000
+      internalID: -6259361564902891820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_259
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 133
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585a913e363f402f0800000000000000
+      internalID: -1007412806286727803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_260
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 144
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2b18d595c8bc550800000000000000
+      internalID: 6182189228944896695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_261
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 144
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538162606940fe6b0800000000000000
+      internalID: -5264984396978055115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_262
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 145
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b138cbf8a9605430800000000000000
+      internalID: 3769629062608728497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_263
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 142
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6c3ec096ad6ec50800000000000000
+      internalID: 6694278040855496432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_264
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 136
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e984da8f6dcf11e80800000000000000
+      internalID: -8209502645494396770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_265
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 147
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0738079bdc23480800000000000000
+      internalID: -8920841715527225106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_266
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 141
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50f47ca17b847d60800000000000000
+      internalID: 7887082167773491291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_267
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 139
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f394a7d426a8c90800000000000000
+      internalID: -7166807772103098605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_268
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 148
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786bf9e7f060fecf0800000000000000
+      internalID: -220951193099192697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_269
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 146
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b981eafbe699760800000000000000
+      internalID: 7465119626881964863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_270
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 139
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf4fe53f5642a280800000000000000
+      internalID: -9033580527811080256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_271
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 146
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734851591847a5510800000000000000
+      internalID: 1538670322601264183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_272
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 146
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebcd4d40cec08e90800000000000000
+      internalID: -7025388093371986962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_273
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 147
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8285c48e19770f0800000000000000
+      internalID: -1119265555478992652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_274
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 126
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bce597630f70f0b0800000000000000
+      internalID: -5696913876024169296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_275
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 131
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cacd95739a80d410800000000000000
+      internalID: 1499851041852476101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_276
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 134
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d58b086b0617890800000000000000
+      internalID: -7462076770616320653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_277
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449d3d3ba4db44fb0800000000000000
+      internalID: -4664395185506756284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_278
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 126
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809e0b92327d2fe70800000000000000
+      internalID: 9147610339166185736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_279
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 140
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4789fa81ea0760810800000000000000
+      internalID: 1731194999811315828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_280
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b3ad91c6b430bd0800000000000000
+      internalID: -2665203626810918093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_281
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 125
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5b84a5391100ca0800000000000000
+      internalID: -6052818574613367329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_282
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 20
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ae01d2544c250b0800000000000000
+      internalID: -5741310773556090273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_283
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 19
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c186da866929cb0800000000000000
+      internalID: -4858655671649297388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_284
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 20
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd602c9810ab39c20800000000000000
+      internalID: 3212115475014223579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_285
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 21
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7325056c48be7460800000000000000
+      internalID: 7241427889110197119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_286
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 14
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7252f1ae99c87920800000000000000
+      internalID: 2988360035919352443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_287
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dac275805a906220800000000000000
+      internalID: 2477149465680726745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_288
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 13
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b510c180d81af90800000000000000
+      internalID: -6944114084459488398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_289
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 13
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e30744e3e98e8310800000000000000
+      internalID: 1409215345293984738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_290
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 13
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce410a117a727b30800000000000000
+      internalID: 4283620821768949449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest-open_291
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 13
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62bfd1da294668d0800000000000000
+      internalID: -2853512865634078101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chest-open_0: 8170530485830898397
+      chest-open_1: -3955405179273215861
+      chest-open_10: -5609083567714742230
+      chest-open_100: 4736093286492424859
+      chest-open_101: -7137645641385373291
+      chest-open_102: -4718370909948955086
+      chest-open_103: 1045721039509515193
+      chest-open_104: -208665044665189092
+      chest-open_105: 4449592888112715416
+      chest-open_106: -3064323767994872552
+      chest-open_107: -3648811798650320671
+      chest-open_108: -3416577195958661281
+      chest-open_109: 9083350608402737900
+      chest-open_11: -9162504113975860170
+      chest-open_110: -2779613931408037193
+      chest-open_111: -2622940302173320357
+      chest-open_112: 7732987273503982503
+      chest-open_113: -6070059385711071110
+      chest-open_114: -1990698852158047165
+      chest-open_115: -1768475846926278670
+      chest-open_116: -189098067850422160
+      chest-open_117: 2554552833700698871
+      chest-open_118: -732157943061590305
+      chest-open_119: -1524175387279615362
+      chest-open_12: 8823641789846126783
+      chest-open_120: 2586505396141009690
+      chest-open_121: -7679554781415914935
+      chest-open_122: -8181722338676328819
+      chest-open_123: -4898224340756533929
+      chest-open_124: -2029258765802071198
+      chest-open_125: -4172260823401174501
+      chest-open_126: 3264782694139950092
+      chest-open_127: -615018856011685942
+      chest-open_128: -4051871983831868989
+      chest-open_129: 210967207796873766
+      chest-open_13: -3960599003745297230
+      chest-open_130: -3826290516381858046
+      chest-open_131: -814985014134510019
+      chest-open_132: 1881045883414153300
+      chest-open_133: -2460537584890993207
+      chest-open_134: 4827545522283123001
+      chest-open_135: 4575051889560998664
+      chest-open_136: 5555131058937823377
+      chest-open_137: -8740764044513004292
+      chest-open_138: -6612466037426717959
+      chest-open_139: 1099663553971972880
+      chest-open_14: 3888984610498969710
+      chest-open_140: 8879120358034046906
+      chest-open_141: 8793619235237979728
+      chest-open_142: 932851298653995185
+      chest-open_143: 7706829009917285938
+      chest-open_144: 2654374750645692860
+      chest-open_145: 6503457828237392773
+      chest-open_146: 8277083836370880709
+      chest-open_147: 3294672657294635092
+      chest-open_148: -3914656202355126831
+      chest-open_149: -6060529415573965804
+      chest-open_15: -1570194155460226995
+      chest-open_150: 474045387509146579
+      chest-open_151: 1470478548569360228
+      chest-open_152: 6528818004277856402
+      chest-open_153: 1390716792212879030
+      chest-open_154: 6644910844925530933
+      chest-open_155: -4587496928712204018
+      chest-open_156: -8700872758183226063
+      chest-open_157: -8071036030269843599
+      chest-open_158: -3981252859243885170
+      chest-open_159: 2180812652201999923
+      chest-open_16: -4888103480575046832
+      chest-open_160: 4355782303362592855
+      chest-open_161: -8937368162750651990
+      chest-open_162: -8184163856827749453
+      chest-open_163: -2235214464032428162
+      chest-open_164: 8494854025667468949
+      chest-open_165: -348695146314035296
+      chest-open_166: 3491666801780197358
+      chest-open_167: 4418995818310171599
+      chest-open_168: 4315482340789719281
+      chest-open_169: -2895229893291189801
+      chest-open_17: -180301697218721543
+      chest-open_170: -7737693443325113260
+      chest-open_171: -6933466927241569002
+      chest-open_172: -5263251099598273232
+      chest-open_173: 3707514471976152043
+      chest-open_174: 2799592245913888807
+      chest-open_175: -5246421653878463855
+      chest-open_176: 7524825320787318515
+      chest-open_177: 2808467566215505212
+      chest-open_178: 4917972742583586826
+      chest-open_179: -8540760956625742065
+      chest-open_18: 681910204049444478
+      chest-open_180: 4267070876704417305
+      chest-open_181: -63156419552504823
+      chest-open_182: -7250671689485380102
+      chest-open_183: -7339119158853200999
+      chest-open_184: -6768957827054771590
+      chest-open_185: 7877837621814964831
+      chest-open_186: -5113946704255975764
+      chest-open_187: 5412663536578546108
+      chest-open_188: 2122656715296854129
+      chest-open_189: -5897834240977397154
+      chest-open_19: -5715348782480463206
+      chest-open_190: -7163923360846038878
+      chest-open_191: -9009256790910381718
+      chest-open_192: -8495174953756110738
+      chest-open_193: -6914776451585693398
+      chest-open_194: 717176977380811297
+      chest-open_195: -8386821250764521968
+      chest-open_196: 8808837906121053712
+      chest-open_197: 3770997079505193018
+      chest-open_198: -8804796207091336649
+      chest-open_199: 7734759549233844551
+      chest-open_2: -5520497526689848012
+      chest-open_20: -5386273849307087901
+      chest-open_200: -12876583863655451
+      chest-open_201: 5579801022142980948
+      chest-open_202: -1569580114335739497
+      chest-open_203: -6245331226449144766
+      chest-open_204: 6879346275102417391
+      chest-open_205: 1939554387507494858
+      chest-open_206: 2746318783294373557
+      chest-open_207: 1576202969019334190
+      chest-open_208: -2344900467400638504
+      chest-open_209: 6023543768464503908
+      chest-open_21: 3370893888416746061
+      chest-open_210: -1667045411295853210
+      chest-open_211: -5897794515383614054
+      chest-open_212: 8122293596618138195
+      chest-open_213: 39412405362393741
+      chest-open_214: 4548142319503269048
+      chest-open_215: 799943217886084317
+      chest-open_216: 4115514770150112762
+      chest-open_217: -6452975546963687967
+      chest-open_218: -6745671575710904652
+      chest-open_219: -6827000982248303500
+      chest-open_22: -127719567619246365
+      chest-open_220: 8167011835762690740
+      chest-open_221: 4973877397076089472
+      chest-open_222: 7006315213550048961
+      chest-open_223: -6418033951429324935
+      chest-open_224: 1542930857670850475
+      chest-open_225: 3245670675536723993
+      chest-open_226: -7438814404873887694
+      chest-open_227: 1293309699286897014
+      chest-open_228: 2231382427300164928
+      chest-open_229: -6315455792434479688
+      chest-open_23: 8631679621648187223
+      chest-open_230: -4693675381261673877
+      chest-open_231: 4753896624430443499
+      chest-open_232: 9141212177951826075
+      chest-open_233: -1284118179341376824
+      chest-open_234: -3118609056459174820
+      chest-open_235: -5441269881462562183
+      chest-open_236: -653384573738449504
+      chest-open_237: 5691765875652008001
+      chest-open_238: 1928359138368650244
+      chest-open_239: 284382566167707808
+      chest-open_24: -6273261657534764536
+      chest-open_240: -7769074822078561952
+      chest-open_241: -2978852561175206072
+      chest-open_242: -1018057046083589964
+      chest-open_243: -2979957821161553686
+      chest-open_244: -8882538145497033746
+      chest-open_245: 1663640090963198750
+      chest-open_246: 5501807679988011404
+      chest-open_247: 3154134145776556626
+      chest-open_248: 3120762659210733461
+      chest-open_249: -4935849440954040390
+      chest-open_25: 414395298194146064
+      chest-open_250: -4971084807336049699
+      chest-open_251: 8455737467291986142
+      chest-open_252: 6197408682133902983
+      chest-open_253: -5971127077357968502
+      chest-open_254: 801514166122722403
+      chest-open_255: 5201191822416190221
+      chest-open_256: 47456308819462751
+      chest-open_257: -6001739106605251354
+      chest-open_258: -6259361564902891820
+      chest-open_259: -1007412806286727803
+      chest-open_26: 3684755620691746595
+      chest-open_260: 6182189228944896695
+      chest-open_261: -5264984396978055115
+      chest-open_262: 3769629062608728497
+      chest-open_263: 6694278040855496432
+      chest-open_264: -8209502645494396770
+      chest-open_265: -8920841715527225106
+      chest-open_266: 7887082167773491291
+      chest-open_267: -7166807772103098605
+      chest-open_268: -220951193099192697
+      chest-open_269: 7465119626881964863
+      chest-open_27: -1711029985007225083
+      chest-open_270: -9033580527811080256
+      chest-open_271: 1538670322601264183
+      chest-open_272: -7025388093371986962
+      chest-open_273: -1119265555478992652
+      chest-open_274: -5696913876024169296
+      chest-open_275: 1499851041852476101
+      chest-open_276: -7462076770616320653
+      chest-open_277: -4664395185506756284
+      chest-open_278: 9147610339166185736
+      chest-open_279: 1731194999811315828
+      chest-open_28: -5318748508462767796
+      chest-open_280: -2665203626810918093
+      chest-open_281: -6052818574613367329
+      chest-open_282: -5741310773556090273
+      chest-open_283: -4858655671649297388
+      chest-open_284: 3212115475014223579
+      chest-open_285: 7241427889110197119
+      chest-open_286: 2988360035919352443
+      chest-open_287: 2477149465680726745
+      chest-open_288: -6944114084459488398
+      chest-open_289: 1409215345293984738
+      chest-open_29: 1660509751432508909
+      chest-open_290: 4283620821768949449
+      chest-open_291: -2853512865634078101
+      chest-open_3: -6501674303634450134
+      chest-open_30: 3628625767578602454
+      chest-open_31: -7282809604766287639
+      chest-open_32: 9096765806624909370
+      chest-open_33: 7389666300957761311
+      chest-open_34: 6380646509296476644
+      chest-open_35: 9096588631803712887
+      chest-open_36: 6856453543950714194
+      chest-open_37: -3354312535620341466
+      chest-open_38: -5705943289348563893
+      chest-open_39: 3527017841614294344
+      chest-open_4: -1615863585852495946
+      chest-open_40: -8853016826872499513
+      chest-open_41: 7904793867479687056
+      chest-open_42: 9100588502711359103
+      chest-open_43: 2796030819460887084
+      chest-open_44: 7175837724036029496
+      chest-open_45: 1995446615362766689
+      chest-open_46: -3039836638302456830
+      chest-open_47: -5643286264803073470
+      chest-open_48: -5863061260372490389
+      chest-open_49: -206303992190279587
+      chest-open_5: -5522825112479550234
+      chest-open_50: -6427346862441774726
+      chest-open_51: 3157495884900083739
+      chest-open_52: 2935892330955561493
+      chest-open_53: 2061477242079831925
+      chest-open_54: -7597922276819316589
+      chest-open_55: -1840474426218327519
+      chest-open_56: -486808971453888455
+      chest-open_57: -6409145631784725169
+      chest-open_58: 2316156541603400982
+      chest-open_59: 5910760825996415198
+      chest-open_6: -8818634120271702382
+      chest-open_60: 4904773655847413540
+      chest-open_61: 301109152948832133
+      chest-open_62: 8401179997187392370
+      chest-open_63: 3395126365505356849
+      chest-open_64: 8959171761211131129
+      chest-open_65: -4574922230664388049
+      chest-open_66: 3777270833537877073
+      chest-open_67: -5493043460117743295
+      chest-open_68: 6780239914757494409
+      chest-open_69: -4551471212570836817
+      chest-open_7: 4296708009332074775
+      chest-open_70: -5346879745559066166
+      chest-open_71: -7491861657848315518
+      chest-open_72: 1137916017054357660
+      chest-open_73: -2425853874185756345
+      chest-open_74: 376185402882810133
+      chest-open_75: -3064793653641916213
+      chest-open_76: -6558774657945041762
+      chest-open_77: -9011145644082627869
+      chest-open_78: -6703092933038010963
+      chest-open_79: 708389079026239251
+      chest-open_8: 3779915328175841957
+      chest-open_80: 8314455843822472787
+      chest-open_81: -3832614537831125393
+      chest-open_82: 9094382389219926984
+      chest-open_83: -5179905940574191733
+      chest-open_84: 4861361659724621196
+      chest-open_85: -125412720596682328
+      chest-open_86: -1712780431637298496
+      chest-open_87: 998139351318536155
+      chest-open_88: 6963521773896961734
+      chest-open_89: 140223742098628614
+      chest-open_9: 6024542788916349728
+      chest-open_90: -2645658474334943651
+      chest-open_91: -60669964417840934
+      chest-open_92: 5200431624606842170
+      chest-open_93: -1178069776323346485
+      chest-open_94: -3330074944960947346
+      chest-open_95: -761849196543444629
+      chest-open_96: -4840228114824875342
+      chest-open_97: 5857349711861888446
+      chest-open_98: 4506643119839791041
+      chest-open_99: -6190505545470078863
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

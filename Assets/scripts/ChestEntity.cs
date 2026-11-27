@@ -17,6 +17,8 @@ public class ChestEntity : MonoBehaviour, IContainer, IInteractable
     ItemStorer itemStorer;
     // List<ItemStack> items = new List<ItemStack>();
 
+    public ItemStorer GetItemStorer => itemStorer;
+
     void Start()
     {
         itemStorer = new ItemStorer(maxCount);

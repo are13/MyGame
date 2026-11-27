@@ -19,6 +19,7 @@ public class LivingEntity : MonoBehaviour
     protected float attackTimer;
     protected Rigidbody2D selfRb;
 
+    public float getMaxHealth => maxHealth;
 
     protected virtual void Start()
     {
