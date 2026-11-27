@@ -26,6 +26,7 @@ public class GameManager : MonoBehaviour
     public DragManager dragManager;
     public ItemEntityManager itemEntityManager;
     public GameSaveManager gameSaveManager;
+    public GameObjPoolManager gameObjPoolManager;
 
     public GameObject frozenUI;
 
@@ -86,7 +87,7 @@ public class GameManager : MonoBehaviour
         
         yield return StartCoroutine(Fade(0f,1f));
 
-        gameSaveManager.saving(false);
+        gameSaveManager.saving();
 
         AsyncOperation loading = SceneManager.LoadSceneAsync(name);
 
@@ -97,6 +98,9 @@ public class GameManager : MonoBehaviour
         }
 
         yield return null;
+
+        gameSaveManager.loadingScene(name);
+
 
         yield return StartCoroutine(Fade(1f,0f));
         isTranforming = false;

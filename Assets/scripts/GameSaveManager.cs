@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using UnityEngine.Playables;
 using UnityEngine.SceneManagement;
 
 public class GameSaveManager : MonoBehaviour
@@ -20,26 +21,49 @@ public class GameSaveManager : MonoBehaviour
     void Awake()
     {
 
-        Application.wantsToQuit += saveAll;
+        Application.wantsToQuit += saving;
         savePath = Path.Combine(Application.persistentDataPath, saveDir);
     }
 
     void OnDestroy()
     {
-        Application.wantsToQuit -= saveAll;
+        Application.wantsToQuit -= saving;
     }
 
-    public bool saveAll() => saving(true);
+    // public bool saveAll() => saving(true);
 
-    public bool saving(bool state)
+    public bool saving()
     {
 
         if (GameManager.manager.player == null || isSaving) return false;
         GameManager.manager.dragManager.ReturnHeld();
 
         writeSave(constructSave());
-        if(state) writeSave(constructCurrentState());
+        writeSave(constructCurrentState());
         return true;
+    }
+
+    public void loadingScene(string toLoad)
+    {        
+        var temp = new SceneData();
+        temp.sceneName = toLoad;
+        var scene = loadSave(temp);
+
+        foreach (var obj in FindObjectsByType<ChestEntity>(FindObjectsSortMode.None))
+        {
+            
+            var st = obj.GetItemStorer;
+            foreach (var item in scene.containers[obj.id])
+            {
+                st.setItem(item.idx,new ItemStack(ItemDataInitializer.read[item.stackData.itemId],item.stackData.amount));
+            }
+        }
+    }
+
+    public PlayingState loadingState()
+    {
+        if (GameManager.manager.player == null || isSaving) return null;
+        return loadSave(new PlayingState());
     }
 
     public PlayingState constructCurrentState()
@@ -58,13 +82,32 @@ public class GameSaveManager : MonoBehaviour
         {
             iStack = st.getItem(i);
             if(iStack == null) continue;
-            temp.player.items.Add(new containerSlotData(new StackData(iStack.item.id,iStack.amount),i));
+            p.items.Add(new containerSlotData(new StackData(iStack.item.id,iStack.amount),i));
             iStack = null;
              
         }
         temp.player = p;
 
         return temp;
+    }
+
+    public T loadSave<T>(T content) where T : Isavable
+    {
+        try
+        {
+            
+            if(!Directory.Exists(savePath)) Directory.CreateDirectory(savePath);
+
+            string fullPath = Path.Combine(savePath,content.getFileName());
+            return JsonUtility.FromJson<T>(File.ReadAllText(fullPath));
+            
+        }
+        catch (IOException e)
+        {
+            
+            
+            throw;
+        }
     }
 
     public void writeSave(Isavable content)
@@ -107,22 +150,78 @@ public class GameSaveManager : MonoBehaviour
             }
             
             // temp.containers[chest.id] = arr;
-            temp.containers.Set(chest.id,arr);
+            temp.containers[chest.id] = arr;
         }
 
         return temp;
     }
+
 }
 
 [Serializable]
-public class SceneData : Isavable
+public class ContainerEntryData
+{
+    public int chestId;
+    public List<containerSlotData> slots = new List<containerSlotData>();
+    public ContainerEntryData() { }
+    public ContainerEntryData(int id, List<containerSlotData> data)
+    {
+        chestId = id;
+        slots = data ?? new List<containerSlotData>();
+    }
+}
+
+[Serializable]
+public class ContainerEntryList
+{
+    public List<ContainerEntryData> chests = new List<ContainerEntryData>();
+}
+
+[Serializable]
+public class SceneData : Isavable, ISerializationCallbackReceiver
 {
 
     public string sceneName;
-    public JsonDictionaryCodec.DictData<int, List<containerSlotData>> containers = new JsonDictionaryCodec.DictData<int, List<containerSlotData>>();
-    // public Dictionary<int, List<String>> drops;
+    [NonSerialized]
+    public Dictionary<int, List<containerSlotData>> containers = new Dictionary<int, List<containerSlotData>>();
+    public ContainerEntryList containerEntries = new ContainerEntryList();
+
     public string getFileName() => sceneName + GameSaveManager.savePrefix;
-    public string getJson() => JsonUtility.ToJson(this,true);
+    public void OnBeforeSerialize() => syncToEntries();
+    public void OnAfterDeserialize() => syncFromEntries();
+
+    public string getJson()
+    {
+        syncToEntries();   
+        return JsonUtility.ToJson(this, true);
+    }
+    void syncToEntries()
+    {
+        if (containerEntries == null) containerEntries = new ContainerEntryList();
+        if (containers == null) containers = new Dictionary<int, List<containerSlotData>>();
+
+        containerEntries.chests.Clear();
+        foreach (var key in containers.Keys)
+        {
+            containerEntries.chests.Add(new ContainerEntryData(key, containers[key]));
+        }
+        // containerEntries.entries.Add(new ContainerEntryData(114,new List<containerSlotData>{new containerSlotData(new StackData("test",114),114)}));
+        
+    }
+
+    void syncFromEntries()
+    {
+        if (containers == null) containers = new Dictionary<int, List<containerSlotData>>();
+
+        containers.Clear();
+        if (containerEntries == null || containerEntries.chests == null) return;
+
+        foreach (var entry in containerEntries.chests)
+        {
+            if (entry == null) continue;
+            containers.Add(entry.chestId,entry.slots);
+        }
+    }
 }
 
 [Serializable]
@@ -131,6 +230,7 @@ public class containerSlotData
     
     public StackData stackData;
     public int idx;
+    public containerSlotData() { }
 
     public containerSlotData(StackData id,int idx)
     {
@@ -146,6 +246,7 @@ public class StackData
     
     public String itemId;
     public int amount = 1;
+    public StackData() { }
 
     public StackData(String id,int count)
     {
@@ -160,12 +261,6 @@ public class PlayingState : Isavable
 
     public string sceneName;
     public PlayerSavingData player = new PlayerSavingData();
-
-    // public PlayingState(string sceneName, Vector2 pos)
-    // {
-    //     this.sceneName = sceneName;
-    //     this.pos = pos;
-    // }
 
     public string getFileName() => "PlayerState" + GameSaveManager.statePrefix;
     public string getJson() => JsonUtility.ToJson(this,true);
