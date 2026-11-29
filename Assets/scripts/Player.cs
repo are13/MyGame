@@ -4,6 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
+using UnityEngine.Tilemaps;
 
 public class Player : LivingEntity
 {
@@ -27,6 +28,9 @@ public class Player : LivingEntity
     // public InfoText infoText;
     public Option dieOption;
     public bool hasDie = false;
+    public Grid grid;
+    public Tilemap ground;
+    public Tilemap obstacles;
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;
@@ -252,6 +256,13 @@ public class Player : LivingEntity
 
             attack();
             attackTimer = attackCD;
+        }
+
+        if(grid != null && ground != null && obstacles != null)
+        {
+            
+            print($"isGround : {ground.HasTile(grid.WorldToCell(transform.position))}");
+            print($"isObstacles : {obstacles.HasTile(grid.WorldToCell(transform.position))}");
         }
     }
 

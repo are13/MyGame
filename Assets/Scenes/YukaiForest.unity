@@ -151,6 +151,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
   from: YukaiForest
   to: CottageStreet
+  teleportal_point: 
 --- !u!61 &62923751
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4056,7 +4057,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 6
+  m_Constraints: 4
 --- !u!61 &586227802
 BoxCollider2D:
   m_ObjectHideFlags: 0

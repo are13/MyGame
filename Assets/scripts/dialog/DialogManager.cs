@@ -22,15 +22,15 @@ public class DialogManager : MonoBehaviour
         currentNode = content.start;
         gameObjectsToDisable.ForEach(v => v.SetActive(true));
         onDialogStart?.Invoke();
-        updateNext();
         GameManager.manager.shouldFrozen(false);
+        updateNext();
     }
 
     public void updateNext()
     {
 
         print(currentNode);
-        if (currentNode is EndNode endNode)
+        if (currentNode is EndNode)
         {
             exitDialog();
             currentNode = null;
@@ -56,11 +56,11 @@ public class DialogManager : MonoBehaviour
         if (currentNode is OptionNode optionNode)
         {
             resetBgs();
-
-
         }
-
-        currentNode = currentNode.next;
+        bool flag = false;
+        if(currentNode is ActionNode) flag = true;
+        currentNode = currentNode.next; 
+        if(flag) updateNext();
     }
 
     public void exitDialog()
