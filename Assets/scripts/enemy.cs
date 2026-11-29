@@ -9,6 +9,10 @@ public abstract class enemy : LivingEntity
     protected Player player;
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
+    protected static readonly int isWalkingL = Animator.StringToHash("isWalkingL");
+    protected static readonly int isWalkingB = Animator.StringToHash("isWalkingB");
+    protected static readonly int isWalkingF = Animator.StringToHash("isWalkingF");
+    protected static readonly int isWalkingR = Animator.StringToHash("isWalkingR");
     protected static readonly int hasDie = Animator.StringToHash("hasDie");
     protected static readonly int isAttacking = Animator.StringToHash("isAttacking");
 
@@ -40,7 +44,7 @@ public abstract class enemy : LivingEntity
     public virtual void attack()
     {
         
-
+        
     }
 
     public override void hurt(float damage)
@@ -61,5 +65,5 @@ public abstract class enemy : LivingEntity
         gameObject.SetActive(false);
     }
 
-    public virtual void trackPlayer(){}
+    public virtual void trackAndAttackTarget(){}
 }

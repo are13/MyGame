@@ -71,18 +71,19 @@ public class GameManager : MonoBehaviour
         print($"is frozen : {isFrozen}");
     }
 
-    public void transformScene(String name)
+    public void transformScene(String name,string point)
     {
         
         if (isTranforming)
         {
             return;
         }
-        StartCoroutine(FadeAndLoad(name));
+        StartCoroutine(FadeAndLoad(name,point));
+        
         // saveCurrentScene()
     }
 
-    private IEnumerator FadeAndLoad(string name)
+    private IEnumerator FadeAndLoad(string name, string point)
     {
         
         yield return StartCoroutine(Fade(0f,1f));
@@ -101,6 +102,18 @@ public class GameManager : MonoBehaviour
 
         gameSaveManager.loadingScene(name);
 
+        foreach (var obj in SceneManager.GetActiveScene().GetRootGameObjects())
+        {
+            if(point == null) break;
+            // print(obj.name);
+            if(obj.name.Equals(point))
+            {
+                
+                // print("found");
+                GameManager.manager.player.transform.position = obj.transform.position;
+                break;
+            }
+        }
 
         yield return StartCoroutine(Fade(1f,0f));
         isTranforming = false;

@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class Teleportal : TriggerEntity
 {
 
-    public Vector2 spawnPoint;
+    public string teleportal_point;
     public override void trigger(GameObject gameObject)
     {
         base.trigger(gameObject);

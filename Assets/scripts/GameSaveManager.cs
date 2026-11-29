@@ -44,18 +44,18 @@ public class GameSaveManager : MonoBehaviour
     }
 
     public void loadingScene(string toLoad)
-    {        
+    {
         var temp = new SceneData();
         temp.sceneName = toLoad;
         var scene = loadSave(temp);
 
         foreach (var obj in FindObjectsByType<ChestEntity>(FindObjectsSortMode.None))
         {
-            
+
             var st = obj.GetItemStorer;
             foreach (var item in scene.containers[obj.id])
             {
-                st.setItem(item.idx,new ItemStack(ItemDataInitializer.read[item.stackData.itemId],item.stackData.amount));
+                st.setItem(item.idx, new ItemStack(ItemDataInitializer.read[item.stackData.itemId], item.stackData.amount));
             }
         }
     }
@@ -81,10 +81,10 @@ public class GameSaveManager : MonoBehaviour
         for (int i = 0; i < st.maxCount; i++)
         {
             iStack = st.getItem(i);
-            if(iStack == null) continue;
-            p.items.Add(new containerSlotData(new StackData(iStack.item.id,iStack.amount),i));
+            if (iStack == null) continue;
+            p.items.Add(new containerSlotData(new StackData(iStack.item.id, iStack.amount), i));
             iStack = null;
-             
+
         }
         temp.player = p;
 
@@ -95,16 +95,16 @@ public class GameSaveManager : MonoBehaviour
     {
         try
         {
-            
-            if(!Directory.Exists(savePath)) Directory.CreateDirectory(savePath);
 
-            string fullPath = Path.Combine(savePath,content.getFileName());
+            if (!Directory.Exists(savePath)) Directory.CreateDirectory(savePath);
+            string fullPath = Path.Combine(savePath, content.getFileName());
+            if(!File.Exists(fullPath)) return default(T);
             return JsonUtility.FromJson<T>(File.ReadAllText(fullPath));
-            
+
         }
         catch (IOException e)
         {
-            
+
             
             throw;
         }
@@ -115,17 +115,17 @@ public class GameSaveManager : MonoBehaviour
 
         try
         {
-            
-            if(!Directory.Exists(savePath)) Directory.CreateDirectory(savePath);
 
-            string fullPath = Path.Combine(savePath,content.getFileName());
-            File.WriteAllText(fullPath,content.getJson());
+            if (!Directory.Exists(savePath)) Directory.CreateDirectory(savePath);
+
+            string fullPath = Path.Combine(savePath, content.getFileName());
+            File.WriteAllText(fullPath, content.getJson());
 
         }
         catch (IOException e)
         {
-            
-            
+
+
             throw;
         }
     }
@@ -136,19 +136,19 @@ public class GameSaveManager : MonoBehaviour
         var activeScene = SceneManager.GetActiveScene().name;
         var temp = new SceneData();
         temp.sceneName = activeScene;
-        
+
         foreach (var chest in FindObjectsByType<ChestEntity>(FindObjectsSortMode.None))
         {
-            
+
             var arr = new List<containerSlotData>();
             var storer = chest.GetItemStorer;
             for (int i = 0; i < storer.maxCount; i++)
             {
                 var stack = storer.getItem(i);
-                if(stack == null) continue;
-                arr.Add(new containerSlotData(new StackData(stack.item.id,stack.amount),i));
+                if (stack == null) continue;
+                arr.Add(new containerSlotData(new StackData(stack.item.id, stack.amount), i));
             }
-            
+
             // temp.containers[chest.id] = arr;
             temp.containers[chest.id] = arr;
         }
@@ -192,7 +192,7 @@ public class SceneData : Isavable, ISerializationCallbackReceiver
 
     public string getJson()
     {
-        syncToEntries();   
+        syncToEntries();
         return JsonUtility.ToJson(this, true);
     }
     void syncToEntries()
@@ -206,7 +206,7 @@ public class SceneData : Isavable, ISerializationCallbackReceiver
             containerEntries.chests.Add(new ContainerEntryData(key, containers[key]));
         }
         // containerEntries.entries.Add(new ContainerEntryData(114,new List<containerSlotData>{new containerSlotData(new StackData("test",114),114)}));
-        
+
     }
 
     void syncFromEntries()
@@ -219,7 +219,7 @@ public class SceneData : Isavable, ISerializationCallbackReceiver
         foreach (var entry in containerEntries.chests)
         {
             if (entry == null) continue;
-            containers.Add(entry.chestId,entry.slots);
+            containers.Add(entry.chestId, entry.slots);
         }
     }
 }
@@ -227,14 +227,14 @@ public class SceneData : Isavable, ISerializationCallbackReceiver
 [Serializable]
 public class containerSlotData
 {
-    
+
     public StackData stackData;
     public int idx;
     public containerSlotData() { }
 
-    public containerSlotData(StackData id,int idx)
+    public containerSlotData(StackData id, int idx)
     {
-        
+
         stackData = id;
         this.idx = idx;
     }
@@ -243,14 +243,14 @@ public class containerSlotData
 [Serializable]
 public class StackData
 {
-    
+
     public String itemId;
     public int amount = 1;
     public StackData() { }
 
-    public StackData(String id,int count)
+    public StackData(String id, int count)
     {
-        
+
         itemId = id;
         amount = count;
     }
@@ -263,7 +263,7 @@ public class PlayingState : Isavable
     public PlayerSavingData player = new PlayerSavingData();
 
     public string getFileName() => "PlayerState" + GameSaveManager.statePrefix;
-    public string getJson() => JsonUtility.ToJson(this,true);
+    public string getJson() => JsonUtility.ToJson(this, true);
 }
 
 [Serializable]

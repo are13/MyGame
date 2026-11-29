@@ -1,4 +1,5 @@
 
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
@@ -24,6 +25,7 @@ public static class AStarPathFinder
     }
     public static List<Vector3Int> find(Vector3Int start, Vector3Int target, Tilemap grounds, Tilemap obstacles)
     {
+        if(start == target) return new List<Vector3Int>();
         if (!isValidCell(target, grounds, obstacles)) return null;
 
         Node s = new Node(start);
@@ -46,11 +48,11 @@ public static class AStarPathFinder
                     e.parent = temp;
                     return RetracePath(s, e);
                 }
-                if (!closed.Contains(next) && open.exists(n => n.pos == next) && isValidCell(next, grounds, obstacles))
+                if (!closed.Contains(next) && !open.exists(n => n.pos == next) && isValidCell(next, grounds, obstacles))
                 {
-
                     var n = new Node(next,temp);
                     n.h = getDistance(n,e);
+                    n.g = temp.g + 1;
                     open.add(n);
                 }
             }
@@ -68,10 +70,12 @@ public static class AStarPathFinder
             path.Add(currentNode.pos);
             currentNode = currentNode.parent;
         }
+        path.Add(currentNode.pos);
         path.Reverse();
+        Console.WriteLine(path.Count);
         return path;
     }
 
     static bool isValidCell(Vector3Int pos, Tilemap grounds, Tilemap obstacles) => !obstacles.HasTile(pos) && grounds.HasTile(pos);
-    static int getDistance(Node start, Node target) => Mathf.Abs(target.pos.x - start.pos.x) - Mathf.Abs(target.pos.y - start.pos.y);
+    static int getDistance(Node start, Node target) => Mathf.Abs(target.pos.x - start.pos.x) + Mathf.Abs(target.pos.y - start.pos.y);
 }

@@ -8,6 +8,7 @@ public class BiDirSceneTeleportal : TriggerEntity
     
     public String from;
     public String to;
+    public String teleportal_point;
 
     public override void trigger(GameObject gameObject)
     {
@@ -15,12 +16,12 @@ public class BiDirSceneTeleportal : TriggerEntity
         if (SceneManager.GetActiveScene().name == from)
         {
             
-            GameManager.manager.transformScene(to);
+            GameManager.manager.transformScene(to,teleportal_point);
         }
         else
         {
             
-            GameManager.manager.transformScene(from);
+            GameManager.manager.transformScene(from,teleportal_point);
         }
     }
 }

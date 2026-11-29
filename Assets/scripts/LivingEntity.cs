@@ -32,6 +32,8 @@ public class LivingEntity : MonoBehaviour
     {
     }
 
+    
+
     protected virtual void FixedUpdate()
     {
 

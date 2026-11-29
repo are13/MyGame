@@ -30,14 +30,12 @@ public class PriorityQuene<Element>
 
         if (idx == 0) return;
 
-        int par = 0;
-
-
+        int par;
         while (idx > 0)
         {
             if ((idx & 1) == 0) par = (idx - 2) >> 1;
             else par = (idx - 1) >> 1;
-            if (comparer.Compare(values[par], values[idx]) < 0)
+            if (comparer.Compare(values[par], values[idx]) > 0)
             {
                 swap(idx, par);
                 idx = par;
@@ -57,12 +55,12 @@ public class PriorityQuene<Element>
             l = 2*idx + 1;
             r = 2*idx + 2;
             int temp = l;
-            if(comparer.Compare(values[l],values[r]) > 0)
+            if(r < values.Count && comparer.Compare(values[l],values[r]) < 0)
             {
                 temp = r;
             }
 
-            if(comparer.Compare(values[idx],values[temp]) < 0)
+            if(l < values.Count && comparer.Compare(values[idx],values[temp]) > 0)
             {
                 swap(temp,idx);
                 idx = temp;
@@ -91,10 +89,11 @@ public class PriorityQuene<Element>
     public Element pop()
     {
 
+        if(values.Count <= 0) return default(Element); 
         var res = getFirst();
-        values.RemoveAt(0);
         swap(values.Count-1,0);
+        values.RemoveAt(values.Count-1);
         downSink(0);
-        return values[0];
+        return res;
     }
 }

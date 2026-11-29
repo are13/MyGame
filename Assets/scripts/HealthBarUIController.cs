@@ -14,8 +14,8 @@ public class HealthBarUIController : MonoBehaviour
 
     void Awake()
     {
-        // image = transform.Find("healthFill").GetComponent<Image>();
-        // text = transform.Find("healthText").GetComponent<TextMeshProUGUI>();
+        image = transform.Find("healthFill").GetComponent<Image>();
+        text = transform.Find("healthText").GetComponent<TextMeshProUGUI>();
     }
 
     void Start()
@@ -34,7 +34,6 @@ public class HealthBarUIController : MonoBehaviour
         updateBar(currentHp,0);
     }
 
-    // Update is called once per frame
     public void updateBar(float newHp, float delta)
     {
 
