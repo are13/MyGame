@@ -3965,6 +3965,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbbc3edb950b46b4984289749e0ade39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  CELL_SIZE: 3
   onGameFrozen:
     m_PersistentCalls:
       m_Calls:

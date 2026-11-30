@@ -14,6 +14,8 @@ public class Goblin : enemy, IAttackAble
     public float HEALTH_BAR_OFFSET;
     List<Vector3Int> path;
     public float pathFindGap = 0.5f;
+    //******changed******* 到达路点的距离阈值：小于它就算到点，直接切下一个路点，避免在目标点附近来回过冲
+    public float arriveDistance = 0.1f;
     float pathFindTimer;
     // public LivingEntity target;
 
@@ -114,14 +116,18 @@ public class Goblin : enemy, IAttackAble
         }
         //******changed******* CellToWorld 返回的是格子左下角（正好压在格子边界上，追击时会围着角点来回过冲）；改用格心（tileAnchor 为 0.5,0.5）
         var nPos = ground.GetCellCenterWorld(path[0]);
-        // nPos.x -= grid.cellSize.x/2;
-        // nPos.y -= grid.cellSize.y/2;
-        selfRb.linearVelocity = new Vector2(nPos.x - transform.position.x, nPos.y - transform.position.y).normalized * speed;
+        //******changed******* 固定 normalized*speed 在贴近目标时会一步迈过目标点（过冲），方向每帧反转；改成按距离限速 + 到达阈值
+        var delta = new Vector2(nPos.x - transform.position.x, nPos.y - transform.position.y);
+        if (delta.magnitude <= arriveDistance)
+        {
+            selfRb.linearVelocity = Vector2.zero;
+            path.RemoveAt(0);
+            return;
+        }
+        //******changed******* 远处仍以 speed 为上限，临近目标时按 dist/fixedDeltaTime 减速，一步正好落在目标上、不会迈过去
+        selfRb.linearVelocity = delta.normalized * Mathf.Min(speed, delta.magnitude / Time.fixedDeltaTime);
         //******changed******* 原来每帧无条件 RemoveAt(0)，还没走到路点就把整条路吃光；改为进入该路点所在格后才删
-        // if (isInCell(path[0],grid.cellSize,grid.WorldToCell(transform.position))) path.RemoveAt(0);
         var t = grid.WorldToCell(transform.position);
-        // t.x -= (int)(grid.cellSize.x/2);
-        // t.y -= (int)(grid.cellSize.y/2);
 
         if (t == path[0]) path.RemoveAt(0);
         print(path.Count);
