@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour
 {
 
     public static GameManager manager;
+    public int CELL_SIZE = 3;
 
     [Header("Events")]
     public UnityEvent onGameFrozen;

@@ -26,11 +26,6 @@ public class Goblin : enemy, IAttackAble
             searchTarget();
             if (player != null)
             {
-                // Vector3Int startCell = grid.WorldToCell(transform.position);
-                // Vector3Int targetCell = grid.WorldToCell(player.transform.position);
-
-                // Debug.Log($"Start Cell: {startCell} | Has Ground: {ground.HasTile(startCell)} | Has Obstacle: {obstacles.HasTile(startCell)}");
-                // Debug.Log($"Target Cell: {targetCell} | Has Ground: {ground.HasTile(targetCell)} | Has Obstacle: {obstacles.HasTile(targetCell)}");
                 path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
                 //******changed******* find 返回的路径首元素是小怪自己所在的格，先剔掉，否则第一帧会朝自己脚下走一步
                 if (path != null && path.Count > 0 && path[0] == grid.WorldToCell(transform.position)) path.RemoveAt(0);
@@ -49,17 +44,17 @@ public class Goblin : enemy, IAttackAble
         {
             clearWalkingState();
             animator.SetBool(isWalking, true);
-            if (selfRb.linearVelocityX < 0) animator.SetBool(isWalkingL, true);
-            else if (selfRb.linearVelocityX > 0) animator.SetBool(isWalkingR, true);
-            else if (selfRb.linearVelocityY < 0) animator.SetBool(isWalkingF, true);
-            else if (selfRb.linearVelocityY > 0) animator.SetBool(isWalkingB, true);
+            if (selfRb.linearVelocityX < -1E-3) animator.SetBool(isWalkingL, true);
+            else if (selfRb.linearVelocityX > 1E-3) animator.SetBool(isWalkingR, true);
+            else if (selfRb.linearVelocityY < -1E-3) animator.SetBool(isWalkingF, true);
+            if (selfRb.linearVelocityY > 1E-3) animator.SetBool(isWalkingB, true);
         }
         else animator.SetBool(isWalking, false);
     }
 
     void LateUpdate()
     {
-        if (healthBar != null && Camera.main != null) healthBar.transform.position = Camera.main.WorldToScreenPoint(transform.position);
+        if (healthBar != null && Camera.main != null) healthBar.transform.position = Camera.main.WorldToScreenPoint(new Vector3(transform.position.x,transform.position.y+HEALTH_BAR_OFFSET,transform.position.z));
     }
 
     void clearWalkingState()
@@ -117,10 +112,26 @@ public class Goblin : enemy, IAttackAble
             //******changed******* 原来这里没有 return，路径耗尽后紧接着还会执行 path[0]，必然 IndexOutOfRangeException
             return;
         }
-        var nPos = grid.CellToWorld(path[0]);
+        //******changed******* CellToWorld 返回的是格子左下角（正好压在格子边界上，追击时会围着角点来回过冲）；改用格心（tileAnchor 为 0.5,0.5）
+        var nPos = ground.GetCellCenterWorld(path[0]);
+        // nPos.x -= grid.cellSize.x/2;
+        // nPos.y -= grid.cellSize.y/2;
         selfRb.linearVelocity = new Vector2(nPos.x - transform.position.x, nPos.y - transform.position.y).normalized * speed;
         //******changed******* 原来每帧无条件 RemoveAt(0)，还没走到路点就把整条路吃光；改为进入该路点所在格后才删
-        if (grid.WorldToCell(transform.position) == path[0]) path.RemoveAt(0);
+        // if (isInCell(path[0],grid.cellSize,grid.WorldToCell(transform.position))) path.RemoveAt(0);
+        var t = grid.WorldToCell(transform.position);
+        // t.x -= (int)(grid.cellSize.x/2);
+        // t.y -= (int)(grid.cellSize.y/2);
+
+        if (t == path[0]) path.RemoveAt(0);
+        print(path.Count);
+    }
+
+    bool isInCell(Vector3Int cell_left , Vector3 cell_size, Vector3 pos)
+    {
+        // print(path.Count);
+        // print((pos.x >= cell_left.x && pos.x < cell_left.x + cell_size.x) && (pos.y >= cell_left.y && pos.y < cell_left.y + cell_size.y));
+        return (pos.x >= cell_left.x && pos.x < cell_left.x + cell_size.x) && (pos.y >= cell_left.y && pos.y < cell_left.y + cell_size.y);
     }
 
     public void attack(LivingEntity attacker, float damage)
