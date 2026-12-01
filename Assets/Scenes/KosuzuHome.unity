@@ -1320,7 +1320,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: maxHealth
-      value: 50
+      value: 1000
       objectReference: {fileID: 0}
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: chargeSpeed
@@ -1329,6 +1329,22 @@ PrefabInstance:
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: inventorySize
       value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: onEntityDie.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: onEntityHealthChanged.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: onEntityHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: onEntityHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: updateBar
       objectReference: {fileID: 0}
     - target: {fileID: 3739331690277166463, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2577,6 +2593,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 700132990}
+  - component: {fileID: 700132991}
   m_Layer: 0
   m_Name: swordSlashPool
   m_TagString: Untagged
@@ -2599,6 +2616,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1617595873}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &700132991
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 700132989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 426a56b3c8be9a74ca555a2899629e62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwordSlashPool
+  slashPrefab: {fileID: 1864094554196939514, guid: e2daf3390002fc147a1d47c230e07ab8, type: 3}
 --- !u!1 &744031049
 GameObject:
   m_ObjectHideFlags: 0
@@ -4511,7 +4541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac96c7b1aad3e7446ba1445fef01bb3e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameObjPoolManager
-  swordSlashPool: {fileID: 0}
+  swordSlashPool: {fileID: 700132991}
 --- !u!4 &1617595873
 Transform:
   m_ObjectHideFlags: 0

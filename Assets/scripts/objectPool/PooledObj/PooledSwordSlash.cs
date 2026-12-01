@@ -14,6 +14,13 @@ public class PooledSwordSlash : MonoBehaviour
     float timer;
     bool playing;
 
+    //******changed******* 帧序列改为在 Inspector 里拖好的引用（不走 Resources.Load），spriteRenderer 留空会自动 GetComponent
+    public SpriteRenderer spriteRenderer;
+    public Sprite[] frames;
+    public float frameRate = 20f;
+    int frameIndex;
+    float frameTimer;
+
     //******changed******* 原来的 Awake 只是配 particle.main.stopAction，现在不走粒子系统，整个去掉
 
     public void SetPool(IObjectPool<PooledSwordSlash> pool) => this.pool = pool;
@@ -25,14 +32,31 @@ public class PooledSwordSlash : MonoBehaviour
         transform.SetPositionAndRotation(postition,quaternion);
         this.animator = animator;
         gameObject.SetActive(true);
-        timer = effectDuration;
+        //******changed******* 从头开始播：重置帧序号与帧计时，并显示第 0 帧
+        if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();
+        frameIndex = 0;
+        frameTimer = 0f;
+        if (spriteRenderer != null && frames != null && frames.Length > 0) spriteRenderer.sprite = frames[0];
+        //******changed******* 存活时间优先按帧序列算（帧数 / 帧率），没配帧时退回 effectDuration
+        timer = (frames != null && frames.Length > 0 && frameRate > 0f) ? frames.Length / frameRate : effectDuration;
         playing = true;
     }
 
-    //******changed******* 新增：计时结束就复位攻击状态并归还池，等价于原来的 OnParticleSystemStopped
+    //******changed******* 计时结束就复位攻击状态并归还池，等价于原来的 OnParticleSystemStopped
     void Update()
     {
         if (!playing) return;
+        //******changed******* 按 frameRate 逐帧切图，切到最后一帧就停住，等计时结束后统一收尾
+        if (spriteRenderer != null && frames != null && frames.Length > 0 && frameRate > 0f)
+        {
+            frameTimer += Time.deltaTime;
+            while (frameTimer >= 1f / frameRate && frameIndex < frames.Length - 1)
+            {
+                frameTimer -= 1f / frameRate;
+                frameIndex++;
+                spriteRenderer.sprite = frames[frameIndex];
+            }
+        }
         timer -= Time.deltaTime;
         if (timer > 0f) return;
         playing = false;

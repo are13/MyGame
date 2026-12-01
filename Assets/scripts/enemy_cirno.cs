@@ -107,7 +107,7 @@ public class enemy_cirno : enemy, IAttackAble
                 case 2:
                     {
                         Vector2 temp = transform.position - player.transform.position;
-                        print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
+                        // print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
                         isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler( 0,0, Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x)));
                         cirnoBullet3 bullet = isReleasingIce.GetComponent<cirnoBullet3>();
                         bullet.spin(Random.Range(0f, 8196f));

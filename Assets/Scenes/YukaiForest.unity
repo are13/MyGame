@@ -4010,8 +4010,8 @@ Transform:
   m_GameObject: {fileID: 586227797}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.11, y: -0.1392, z: 0}
-  m_LocalScale: {x: 4.5304, y: 4.5304, z: 0.5663}
+  m_LocalPosition: {x: -0.1779, y: 0.6129, z: 0}
+  m_LocalScale: {x: 2.9307156, y: 2.9307156, z: 0.36633945}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1820953476}
@@ -4069,12 +4069,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   healthBar: {fileID: 1253535796}
+  isAttackState: 0
   attackRange: 1.5
   grid: {fileID: 1925722517}
   obstacles: {fileID: 222887309}
   ground: {fileID: 533731846}
   HEALTH_BAR_OFFSET: 2.3
   pathFindGap: 0.5
+  arriveDistance: 0.1
+  slashPosition: 1.19
 --- !u!50 &586227801
 Rigidbody2D:
   serializedVersion: 5
@@ -4990,7 +4993,7 @@ Transform:
   m_GameObject: {fileID: 2049933150}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.2, y: 0.72, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5030,7 +5033,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.068683624, y: 0.17858076}
+  m_Offset: {x: 0.008453369, y: 0.11166048}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -5040,7 +5043,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.1373672, y: 0.6153631}
+  m_Size: {x: 0.66893005, y: 0.48152256}
   m_EdgeRadius: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

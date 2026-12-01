@@ -6,7 +6,7 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.Tilemaps;
 
-public class Player : LivingEntity
+public class Player : LivingEntity, IAttackAble
 {
 
     public float chargeSpeed;
@@ -465,6 +465,13 @@ public class Player : LivingEntity
     public void setSelected(int idx) {
         idxSelected = idx;
         GameManager.manager.dragManager.startDragging(storer,idx,storer.getItem(idx));
+    }
+
+    public void attack(LivingEntity attacker,float damage)
+    {
+        print($"attacker:{attacker},damage:{damage}");
+        if(attacker == this) return;
+        hurt(damage);
     }
 }
 
