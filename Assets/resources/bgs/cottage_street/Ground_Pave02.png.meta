@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 89
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -103,10 +103,10 @@ TextureImporter:
       name: Ground_Pave02_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 582
-        width: 386
-        height: 89
+        x: 3
+        y: 579
+        width: 90
+        height: 92
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -125,12 +125,12 @@ TextureImporter:
       name: Ground_Pave02_1
       rect:
         serializedVersion: 2
-        x: 384
-        y: 526
-        width: 97
-        height: 28
-      alignment: 9
-      pivot: {x: 0.4995221, y: -0.15383694}
+        x: 387
+        y: 528
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -258,9 +258,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 386
-        y: 383
-        width: 94
-        height: 142
+        y: 455
+        width: 72
+        height: 72
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -543,10 +543,10 @@ TextureImporter:
       name: Ground_Pave02_20
       rect:
         serializedVersion: 2
-        x: 388
-        y: 555
-        width: 93
-        height: 117
+        x: 385
+        y: 578
+        width: 91
+        height: 93
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -557,6 +557,94 @@ TextureImporter:
       bones: []
       spriteID: 1cf593125e8ebea4b8a3334f33cd527c
       internalID: 208560276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Pave02_21
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 386
+        width: 69
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fcf56659d7d04a45b4ec222854c0035
+      internalID: 432109301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Pave02_22
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 577
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bdd6e0ae3b67e14e81639f6b8a23539
+      internalID: -67012002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Pave02_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 578
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b6137b53b896644933d7d69a5fc6f2
+      internalID: 1810473733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Pave02_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 579
+        width: 98
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43907e4315dc0204e9ceac23f2340ec4
+      internalID: -914019316
       vertices: []
       indices: 
       edges: []
@@ -589,6 +677,10 @@ TextureImporter:
       Ground_Pave02_19: 512075542
       Ground_Pave02_2: 59980093
       Ground_Pave02_20: 208560276
+      Ground_Pave02_21: 432109301
+      Ground_Pave02_22: -67012002
+      Ground_Pave02_23: 1810473733
+      Ground_Pave02_24: -914019316
       Ground_Pave02_3: 1370799969
       Ground_Pave02_4: 1082170194
       Ground_Pave02_5: 1094713770

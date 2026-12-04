@@ -92,7 +92,7 @@ public static class AStarPathFinder
         return path;
     }
 
-    static bool isValidCell(Vector3Int pos, Tilemap grounds, Tilemap obstacles) => !obstacles.HasTile(pos) && grounds.HasTile(pos);
+    public static bool isValidCell(Vector3Int pos, Tilemap grounds, Tilemap obstacles) => !obstacles.HasTile(pos) && grounds.HasTile(pos);
     //******changed******* 曼哈顿距离应为 |dx| + |dy|，原来写成减号，|dy|>|dx| 时会算出负的 h
     static int getDistance(Node start, Node target) => Mathf.Abs(target.pos.x - start.pos.x) + Mathf.Abs(target.pos.y - start.pos.y);
 }

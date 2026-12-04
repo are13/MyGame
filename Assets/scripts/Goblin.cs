@@ -2,15 +2,14 @@
 
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Pool;
 using UnityEngine.Tilemaps;
 
 public class Goblin : enemy, IAttackAble
 {
 
     public float attackRange;
-    public Grid grid;
-    public Tilemap obstacles;
-    public Tilemap ground;
+
     public float HEALTH_BAR_OFFSET;
     List<Vector3Int> path;
     public float pathFindGap = 0.5f;
@@ -21,6 +20,7 @@ public class Goblin : enemy, IAttackAble
     // public readonly int attackPointAnime = Animator.StringToHash("AttackPoint");
     float pathFindTimer;
     WalkingDirState walkingDir;
+    IObjectPool<Goblin> ownPool;
     // public LivingEntity target;
 
     protected override void FixedUpdate()
@@ -97,7 +97,7 @@ public class Goblin : enemy, IAttackAble
         {
             if (e.gameObject.TryGetComponent<IAttackAble>(out var attackAble))
             {
-                if (e.gameObject == gameObject) continue;
+                if (e.gameObject == gameObject || attackAble is enemy) continue;
                 attackAble.attack(this, damage);
             }
         }
@@ -184,6 +184,19 @@ public class Goblin : enemy, IAttackAble
         // print("Invoked");
         animator.SetBool(isAttacking, false);
         isAttackState = false;
+    }
+
+
+
+    public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
+
+    public override void onSpawn(Vector3 position, float hp=-1, float maxHp=-1)
+    {
+
+        base.onSpawn(position,hp,maxHp);
+        isAttackState = false;
+        updateWalkingState(false);
+        walkingDir = WalkingDirState.STOP;
     }
 
 }

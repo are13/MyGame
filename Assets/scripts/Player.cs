@@ -48,8 +48,9 @@ public class Player : LivingEntity, IAttackAble
     static readonly int isCharging = Animator.StringToHash("isCharging");
     // Vector2 selecting = new Vector2();
 
-    void Awake()
+    protected override void Awake()
     {
+        base.Awake();
         DontDestroyOnLoad(transform.parent.gameObject);
     }
 

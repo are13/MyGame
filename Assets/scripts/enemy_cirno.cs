@@ -17,11 +17,6 @@ public class enemy_cirno : enemy, IAttackAble
     float walkTimer;
     // Rigidbody2D selfRb;
 
-    void Awake()
-    {
-
-    }
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
     {

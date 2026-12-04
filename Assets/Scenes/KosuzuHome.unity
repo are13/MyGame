@@ -1232,11 +1232,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 125456164438389868, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.021711
+      value: 25.241713
       objectReference: {fileID: 0}
     - target: {fileID: 125456164438389868, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -20.784178
+      value: -20.954178
       objectReference: {fileID: 0}
     - target: {fileID: 2412556926167855183, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: inventorySize
@@ -1281,6 +1281,26 @@ PrefabInstance:
     - target: {fileID: 2504024237410229205, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722623743392987786, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.276368
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722623743392987786, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.276368
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722623743392987786, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.276368
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722623743392987786, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2722623743392987786, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: 2846848607910130434, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1348,11 +1368,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3739331690277166463, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.021711
+      value: 25.241713
       objectReference: {fileID: 0}
     - target: {fileID: 3739331690277166463, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -20.784178
+      value: -20.954178
       objectReference: {fileID: 0}
     - target: {fileID: 4134579972939991464, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_Name
@@ -1388,11 +1408,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6885174539995828033, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.4713244
+      value: -1.54
       objectReference: {fileID: 0}
     - target: {fileID: 6885174539995828033, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.98
+      value: -3.04
       objectReference: {fileID: 0}
     - target: {fileID: 6885174539995828033, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2329,11 +2349,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 157914347525650795, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.0603
+      value: 3.53
       objectReference: {fileID: 0}
     - target: {fileID: 157914347525650795, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.1511
+      value: -0.63
       objectReference: {fileID: 0}
     - target: {fileID: 157914347525650795, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5351,7 +5371,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
   from: KosuzuHome
   to: CottageStreet
-  teleportal_point: 
+  teleportal_point: p1
 --- !u!61 &1853752228
 BoxCollider2D:
   m_ObjectHideFlags: 0
