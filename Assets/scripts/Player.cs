@@ -234,9 +234,11 @@ public class Player : LivingEntity, IAttackAble
             {
 
                 var temp = storer.getItem(idxSelected);
-                if (temp != null && temp is IUsable usable)
+                print(temp);
+                if (temp != null && temp.item is IUsable usable)
                 {
 
+                    print("usable");
                     usable.use(this, temp);
                     temp.amount--;
                     if (temp.amount < 0) storer.setItem(idxSelected, null);
