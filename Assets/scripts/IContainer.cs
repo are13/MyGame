@@ -6,7 +6,6 @@ using UnityEngine;
 
 public interface IContainer
 {
-    
     void openContainer();
 
     void closeContainer();

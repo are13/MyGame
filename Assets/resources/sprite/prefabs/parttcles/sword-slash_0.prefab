@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5316305662919413023}
   - component: {fileID: 3911077344041047535}
+  - component: {fileID: 4282003641196678917}
   m_Layer: 13
   m_Name: sword-slash_0
   m_TagString: Particle
@@ -91,3 +92,24 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &4282003641196678917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864094554196939514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639663a99db8dc6469f6de81fca88fb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PooledSwordSlash
+  effectDuration: 0.3
+  spriteRenderer: {fileID: 3911077344041047535}
+  frames:
+  - {fileID: 9153436397326096152, guid: f96b9628a808914489058edca87ed6dd, type: 3}
+  - {fileID: -4016621256867722805, guid: f96b9628a808914489058edca87ed6dd, type: 3}
+  - {fileID: -7194126959036660144, guid: f96b9628a808914489058edca87ed6dd, type: 3}
+  - {fileID: -2004102087285236185, guid: f96b9628a808914489058edca87ed6dd, type: 3}
+  - {fileID: -2803572860769364624, guid: f96b9628a808914489058edca87ed6dd, type: 3}
+  frameRate: 20

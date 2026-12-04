@@ -32,8 +32,13 @@ public abstract class Bullet : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
 
-            collision.gameObject.GetComponent<Player>().hurt(baseDamage * owner.getDamage());
-            Destroy(gameObject);
+            if (collision is IAttackAble attackAble)
+            {
+
+
+                attackAble.attack(owner, baseDamage * owner.getDamage());
+                Destroy(gameObject);
+            }
         }
     }
 

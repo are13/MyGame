@@ -15,20 +15,15 @@ public class enemy_cirno : enemy, IAttackAble
     // public List<LootData> LootList = new List<LootData>();
     public LootTable lootTable;
     float walkTimer;
-    Rigidbody2D cirnoRb;
-
-    void Awake()
-    {
-
-    }
+    // Rigidbody2D selfRb;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
     {
         base.Start();
         attackTimer = attackCD;
-        cirnoRb = GetComponent<Rigidbody2D>();
-        // print(cirnoRb == null);
+        selfRb = GetComponent<Rigidbody2D>();
+        // print(selfRb == null);
 
         // LootList.Add(new LootData(Items.ICED_FROG, 1, 1, 3));
         // LootList.Add(new LootData(Items.SCROLL_SPEED, 1, 1, 1));
@@ -38,10 +33,10 @@ public class enemy_cirno : enemy, IAttackAble
     protected override void Update()
     {
 
-        if (cirnoRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
+        if (selfRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
         else animator.SetBool(isWalking, true);
 
-        if (cirnoRb.linearVelocityX > 0) transform.eulerAngles = new Vector3(0, 180, 0);
+        if (selfRb.linearVelocityX > 0) {transform.eulerAngles = new Vector3(0, 180, 0);}
         else transform.eulerAngles = new Vector3(0, 0, 0);
 
     }
@@ -56,13 +51,13 @@ public class enemy_cirno : enemy, IAttackAble
             // print("aaaaa");
             animator.SetBool(isAttacking, true);
             attackTimer = attackCD;
-            cirnoRb.linearVelocity = Vector2.zero;
+            selfRb.linearVelocity = Vector2.zero;
             // print(attackTimer);
         }
 
         if (isReleasingIce == null)
         {
-            cirnoRb.constraints = RigidbodyConstraints2D.None;
+            selfRb.constraints = RigidbodyConstraints2D.None;
             if (walkTimer <= 0 && Random.Range(0, 100) <= 60)
             {
                 walk();
@@ -107,12 +102,12 @@ public class enemy_cirno : enemy, IAttackAble
                 case 2:
                     {
                         Vector2 temp = transform.position - player.transform.position;
-                        print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
+                        // print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
                         isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler( 0,0, Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x)));
                         cirnoBullet3 bullet = isReleasingIce.GetComponent<cirnoBullet3>();
                         bullet.spin(Random.Range(0f, 8196f));
-                        cirnoRb.constraints = RigidbodyConstraints2D.FreezePosition;
-                        cirnoRb.linearVelocity = Vector2.zero;
+                        selfRb.constraints = RigidbodyConstraints2D.FreezePosition;
+                        selfRb.linearVelocity = Vector2.zero;
                         break;
                     }
             }
@@ -129,7 +124,7 @@ public class enemy_cirno : enemy, IAttackAble
             float distance = (player.transform.position - transform.position).magnitude;
             Vector3 dir = (player.transform.position - transform.position).normalized;
 
-            cirnoRb.linearVelocity += (Vector2)dir * speed * ((distance <= dirGap) ? 1f : -1f);
+            selfRb.linearVelocity += (Vector2)dir * speed * ((distance <= dirGap) ? 1f : -1f);
         }
     }
 
