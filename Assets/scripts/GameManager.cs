@@ -138,7 +138,7 @@ public class GameManager : MonoBehaviour
         fading.color = temp;
     }
 
-    public ItemStack spawnItem(LootData loot, Vector2 pos)
+    public ItemStack spawnItem(LootData loot, Vector2 pos,bool isDrop = true)
     {
         print($"passed {pos}");
         var chanceGet = UnityEngine.Random.Range(0, 1);
@@ -146,9 +146,10 @@ public class GameManager : MonoBehaviour
         {
 
             var amount = UnityEngine.Random.Range(loot.minAmount, loot.maxAmount);
-            var temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
+            GameObject temp = null;
+            if(isDrop) temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
             var stack = new ItemStack(ItemDataInitializer.read[loot.item.id], amount);
-            temp.GetComponent<ItemData>().create(stack);
+            temp?.GetComponent<ItemData>().create(stack);
             itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
             return stack;
         }

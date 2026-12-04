@@ -18,7 +18,7 @@ public class LootChestEntity : ChestEntity
                 foreach (var loot in table.loots)
                 {
 
-                    var stack = GameManager.manager.spawnItem(loot, Vector2.zero);
+                    var stack = GameManager.manager.spawnItem(loot, Vector2.zero, false);
                     itemStorer.addItem(stack);
                 }
             }

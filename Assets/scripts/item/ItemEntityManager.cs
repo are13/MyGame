@@ -19,8 +19,8 @@ public class ItemEntityManager : MonoBehaviour
     public void addNewItemEntity(ItemEntity itemEntity)
     {
         
-        print($"player {GameManager.manager.player.transform.position}");
-        print($"item {itemEntity.entity.transform.position}");
+        // print($"player {GameManager.manager.player.transform.position}");
+        // print($"item {itemEntity.entity.transform.position}");
         itemEntities.Add(itemEntity);
     }
 
