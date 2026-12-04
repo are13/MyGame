@@ -13,8 +13,9 @@ public class ChestEntity : MonoBehaviour, IContainer, IInteractable
     // public int old_selected = 0;
     public int id;
     public int maxCount;
-    bool hasInit;
-    ItemStorer itemStorer;
+    public string displayName;
+    // protected bool hasInit;
+    protected ItemStorer itemStorer;
     // List<ItemStack> items = new List<ItemStack>();
 
     public ItemStorer GetItemStorer => itemStorer;
@@ -22,22 +23,18 @@ public class ChestEntity : MonoBehaviour, IContainer, IInteractable
     void Start()
     {
         itemStorer = new ItemStorer(maxCount);
-        
+
     }
 
-    public String getDisplayName()
-    {
-
-        return "Shelf";
-    }
+    public string getDisplayName() => displayName.Length > 0 ? displayName : "Chest";
 
     public int getId()
     {
-        
+
         return id;
     }
 
-    public void interact(Player player)
+    public virtual void interact(Player player)
     {
 
         GameManager.manager.containerManager.open(this);
@@ -48,7 +45,7 @@ public class ChestEntity : MonoBehaviour, IContainer, IInteractable
     {
 
         panel.gameObject.SetActive(true);
-        panel.init(maxCount,itemStorer);
+        panel.init(maxCount, itemStorer);
     }
 
     public void updateSelected(int idx)
@@ -58,8 +55,8 @@ public class ChestEntity : MonoBehaviour, IContainer, IInteractable
 
     public void updateClicked(int idx)
     {
-        
-        GameManager.manager.dragManager.startDragging(itemStorer,idx);
+
+        GameManager.manager.dragManager.startDragging(itemStorer, idx);
     }
 
     public void closeContainer()

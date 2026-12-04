@@ -19,7 +19,7 @@ public class GameManager : MonoBehaviour
     [Header("Transition")]
     public Image fading;
     public float transitionTime = 0.5f;
-    
+
     [Header("Managers")]
     public Prompt promptManager;
     public DialogManager dialogManager;
@@ -39,15 +39,15 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
-        
+
         if (manager == null)
         {
             manager = this;
             DontDestroyOnLoad(gameObject);
         }
-        else if(manager != this)
+        else if (manager != this)
         {
-            
+
             Destroy(gameObject);
         }
 
@@ -72,22 +72,22 @@ public class GameManager : MonoBehaviour
         print($"is frozen : {isFrozen}");
     }
 
-    public void transformScene(String name,string point)
+    public void transformScene(String name, string point)
     {
-        
+
         if (isTranforming)
         {
             return;
         }
-        StartCoroutine(FadeAndLoad(name,point));
-        
+        StartCoroutine(FadeAndLoad(name, point));
+
         // saveCurrentScene()
     }
 
     private IEnumerator FadeAndLoad(string name, string point)
     {
-        
-        yield return StartCoroutine(Fade(0f,1f));
+
+        yield return StartCoroutine(Fade(0f, 1f));
 
         gameSaveManager.saving();
 
@@ -95,7 +95,7 @@ public class GameManager : MonoBehaviour
 
         while (!loading.isDone)
         {
-            
+
             yield return null;
         }
 
@@ -105,31 +105,31 @@ public class GameManager : MonoBehaviour
 
         foreach (var obj in SceneManager.GetActiveScene().GetRootGameObjects())
         {
-            if(point == null) break;
+            if (point == null) break;
             // print(obj.name);
-            if(obj.name.Equals(point))
+            if (obj.name.Equals(point))
             {
-                
+
                 // print("found");
                 GameManager.manager.player.transform.position = obj.transform.position;
                 break;
             }
         }
 
-        yield return StartCoroutine(Fade(1f,0f));
+        yield return StartCoroutine(Fade(1f, 0f));
         isTranforming = false;
     }
 
-    private IEnumerator Fade(float from,float to)
+    private IEnumerator Fade(float from, float to)
     {
-        
+
         float timer = 0f;
         var temp = fading.color;
-        while(timer < transitionTime)
+        while (timer < transitionTime)
         {
-            
+
             timer += Time.unscaledDeltaTime;
-            temp.a = Mathf.Lerp(from,to,timer/transitionTime);
+            temp.a = Mathf.Lerp(from, to, timer / transitionTime);
             fading.color = temp;
             yield return null;
         }
@@ -138,24 +138,33 @@ public class GameManager : MonoBehaviour
         fading.color = temp;
     }
 
-    public void spawnItem(LootData loot, Vector2 pos)
+    public ItemStack spawnItem(LootData loot, Vector2 pos)
     {
-
         print($"passed {pos}");
-        var temp = Instantiate<GameObject>(loot.item.preFab,pos,Quaternion.identity);
-        temp.GetComponent<ItemData>().create(new ItemStack(ItemDataInitializer.read[loot.item.id],loot.minAmount));
-        itemEntityManager.addNewItemEntity(new ItemEntity(temp,pos)); 
+        var chanceGet = UnityEngine.Random.Range(0, 1);
+        if (chanceGet <= loot.chance)
+        {
+
+            var amount = UnityEngine.Random.Range(loot.minAmount, loot.maxAmount);
+            var temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
+            var stack = new ItemStack(ItemDataInitializer.read[loot.item.id], amount);
+            temp.GetComponent<ItemData>().create(stack);
+            itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
+            return stack;
+        }
+
+        return null;
     }
 
     public void pickItem(GameObject loot)
     {
-        
-        
+
+
     }
 
     public void startGame()
     {
-        
+
         SceneManager.LoadScene("KosuzuHome");
 
     }

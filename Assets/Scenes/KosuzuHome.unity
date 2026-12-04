@@ -5494,6 +5494,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3033215500233307661, guid: 7b7ae4796d6aeb64383016de8da16619, type: 3}
+      propertyPath: displayName
+      value: shelves
+      objectReference: {fileID: 0}
     - target: {fileID: 5623794364204443571, guid: 7b7ae4796d6aeb64383016de8da16619, type: 3}
       propertyPath: m_Name
       value: shelves

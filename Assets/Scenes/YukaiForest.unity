@@ -5150,6 +5150,10 @@ PrefabInstance:
       propertyPath: maxCount
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 3639782106507043868, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
+      propertyPath: displayName
+      value: chest
+      objectReference: {fileID: 0}
     - target: {fileID: 7669412961359085352, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
       propertyPath: m_Name
       value: container
@@ -5250,16 +5254,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3639782106507043868, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7669412961359085352, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 617689149}
   m_SourcePrefab: {fileID: 100100000, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
 --- !u!224 &617689147 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 9058434454281392957, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
   m_PrefabInstance: {fileID: 617689146}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &617689148 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7669412961359085352, guid: 1f51809c0175b3e4181a9f649d94ab48, type: 3}
+  m_PrefabInstance: {fileID: 617689146}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &617689149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 617689148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91814dd036879054588153ce6bf89362, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootChestEntity
+  panel: {fileID: 1683668618}
+  id: 0
+  maxCount: 8
+  displayName: loot chest
+  lootTable: {fileID: 11400000, guid: 718d237b6b1a7ba4e82486629e710251, type: 2}
 --- !u!1 &631207528
 GameObject:
   m_ObjectHideFlags: 0
