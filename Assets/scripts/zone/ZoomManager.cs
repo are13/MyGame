@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Net.NetworkInformation;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Tilemaps;
@@ -18,6 +19,7 @@ public class ZoneManager : MonoBehaviour
     public List<GameObject> prePlaced;
     public List<GameObject> doors;
     public List<Vector3> startPoint;
+    public List<GameObject> chests;
     public BoxCollider2D box;
     public GameObject[] scales;
     Vector3Int minP, maxP;
@@ -26,7 +28,8 @@ public class ZoneManager : MonoBehaviour
     float WaveGap = 3f;
     float WaveTimer;
     int left;
-    bool isWaveFinished = true;
+    //********changed********* 初始值改回 false：波次只由"玩家进房间"或"上一波清完"驱动，不要一加载就开刷
+    bool isWaveFinished = false;
     bool isFinished = false;
     List<enemy> shouldKill = new List<enemy>(1);
     // public List<GameObject> lockedEntity;
@@ -62,6 +65,7 @@ public class ZoneManager : MonoBehaviour
         // if (shouldKill.Count > 0)
         //     print($"monster : {ground.WorldToCell(shouldKill.First().transform.position)}");
 
+        // print($"left : {left}");
     }
 
     void FixedUpdate()
@@ -72,8 +76,9 @@ public class ZoneManager : MonoBehaviour
             WaveTimer -= Time.deltaTime;
             if (WaveTimer <= 0)
             {
-                moveNextWave();
+                //********changed********* 先关标志再刷下一波：spawnWave 中途抛异常时标志已被复位，不会每帧重复刷
                 isWaveFinished = false;
+                moveNextWave();
             }
         }
     }
@@ -131,9 +136,10 @@ public class ZoneManager : MonoBehaviour
         }
         int count = 1;
 
-        if (waveController.leftWaves <= 1) count = left;
+        if (waveController.leftWaves <= 0) count = left;
         else count = UnityEngine.Random.Range(currentWave.minSpawn, currentWave.maxSpawn);
 
+        print($"the wave : {count}");
         List<Vector3Int> selected = new List<Vector3Int>();
 
         for (int i = 0; i < count + 10; i++)
@@ -162,9 +168,13 @@ public class ZoneManager : MonoBehaviour
 
                 int spawnCount = UnityEngine.Random.Range(data.minAmount, Mathf.Min(data.maxAmount, spawned));
                 enemy e = (enemy)GameManager.manager.gameObjPoolManager.spawnLivingEntity(data.entity, grid.GetCellCenterWorld(selected[pos]), -1, -1);
-
-                e.onEntityDie.AddListener(UpdateProcess);
-                e.init(grid, ground, obstacles);
+                //********changed********* 池返回 null（prefab 没挂 LivingEntity 等）时跳过这一只，别让 NRE 打断整波
+                if (e != null)
+                {
+                    e.onEntityDie.AddListener(UpdateProcess);
+                    e.init(grid, ground, obstacles);
+                    shouldKill.Add(e);
+                }
                 pos++;
                 spawned--;
             }
@@ -183,9 +193,15 @@ public class ZoneManager : MonoBehaviour
     public void UpdateProcess(LivingEntity enemy)
     {
 
-        left--;
         enemy?.onEntityDie.RemoveListener(UpdateProcess);
-        if (left <= 0)
+
+        if (enemy is enemy enemy1)
+        {
+            left--;
+            shouldKill.Remove(enemy1);
+        }
+        print($"left : {left} ; shouldKill : {shouldKill.Count}");
+        if (shouldKill.Count <= 0)
         {
             isWaveFinished = true;
             WaveTimer = WaveGap;
@@ -193,7 +209,7 @@ public class ZoneManager : MonoBehaviour
         }
 
         // print("die");
-        if (waveController.process >= 1)
+        if (waveController.process >= 1 || left <= 0)
         {
 
             onFinishedZone();
@@ -209,6 +225,11 @@ public class ZoneManager : MonoBehaviour
         {
 
             door.SetActive(false);
+        }
+
+        foreach (var chest in chests)
+        {
+            chest.SetActive(true);
         }
     }
 

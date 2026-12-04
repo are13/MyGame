@@ -53,6 +53,7 @@ public class GameSaveManager : MonoBehaviour
         {
 
             var st = obj.GetItemStorer;
+            if(!scene.containers.ContainsKey(obj.id)) continue; 
             foreach (var item in scene.containers[obj.id])
             {
                 st.setItem(item.idx, new ItemStack(ItemDataInitializer.read[item.stackData.itemId], item.stackData.amount));

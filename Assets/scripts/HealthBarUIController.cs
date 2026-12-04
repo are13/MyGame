@@ -49,6 +49,12 @@ public class HealthBarUIController : MonoBehaviour
         }
     }
 
+    public void onSpawn()
+    {
+        
+        gameObject.SetActive(true);
+    }
+
     public void removeObj(LivingEntity entity)
     {
         // print("invoked");

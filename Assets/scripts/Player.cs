@@ -470,7 +470,7 @@ public class Player : LivingEntity, IAttackAble
 
     public void attack(LivingEntity attacker,float damage)
     {
-        print($"attacker:{attacker},damage:{damage}");
+        // print($"attacker:{attacker},damage:{damage}");
         if(attacker == this) return;
         hurt(damage);
     }

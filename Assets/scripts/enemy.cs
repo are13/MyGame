@@ -90,6 +90,7 @@ public abstract class enemy : LivingEntity
     {
         base.onSpawn(position, hp, maxHp);
         healthBarCs.init(maxHealth,currentHealth);
+        healthBarCs.onSpawn();
     }
 }
 

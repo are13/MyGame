@@ -20,7 +20,7 @@ public class Goblin : enemy, IAttackAble
     // public readonly int attackPointAnime = Animator.StringToHash("AttackPoint");
     float pathFindTimer;
     WalkingDirState walkingDir;
-    IObjectPool<Goblin> ownPool;
+    // IObjectPool<Goblin> ownPool;
     // public LivingEntity target;
 
     protected override void FixedUpdate()
@@ -173,7 +173,7 @@ public class Goblin : enemy, IAttackAble
 
         if (attacker == this) return;
         hurt(damage);
-        if (currentHealth <= 0) Destroy(gameObject, 0.4f);
+        // if (currentHealth <= 0) Destroy(gameObject, 0.4f);
     }
 
     public virtual Vector3Int getPos() => grid.WorldToCell(transform.position);
@@ -188,7 +188,7 @@ public class Goblin : enemy, IAttackAble
 
 
 
-    public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
+    // public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
 
     public override void onSpawn(Vector3 position, float hp=-1, float maxHp=-1)
     {
@@ -197,6 +197,15 @@ public class Goblin : enemy, IAttackAble
         isAttackState = false;
         updateWalkingState(false);
         walkingDir = WalkingDirState.STOP;
+    }
+
+    public override void hurt(float damage)
+    {
+        base.hurt(damage);
+        if (currentHealth <= 0)
+        {
+            ownPool?.Release(this);
+        }
     }
 
 }

@@ -13,13 +13,14 @@ public class LivingEntity : MonoBehaviour
     public float hurtCD;
     public float attackCD;
     public string PreFab;
-    IObjectPool<LivingEntity> ownPool;
-
+    
+    protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
     protected Animator animator;
     protected float HurtTimer;
     protected float attackTimer;
     protected Rigidbody2D selfRb;
+    protected bool isDie = false;
 
     public float getMaxHealth => maxHealth;
 
@@ -68,7 +69,7 @@ public class LivingEntity : MonoBehaviour
     public virtual void hurt(float _damage)
     {
         // print("hurt");
-        if (HurtTimer > 0) return;
+        if (isDie || HurtTimer > 0) return;
         currentHealth -= _damage;
         onEntityHealthChanged?.Invoke(currentHealth, _damage);
         HurtTimer = hurtCD;
@@ -76,6 +77,7 @@ public class LivingEntity : MonoBehaviour
         if (currentHealth <= 0)
         {
             onEntityDie?.Invoke(this);
+            isDie = true;
 
         }
     }
@@ -106,7 +108,8 @@ public class LivingEntity : MonoBehaviour
         selfRb.linearVelocity = Vector2.zero;
 
         gameObject.SetActive(true);
-
+        
+        isDie = false;
         transform.position = position;
         if (maxHp > 0) { maxHealth = maxHp;}
 
