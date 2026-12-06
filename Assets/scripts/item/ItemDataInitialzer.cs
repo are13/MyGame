@@ -41,10 +41,29 @@ public class ItemDataInitializer : MonoBehaviour
                         construt(typeof(Level1Key), data);
                         break;
                     }
+                case "spell_bullet":
+                    {
+
+                        construt(typeof(SpellBulletItem), data);
+                        break;
+                    }
             }
 
 
         }
+
+        //********changed********* 子弹物品兜底注册：还没建 items/spell_bullet.asset 时，代码先造一个，保证能叠、能扣、能进背包
+        // 以后建了正式 asset（带图标 / 掉落 prefab），上面循环会先把同名 id 注册进去，这里自然跳过。
+        // 图标和掉落 prefab 按项目的 Resources 约定路径去捞：有就用，没有就是 null（不影响叠/扣，只是暂时没有掉落物）
+        // if (!read.ContainsKey(Items.SPELL_BULLET_ID))
+        // {
+
+        //     read.Add(Items.SPELL_BULLET_ID, new SpellBulletItem(
+        //         Items.SPELL_BULLET_ID,
+        //         Resources.Load<GameObject>(Items.path_prefab + Items.SPELL_BULLET_ID),
+        //         Resources.Load<Sprite>(Items.path_icon + Items.SPELL_BULLET_ID),
+        //         "Spell Bullet", "符卡的弹药，使用符卡时消耗。", 999, ItemTypes.MISC));
+        // }
     }
     void construt(Type type, itemLoadData data)
     {

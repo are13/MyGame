@@ -965,6 +965,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -20.954178
       objectReference: {fileID: 0}
+    - target: {fileID: 1936655820934688227, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: smooth
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1936655820934688227, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: smoothSpeed
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 2412556926167855183, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: inventorySize
       value: 12
@@ -1067,7 +1075,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: maxHealth
-      value: 1000
+      value: 600
       objectReference: {fileID: 0}
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: chargeSpeed

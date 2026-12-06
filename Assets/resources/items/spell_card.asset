@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c38ffaf734b052f478e15f1ebdc406af, type: 3}
+  m_Name: spell_card
+  m_EditorClassIdentifier: Assembly-CSharp::itemLoadData
+  id: spell_card
+  displayName: Spell Cards
+  description: attack to shoot 3 spell bullet.
+  maxStackNum: 1
+  icon: {fileID: -385704499790416468, guid: 46bd63e967c992444b97725d8eec855b, type: 3}
+  type: 3
+  preFab: {fileID: 3951123672961828238, guid: 34c3b54c792083c409e21516a8b213bd, type: 3}
