@@ -17,7 +17,9 @@ public class LivingEntity : MonoBehaviour
     public GameObject healthBar;
     public bool doesHealthBarFollow = false;
     public float HEALTH_BAR_OFFSET;
-    
+    public Camera cameraCache;
+
+
     protected HealthBarUIController healthBarCs;
     protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
@@ -40,9 +42,8 @@ public class LivingEntity : MonoBehaviour
 
     protected virtual void Start()
     {
-
-
-        currentHealth = maxHealth;
+        currentHealth = maxHealth;        
+        cameraCache = Camera.main;
     }
 
     protected virtual void Update()
@@ -54,9 +55,9 @@ public class LivingEntity : MonoBehaviour
 
         if (doesHealthBarFollow && healthBar != null && Camera.main != null)
         {
-            
-            var targetPos = Camera.main.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
-            healthBar.transform.position = Vector3.Lerp(healthBar.transform.position,targetPos,0.5f);
+
+            var targetPos = cameraCache.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
+            healthBar.transform.position = Vector3.Lerp(healthBar.transform.position, targetPos, 0.5f);
         }
     }
 
@@ -145,7 +146,7 @@ public class LivingEntity : MonoBehaviour
 
     public virtual void afterDie()
     {
-        
+
         // print(dieAnimationTimer);
         // if (dieAnimationTimer <= 0)
         // {

@@ -45,7 +45,6 @@ public class Player : LivingEntity, IAttackAble
     bool isImmune = false;
     Vector2 move;
     Animator playerAnime;
-    //********changed********* 原来是 float currentPower 缓存，现在数值统一由 PowerSystem 持有，避免两份状态不同步
     static readonly int isWalking = Animator.StringToHash("isWalking");
     static readonly int isAttacking = Animator.StringToHash("isAttacking");
     static readonly int isCharging = Animator.StringToHash("isCharging");
