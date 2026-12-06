@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c38ffaf734b052f478e15f1ebdc406af, type: 3}
   m_Name: spell_card
   m_EditorClassIdentifier: Assembly-CSharp::itemLoadData
-  id: spell_card
+  id: spell_cards
   displayName: Spell Cards
   description: attack to shoot 3 spell bullet.
   maxStackNum: 1

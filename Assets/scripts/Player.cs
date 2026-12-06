@@ -226,7 +226,8 @@ public class Player : LivingEntity, IAttackAble
 
                 var temp = storer.getItem(idxSelected);
                 // print(temp);
-                if (temp != null && temp.item is IUsable usable)
+                //********changed********* 左键道具（符卡）不走右键分支：否则拿着符卡右键放不出冲刺，还会被下面那行扣掉一个
+                if (temp != null && temp.item is IUsable usable && temp.item is not ILeftClickUsable)
                 {
 
                     print("usable");
@@ -248,8 +249,17 @@ public class Player : LivingEntity, IAttackAble
         if (attackTimer <= 0 && Mouse.current.leftButton.isPressed)
         {
 
-            attack();
             attackTimer = attackCD;
+
+            //********changed********* 左键优先用"左键道具"（符卡），手上不是这类道具就还是普通近战
+            var selected = storer.getItem(idxSelected);
+            if (selected != null && selected.item is ILeftClickUsable leftClickUsable)
+            {
+
+                playerAnime.SetBool(isAttacking, true);
+                leftClickUsable.use(this, selected);
+            }
+            else attack();
         }
 
         if(grid != null && ground != null && obstacles != null)
@@ -325,7 +335,7 @@ public class Player : LivingEntity, IAttackAble
         if (collision.gameObject.CompareTag("item"))
         {
             ItemData temp = collision.gameObject.GetComponent<ItemData>();
-            if (temp.s != null)
+            if (temp?.s != null)
             {
                 if (pickItem(temp.s)) GameManager.manager.itemEntityManager.removeItemEntity(collision.gameObject);
             }
@@ -473,6 +483,19 @@ public class Player : LivingEntity, IAttackAble
     public ItemStorer getIventory() => storer;
     //********changed********* 转发到 PowerSystem，外部接口保持原样
     public float getCurrentPower => power.current;
+
+    //********changed********* 鼠标瞄准方向（世界空间、已归一化）：符卡这类需要方向的左键道具用它
+    public Vector2 getAimDirection()
+    {
+        var cam = Camera.main;
+        if (cam == null || Mouse.current == null) return transform.right;
+
+        var mouseWorld = (Vector2)cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        var dir = mouseWorld - (Vector2)transform.position;
+
+        // 鼠标正好压在角色身上时给个兜底方向，避免 0 向量
+        return dir.sqrMagnitude < 1e-4f ? (Vector2)transform.right : dir.normalized;
+    }
 }
 
 public enum state

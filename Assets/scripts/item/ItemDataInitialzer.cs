@@ -47,6 +47,12 @@ public class ItemDataInitializer : MonoBehaviour
                         construt(typeof(SpellBulletItem), data);
                         break;
                     }
+                case "spell_cards":
+                    {
+
+                        construt(typeof(SpellCardItem), data);
+                        break;
+                    }
             }
 
 

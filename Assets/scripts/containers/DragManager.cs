@@ -23,7 +23,7 @@ public class DragManager : MonoBehaviour
 
     public void startDragging(ItemStorer store, int idx, ItemStack itemStack = null)
     {
-        print(store.maxCount);
+        // print(store.maxCount);
         if (store == null || !store.isVaildSlot(idx)) return;
 
         if (dragging == null)
