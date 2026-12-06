@@ -159,12 +159,12 @@ public class ZoneManager : MonoBehaviour
         }
 
         int spawned = selected.Count;
+        int pos = 0;
         while (spawned > 0)
         {
-            int pos = 0;
             foreach (var data in currentWave.EntityData)
             {
-                print($"pos:{selected[pos]}");
+                // print($"pos:{selected[pos]}");
 
                 int spawnCount = UnityEngine.Random.Range(data.minAmount, Mathf.Min(data.maxAmount, spawned));
                 enemy e = (enemy)GameManager.manager.gameObjPoolManager.spawnLivingEntity(data.entity, grid.GetCellCenterWorld(selected[pos]), -1, -1);

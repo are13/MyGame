@@ -12,15 +12,23 @@ public class LivingEntity : MonoBehaviour
     public float maxHealth;
     public float hurtCD;
     public float attackCD;
+    public float dieAnimationTime = 1f;
     public string PreFab;
+    public GameObject healthBar;
+    public bool doesHealthBarFollow = false;
+    public float HEALTH_BAR_OFFSET;
     
+    protected HealthBarUIController healthBarCs;
     protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
     protected Animator animator;
     protected float HurtTimer;
     protected float attackTimer;
+    protected float dieAnimationTimer;
     protected Rigidbody2D selfRb;
     protected bool isDie = false;
+    protected static readonly int isHurting = Animator.StringToHash("isHurting");
+
 
     public float getMaxHealth => maxHealth;
 
@@ -33,12 +41,23 @@ public class LivingEntity : MonoBehaviour
     protected virtual void Start()
     {
 
-        
+
         currentHealth = maxHealth;
     }
 
     protected virtual void Update()
     {
+    }
+
+    protected virtual void LateUpdate()
+    {
+
+        if (doesHealthBarFollow && healthBar != null && Camera.main != null)
+        {
+            
+            var targetPos = Camera.main.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
+            healthBar.transform.position = Vector3.Lerp(healthBar.transform.position,targetPos,0.5f);
+        }
     }
 
 
@@ -52,6 +71,8 @@ public class LivingEntity : MonoBehaviour
             HurtTimer -= Time.deltaTime;
             attackTimer -= Time.deltaTime;
         }
+
+        // if(isDie) afterDie();
     }
 
     public float getHealth()
@@ -77,9 +98,11 @@ public class LivingEntity : MonoBehaviour
         if (currentHealth <= 0)
         {
             onEntityDie?.Invoke(this);
+            dieAnimationTimer = dieAnimationTime;
             isDie = true;
 
         }
+        animator.SetBool(isHurting, true);
     }
 
     public virtual void setAttack(float attack)
@@ -108,17 +131,39 @@ public class LivingEntity : MonoBehaviour
         selfRb.linearVelocity = Vector2.zero;
 
         gameObject.SetActive(true);
-        
+        animator.ResetControllerState();
+
         isDie = false;
+
+        animator.SetBool(isHurting, false);
         transform.position = position;
-        if (maxHp > 0) { maxHealth = maxHp;}
+        if (maxHp > 0) { maxHealth = maxHp; }
 
         if (hp > 0 && hp <= maxHealth) setHealth(hp);
         else setHealth(maxHealth);
     }
 
+    public virtual void afterDie()
+    {
+        
+        // print(dieAnimationTimer);
+        // if (dieAnimationTimer <= 0)
+        // {
+        //     ownPool.Release(this);
+        // }else dieAnimationTimer -= Time.deltaTime;
+        print("invoked");
+        ownPool.Release(this);
+    }
+
     public void onDespawn()
     {
+
+        // print("die");
         gameObject.SetActive(false);
+    }
+
+    public void endHurting()
+    {
+        animator.SetBool(isHurting, false);
     }
 }

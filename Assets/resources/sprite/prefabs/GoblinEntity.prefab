@@ -368,7 +368,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -401,36 +401,23 @@ MonoBehaviour:
         m_CallState: 2
   onEntityDie:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 590944495058932789}
-        m_TargetAssemblyTypeName: HealthBarUIController, Assembly-CSharp
-        m_MethodName: removeObj
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   speed: 5
   damage: 5
   maxHealth: 25
   hurtCD: 0.3
   attackCD: 0.5
+  dieAnimationTime: 1
   PreFab: 
-  playerObject: {fileID: 0}
-  onEnemyDie:
-    m_PersistentCalls:
-      m_Calls: []
   healthBar: {fileID: 8599956927345277171}
-  isAttackState: 0
-  attackRange: 1.5
+  doesHealthBarFollow: 1
+  HEALTH_BAR_OFFSET: 1.5
+  playerObject: {fileID: 0}
   grid: {fileID: 0}
   obstacles: {fileID: 0}
   ground: {fileID: 0}
-  HEALTH_BAR_OFFSET: 2.3
+  isAttackState: 0
+  <attackRange>k__BackingField: 1.5
   pathFindGap: 0.5
   arriveDistance: 0.1
   slashPosition: 1.19

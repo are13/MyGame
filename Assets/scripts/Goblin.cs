@@ -5,19 +5,17 @@ using UnityEngine;
 using UnityEngine.Pool;
 using UnityEngine.Tilemaps;
 
-public class Goblin : enemy, IAttackAble
+public class Goblin : enemy, IAttackAble, INearAttackable
 {
 
-    public float attackRange;
+    [field : SerializeField]
+    public float attackRange {set;get;}
 
-    public float HEALTH_BAR_OFFSET;
     List<Vector3Int> path;
     public float pathFindGap = 0.5f;
     //******changed******* 到达路点的距离阈值：小于它就算到点，直接切下一个路点，避免在目标点附近来回过冲
     public float arriveDistance = 0.1f;
     public float slashPosition;
-    // public float attackPoint = 0.3f;
-    // public readonly int attackPointAnime = Animator.StringToHash("AttackPoint");
     float pathFindTimer;
     WalkingDirState walkingDir;
     // IObjectPool<Goblin> ownPool;
@@ -39,7 +37,7 @@ public class Goblin : enemy, IAttackAble
             pathFindTimer = pathFindGap;
         }
         else pathFindTimer -= Time.fixedDeltaTime;
-        trackAndAttackTarget();
+        trackTarget();
 
     }
 
@@ -59,10 +57,6 @@ public class Goblin : enemy, IAttackAble
         else walkingDir = WalkingDirState.STOP;
     }
 
-    void LateUpdate()
-    {
-        if (healthBar != null && Camera.main != null) healthBar.transform.position = Camera.main.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
-    }
 
     void updateWalkingState(bool b = true)
     {
@@ -71,11 +65,11 @@ public class Goblin : enemy, IAttackAble
         animator.SetBool(walkingDirs[(int)walkingDir], b);
     }
 
-    // public void beginAttackPoint()
-    // {
-
-    //     animator.SetBool(attackPointAnime,true);
-    // }
+    public override void beginAttack()
+    {
+        base.beginAttack();
+        animator.SetBool(isAttacking, true);
+    }
 
     public void setAttacking()
     {
@@ -84,9 +78,9 @@ public class Goblin : enemy, IAttackAble
 
         var relatedDir = (player.transform.position - transform.position).normalized;
 
-        var degAngle = Mathf.Atan2(relatedDir.y, relatedDir.x) * Mathf.Rad2Deg;
+        // var degAngle = Mathf.Atan2(relatedDir.y, relatedDir.x) * Mathf.Rad2Deg;
         var spawnPos = transform.position + relatedDir * slashPosition;
-        GameManager.manager.gameObjPoolManager.swordSlashPool.GetSlash(spawnPos, Quaternion.Euler(0, 0, degAngle), animator);
+        GameManager.manager.gameObjPoolManager.swordSlashPool.GetSlash(spawnPos, Quaternion.Euler(0, 0, Maths.getAngleRelated(relatedDir)), animator);
 
         // animator.SetBool(attackPointAnime,false);
     }
@@ -109,17 +103,7 @@ public class Goblin : enemy, IAttackAble
 
     }
 
-    public void searchTarget()
-    {
-
-        var playerFound = FindAnyObjectByType<Player>();
-        // var near = Vector2.Distance(playerFound.transform.position,transform.position);
-        // var others = FindObjectsByType<IPlayerHelper>();
-        player = playerFound;
-        // print(player);
-    }
-
-    public override void trackAndAttackTarget()
+    public override void trackTarget()
     {
         // print(path.Count);
         //******changed******* 原来 null 时直接 return，上一帧残留的 linearVelocity 会让小怪一直滑行；这里把速度归零
@@ -137,7 +121,7 @@ public class Goblin : enemy, IAttackAble
             }else selfRb.linearVelocity = related.normalized * speed;
 
             //******changed******* attackTimer 在 LivingEntity.FixedUpdate 里已经每帧递减，这里不再重复减（否则 attackCD 实际只有一半）
-            animator.SetBool(isAttacking, true);
+            beginAttack();
             selfRb.linearVelocity = Vector2.zero;
             //******changed******* 原来这里没有 return，路径耗尽后紧接着还会执行 path[0]，必然 IndexOutOfRangeException
             return;
@@ -160,14 +144,6 @@ public class Goblin : enemy, IAttackAble
         if (t == path[0]) path.RemoveAt(0);
         // print(path.Count);
     }
-
-    bool isInCell(Vector3Int cell_left, Vector3 cell_size, Vector3 pos)
-    {
-        // print(path.Count);
-        // print((pos.x >= cell_left.x && pos.x < cell_left.x + cell_size.x) && (pos.y >= cell_left.y && pos.y < cell_left.y + cell_size.y));
-        return (pos.x >= cell_left.x && pos.x < cell_left.x + cell_size.x) && (pos.y >= cell_left.y && pos.y < cell_left.y + cell_size.y);
-    }
-
     public void attack(LivingEntity attacker, float damage)
     {
 
@@ -202,10 +178,10 @@ public class Goblin : enemy, IAttackAble
     public override void hurt(float damage)
     {
         base.hurt(damage);
-        if (currentHealth <= 0)
-        {
-            ownPool?.Release(this);
-        }
+        // if (isDie)
+        // {
+        //     ownPool?.Release(this);
+        // }
     }
 
 }

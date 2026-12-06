@@ -17,7 +17,6 @@ public class Player : LivingEntity, IAttackAble
     public Inventory inventoryUI;
     public ItemStorer storer;
     public int inventorySize;
-    public GameObject healthBar;
     public TitleInfo titleInfo;
     public TitleInfo globalInfo;
     public Prompt globalPrompt;
@@ -234,7 +233,7 @@ public class Player : LivingEntity, IAttackAble
             {
 
                 var temp = storer.getItem(idxSelected);
-                print(temp);
+                // print(temp);
                 if (temp != null && temp.item is IUsable usable)
                 {
 

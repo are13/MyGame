@@ -70,7 +70,7 @@ public class enemy_cirno : enemy, IAttackAble
 
 
 
-    public override void attack()
+    public override void beginAttack()
     {
 
         print(player == null);
@@ -103,7 +103,7 @@ public class enemy_cirno : enemy, IAttackAble
                     {
                         Vector2 temp = transform.position - player.transform.position;
                         // print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
-                        isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler( 0,0, Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x)));
+                        isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler( 0,0, Maths.getAngleRelated(temp)));
                         cirnoBullet3 bullet = isReleasingIce.GetComponent<cirnoBullet3>();
                         bullet.spin(Random.Range(0f, 8196f));
                         selfRb.constraints = RigidbodyConstraints2D.FreezePosition;

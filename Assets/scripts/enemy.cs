@@ -1,3 +1,5 @@
+using NUnit.Framework;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Tilemaps;
@@ -5,14 +7,11 @@ using UnityEngine.Tilemaps;
 public abstract class enemy : LivingEntity
 {
     public GameObject playerObject;
-    public UnityEvent onEnemyDie;
-    public GameObject healthBar;
     public Grid grid;
     public Tilemap obstacles;
     public Tilemap ground;
     protected Player player;
     public bool isAttackState = false;
-    protected HealthBarUIController healthBarCs;
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
@@ -48,15 +47,15 @@ public abstract class enemy : LivingEntity
     protected override void FixedUpdate()
     {
 
-        // base.FixedUpdate();
+        base.FixedUpdate();
         HurtTimer -= Time.deltaTime;
         if (!isAttackState) attackTimer -= Time.deltaTime;
     }
 
-    public virtual void attack()
+    public virtual void beginAttack()
     {
 
-
+        
     }
 
     public override void hurt(float damage)
@@ -68,7 +67,7 @@ public abstract class enemy : LivingEntity
         {
 
             animator.SetBool(hasDie, true);
-        }
+        }else animator.SetBool(isHurting,true);
     }
 
     public void stopOnPlayerDie()
@@ -77,7 +76,38 @@ public abstract class enemy : LivingEntity
         gameObject.SetActive(false);
     }
 
-    public virtual void trackAndAttackTarget() { }
+    protected virtual void searchTarget()
+    {
+        
+        var playerFound = FindAnyObjectByType<Player>();
+        if (AStarPathFinder.isValidCell(ground.WorldToCell(playerFound.transform.position),ground,obstacles))
+        {
+            
+            player = playerFound;
+            return;
+        }
+
+        // var playerSides = FindObjectsByType<IPlayerSide>(FindObjectsSortMode.None);
+
+        // int amount = playerSides.Length;
+        // for(int i = 0 ; i < ((amount <= 5)?amount-1:4) ; i++)
+        // {
+            
+        //     if (playerSides[i] is LivingEntity livingEntity && playerSides[i] is IAttackAble && AStarPathFinder.isValidCell(ground.WorldToCell(playerFound.transform.position),ground,obstacles))
+        //     {
+        //         player = livingEntity;
+        //     }
+        // }
+
+    }
+
+    public override void afterDie()
+    {
+        animator.SetBool(hasDie,false);
+        base.afterDie();
+    }
+
+    public virtual void trackTarget() { }
 
     public void init(Grid grid, Tilemap ground, Tilemap obs)
     {
@@ -90,6 +120,8 @@ public abstract class enemy : LivingEntity
     {
         base.onSpawn(position, hp, maxHp);
         healthBarCs.init(maxHealth,currentHealth);
+        animator.SetBool(isAttacking,false);
+        animator.SetBool(hasDie,false);
         healthBarCs.onSpawn();
     }
 }
