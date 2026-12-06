@@ -30,6 +30,7 @@ public class Player : LivingEntity, IAttackAble
     public Grid grid;
     public Tilemap ground;
     public Tilemap obstacles;
+    public float maxPower = 200;
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;
@@ -42,6 +43,7 @@ public class Player : LivingEntity, IAttackAble
     bool isImmune = false;
     Vector2 move;
     Animator playerAnime;
+    float currentPower;
     static readonly int isWalking = Animator.StringToHash("isWalking");
     static readonly int isAttacking = Animator.StringToHash("isAttacking");
     static readonly int isCharging = Animator.StringToHash("isCharging");
@@ -61,6 +63,7 @@ public class Player : LivingEntity, IAttackAble
         playerAnime = GetComponent<Animator>();
         nearBy = new List<IInteractable>();
         storer = new ItemStorer(inventorySize);
+        currentPower = maxPower;
 
         //UI
         healthBar.GetComponent<HealthBarUIController>().init(maxHealth, currentHealth);
@@ -144,21 +147,6 @@ public class Player : LivingEntity, IAttackAble
         {
             return;
         }
-
-        // for (int i = 0; i < inventoryUI.hotBarSize; i++)
-        // {
-        //     if (Keyboard.current[Key.Digit1 + i].wasPressedThisFrame)
-        //     {
-
-        //         // ItemStack temp = inventory[idxSelected];
-        //         // inventory[idxSelected] = inventory[i];
-        //         // inventory[i] = temp;
-        //         // inventoryUI.updateDisplay(inventory,null);
-        //         // onPlayerInventoryChange?.Invoke(inventory, new List<int> { idxSelected, i });
-
-        //         break;
-        //     }
-        // }
 
         if (interactingType != state.CONTAINER)
         {
@@ -475,6 +463,9 @@ public class Player : LivingEntity, IAttackAble
         if(attacker == this) return;
         hurt(damage);
     }
+
+    public ItemStorer getIventory() => storer;
+    public float getCurrentPower => currentPower;
 }
 
 public enum state

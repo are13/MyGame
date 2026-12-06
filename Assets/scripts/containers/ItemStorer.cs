@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
@@ -28,6 +29,20 @@ public class ItemStorer
             return content[idx];
         }
         return null;
+    }
+
+    public int getItemAsIdx(Type type)
+    {
+        
+        for (int i = 0; i < content.Count; i++)
+        {
+            if (content[i].GetType() == type)
+            {
+                return i;
+            }
+        }
+
+        return -1;
     }
 
     public void setItem(int idx, ItemStack stack)
