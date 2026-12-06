@@ -31,6 +31,8 @@ public class Player : LivingEntity, IAttackAble
     public Tilemap ground;
     public Tilemap obstacles;
     public float maxPower = 200;
+    //********changed********* 能量系统接入：当前值/消耗/回复都在 PowerSystem 里，Player 只负责驱动和转发
+    public PowerSystem power = new PowerSystem();
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;
@@ -43,7 +45,7 @@ public class Player : LivingEntity, IAttackAble
     bool isImmune = false;
     Vector2 move;
     Animator playerAnime;
-    float currentPower;
+    //********changed********* 原来是 float currentPower 缓存，现在数值统一由 PowerSystem 持有，避免两份状态不同步
     static readonly int isWalking = Animator.StringToHash("isWalking");
     static readonly int isAttacking = Animator.StringToHash("isAttacking");
     static readonly int isCharging = Animator.StringToHash("isCharging");
@@ -63,7 +65,8 @@ public class Player : LivingEntity, IAttackAble
         playerAnime = GetComponent<Animator>();
         nearBy = new List<IInteractable>();
         storer = new ItemStorer(inventorySize);
-        currentPower = maxPower;
+        //********changed********* 初始化能量：满能量起步
+        power.init(maxPower);
 
         //UI
         healthBar.GetComponent<HealthBarUIController>().init(maxHealth, currentHealth);
@@ -197,6 +200,8 @@ public class Player : LivingEntity, IAttackAble
             return;
         }
         base.FixedUpdate();
+        //********changed********* 能量回复：放在 base 之后；冻结时上面的 early return 已经拦掉了，所以冻结期间不回能量
+        power.update(Time.fixedDeltaTime);
         // print(player.linearVelocity);
 
         if (isInteracting)
@@ -399,6 +404,8 @@ public class Player : LivingEntity, IAttackAble
         hasDie = false;
         currentHealth = maxHealth;
         setHealth(maxHealth);
+        //********changed********* 复活时能量回满
+        power.refill();
         transform.position = Vector2.zero;
     }
 
@@ -465,7 +472,8 @@ public class Player : LivingEntity, IAttackAble
     }
 
     public ItemStorer getIventory() => storer;
-    public float getCurrentPower => currentPower;
+    //********changed********* 转发到 PowerSystem，外部接口保持原样
+    public float getCurrentPower => power.current;
 }
 
 public enum state
