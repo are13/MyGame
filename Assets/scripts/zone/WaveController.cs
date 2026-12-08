@@ -27,4 +27,6 @@ public class WaveController
         // Debug.Log($"new wave : {currentWave+1}");
         return waves[currentWave++];
     }
+
+    public bool isEnd() => currentWave >= totalWaves;
 }

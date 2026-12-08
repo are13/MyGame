@@ -366,8 +366,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthBarUIController
   image: {fileID: 7718022648129468268}
+  shadowImage: {fileID: 0}
   text: {fileID: 8206044640157989694}
   entity: {fileID: 865680128337363645}
+  format: '{0}/{1}'
+  smoothSpeed: 12
+  smooth: 0
 --- !u!1 &7972898394908164765
 GameObject:
   m_ObjectHideFlags: 0
@@ -709,15 +713,23 @@ MonoBehaviour:
         m_CallState: 2
   speed: 5
   damage: 1.5
-  maxHealth: 50
+  maxHealth: 100
   hurtCD: 1
   attackCD: 3
+  dieAnimationTime: 1
   PreFab: 
-  playerObject: {fileID: 0}
-  onEnemyDie:
-    m_PersistentCalls:
-      m_Calls: []
   healthBar: {fileID: 4670612106772593149}
+  doesHealthBarFollow: 0
+  HEALTH_BAR_OFFSET: 0
+  cameraCache: {fileID: 0}
+  selfRb: {fileID: 5758767866377916342}
+  animator: {fileID: 2233824408397241659}
+  playerObject: {fileID: 0}
+  grid: {fileID: 0}
+  obstacles: {fileID: 0}
+  ground: {fileID: 0}
+  isAttackState: 0
+  lootTable: {fileID: 0}
   pillTypes:
   - {fileID: 3436513528841924088, guid: 0e86226ae6562554e8f5f1edc843c085, type: 3}
   - {fileID: 3151735409394067264, guid: 05acdbda55a4fb94281abf8b42be60e3, type: 3}
@@ -725,6 +737,7 @@ MonoBehaviour:
   spawnHeight: 1.5
   walkCD: 2
   dirGap: 10
+  walkTimer: 0
 --- !u!61 &7218220228661159990
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -783,7 +796,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1.5
+  m_Mass: 5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0

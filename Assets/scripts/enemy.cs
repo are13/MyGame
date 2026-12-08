@@ -1,5 +1,6 @@
 using NUnit.Framework;
 using Unity.VisualScripting;
+using UnityEditor.Rendering;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Tilemaps;
@@ -12,6 +13,7 @@ public abstract class enemy : LivingEntity
     public Tilemap ground;
     protected Player player;
     public bool isAttackState = false;
+    public LootTable lootTable;
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
@@ -35,7 +37,7 @@ public abstract class enemy : LivingEntity
         player = playerObject.transform.GetComponent<Player>();
 
         //UI
-        healthBarCs.init(maxHealth,currentHealth);
+        healthBarCs.init(maxHealth, currentHealth);
     }
 
     // Update is called once per frame
@@ -55,7 +57,7 @@ public abstract class enemy : LivingEntity
     public virtual void beginAttack()
     {
 
-        
+
     }
 
     public override void hurt(float damage)
@@ -67,7 +69,8 @@ public abstract class enemy : LivingEntity
         {
 
             animator.SetBool(hasDie, true);
-        }else animator.SetBool(isHurting,true);
+        }
+        else animator.SetBool(isHurting, true);
     }
 
     public void stopOnPlayerDie()
@@ -78,11 +81,11 @@ public abstract class enemy : LivingEntity
 
     protected virtual void searchTarget()
     {
-        
+
         var playerFound = FindAnyObjectByType<Player>();
-        if (AStarPathFinder.isValidCell(ground.WorldToCell(playerFound.transform.position),ground,obstacles))
+        if (AStarPathFinder.isValidCell(ground.WorldToCell(playerFound.transform.position), ground, obstacles))
         {
-            
+
             player = playerFound;
             return;
         }
@@ -92,7 +95,7 @@ public abstract class enemy : LivingEntity
         // int amount = playerSides.Length;
         // for(int i = 0 ; i < ((amount <= 5)?amount-1:4) ; i++)
         // {
-            
+
         //     if (playerSides[i] is LivingEntity livingEntity && playerSides[i] is IAttackAble && AStarPathFinder.isValidCell(ground.WorldToCell(playerFound.transform.position),ground,obstacles))
         //     {
         //         player = livingEntity;
@@ -101,9 +104,28 @@ public abstract class enemy : LivingEntity
 
     }
 
+    public virtual void dropLoot()
+    {
+        if (lootTable == null || lootTable.loots.Count <= 0) return;
+        LootData data = lootTable.loots[Random.Range(0, lootTable.loots.Count)];
+        // if (Random.Range(0f, 1f) < data.chance)
+        // {
+
+        // print("loot");
+        // GameObject loot = Instantiate(data.item.preFab, transform.position, Quaternion.identity);
+        // ItemData itemData = loot.GetComponent<ItemData>();
+        // itemData.create(new ItemStack(ItemDataInitializer.read[data.item.id], Random.Range(data.minAmount, data.maxAmount)));
+        if(data != null)
+        {
+            print("to here enemy");
+            GameManager.manager.spawnItem(data, transform.position);
+        }
+    }
+
     public override void afterDie()
     {
-        animator.SetBool(hasDie,false);
+        animator.SetBool(hasDie, false);
+        dropLoot();
         base.afterDie();
     }
 
@@ -113,15 +135,15 @@ public abstract class enemy : LivingEntity
     {
         this.grid = grid;
         this.ground = ground;
-        obstacles = obs; 
+        obstacles = obs;
     }
 
     public override void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
         base.onSpawn(position, hp, maxHp);
-        healthBarCs.init(maxHealth,currentHealth);
-        animator.SetBool(isAttacking,false);
-        animator.SetBool(hasDie,false);
+        healthBarCs.init(maxHealth, currentHealth);
+        animator.SetBool(isAttacking, false);
+        animator.SetBool(hasDie, false);
         healthBarCs.onSpawn();
     }
 }

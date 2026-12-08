@@ -9,7 +9,8 @@ using UnityEngine.Tilemaps;
 public class ZoneManager : MonoBehaviour
 {
 
-    public static string path = "sprite/prefabs/";
+    public static string waveResources = "spawn/forest/common1/";
+    public WaveSpawnData[] waveDatas;
     public Grid grid;
     public Tilemap ground;
     public Tilemap obstacles;
@@ -23,12 +24,11 @@ public class ZoneManager : MonoBehaviour
     public BoxCollider2D box;
     public GameObject[] scales;
     Vector3Int minP, maxP;
-    public int total;
+    // public int total;
     WaveSpawnData currentWave;
     float WaveGap = 3f;
     float WaveTimer;
-    int left;
-    //********changed********* 初始值改回 false：波次只由"玩家进房间"或"上一波清完"驱动，不要一加载就开刷
+    // int left;
     bool isWaveFinished = false;
     bool isFinished = false;
     List<enemy> shouldKill = new List<enemy>(1);
@@ -43,21 +43,18 @@ public class ZoneManager : MonoBehaviour
     void Start()
     {
 
-        // print($"{grid == null}");
-        // print($"{ground == null}");
-        // print($"{obstacles == null}");
-
-        left = total;
+        // left = total;
         minP = ground.WorldToCell(box.bounds.min);
         maxP = ground.WorldToCell(box.bounds.max);
         var cell = new Vector3Int(10, 10, 0);
-        // print($"equals : {grid.WorldToCell(ground.GetCellCenterWorld(cell)) == cell}");
         startPoint = new List<Vector3> { new Vector2(0, -5), new Vector2(5, 0), new Vector2(0, 5), new Vector2(-5, 0) };
 
-        waveController = new WaveController(new List<WaveSpawnData>(Resources.LoadAll<WaveSpawnData>("spawn/forest/common1/waves")));
+        waveController = new WaveController(new List<WaveSpawnData>(waveDatas));
+        foreach(var door in doors) door.gameObject.SetActive(false);
+
+        // total += prePlaced.Count;
     }
 
-    // Update is called once per frame
     void Update()
     {
         // print($"player : {ground.WorldToCell(GameManager.manager.player.transform.position)}");
@@ -76,7 +73,6 @@ public class ZoneManager : MonoBehaviour
             WaveTimer -= Time.deltaTime;
             if (WaveTimer <= 0)
             {
-                //********changed********* 先关标志再刷下一波：spawnWave 中途抛异常时标志已被复位，不会每帧重复刷
                 isWaveFinished = false;
                 moveNextWave();
             }
@@ -90,10 +86,10 @@ public class ZoneManager : MonoBehaviour
 
             EnterWay way;
             float detect = 3f;
-            if (Mathf.Abs(box.bounds.min.x - collision.bounds.max.x) < detect) way = EnterWay.LEFT;
-            else if (Mathf.Abs(box.bounds.max.x - collision.bounds.min.x) < detect) way = EnterWay.UP;
+            if (Mathf.Abs(box.bounds.min.x - collision.bounds.max.x) < detect) way = EnterWay.RIGHT;
+            else if (Mathf.Abs(box.bounds.max.x - collision.bounds.min.x) < detect) way = EnterWay.LEFT;
             else if (Mathf.Abs(box.bounds.min.y - collision.bounds.max.y) < detect) way = EnterWay.DOWN;
-            else way = EnterWay.DOWN;
+            else way = EnterWay.UP;
 
 
 
@@ -129,15 +125,12 @@ public class ZoneManager : MonoBehaviour
         {
 
             Debug.LogError("first wave is null");
-            left = 0;
+            // left = 0;
             // currentWave = waves.Count;
             UpdateProcess(null);
             return;
         }
-        int count = 1;
-
-        if (waveController.leftWaves <= 0) count = left;
-        else count = UnityEngine.Random.Range(currentWave.minSpawn, currentWave.maxSpawn);
+        int count = UnityEngine.Random.Range(currentWave.minSpawn, currentWave.maxSpawn);
 
         print($"the wave : {count}");
         List<Vector3Int> selected = new List<Vector3Int>();
@@ -167,8 +160,7 @@ public class ZoneManager : MonoBehaviour
                 // print($"pos:{selected[pos]}");
 
                 int spawnCount = UnityEngine.Random.Range(data.minAmount, Mathf.Min(data.maxAmount, spawned));
-                enemy e = (enemy)GameManager.manager.gameObjPoolManager.spawnLivingEntity(data.entity, grid.GetCellCenterWorld(selected[pos]), -1, -1);
-                //********changed********* 池返回 null（prefab 没挂 LivingEntity 等）时跳过这一只，别让 NRE 打断整波
+                enemy e = (enemy)GameManager.manager.gameObjPoolManager.spawnLivingEntity(data.entity, grid.GetCellCenterWorld(selected[pos % selected.Count]), -1, -1);
                 if (e != null)
                 {
                     e.onEntityDie.AddListener(UpdateProcess);
@@ -197,10 +189,10 @@ public class ZoneManager : MonoBehaviour
 
         if (enemy is enemy enemy1)
         {
-            left--;
+            // left--;
             shouldKill.Remove(enemy1);
         }
-        print($"left : {left} ; shouldKill : {shouldKill.Count}");
+        // print($"left : {left} ; shouldKill : {shouldKill.Count}");
         if (shouldKill.Count <= 0)
         {
             isWaveFinished = true;
@@ -209,7 +201,7 @@ public class ZoneManager : MonoBehaviour
         }
 
         // print("die");
-        if (waveController.process >= 1 || left <= 0)
+        if (isWaveFinished && waveController.isEnd())
         {
 
             onFinishedZone();

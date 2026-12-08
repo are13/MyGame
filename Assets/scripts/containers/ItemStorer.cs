@@ -31,12 +31,12 @@ public class ItemStorer
         return null;
     }
 
-    public int getItemAsIdx(Type type)
+    public int getItemAsIdx(Item item)
     {
-        
+
         for (int i = 0; i < content.Count; i++)
         {
-            if (content[i].GetType() == type)
+            if (content[i]?.item == item)
             {
                 return i;
             }
@@ -45,7 +45,6 @@ public class ItemStorer
         return -1;
     }
 
-    //********changed********* 按 id 找格，空格子安全（上面那个按 Type 的版本在空格子上会 NRE，这里不动它）
     public int getItemAsIdx(string id)
     {
         if (string.IsNullOrEmpty(id)) return -1;
@@ -60,7 +59,6 @@ public class ItemStorer
         return -1;
     }
 
-    //********changed********* 统计某种物品的总数量（跨格子累加）
     public int countItem(string id)
     {
         if (string.IsNullOrEmpty(id)) return 0;
@@ -78,12 +76,9 @@ public class ItemStorer
 
     public int countItem(Item item) => item == null ? 0 : countItem(item.id);
 
-    //********changed********* 够不够扣（不扣）
     public bool hasItem(string id, int amount) => amount <= 0 || countItem(id) >= amount;
-
     public bool hasItem(Item item, int amount) => item != null && hasItem(item.id, amount);
 
-    //********changed********* 按 id 扣数量：不够就一点不扣、返回 false；够就扣完返回 true
     public bool consumeItem(string id, int amount)
     {
         if (amount <= 0) return true;
@@ -98,8 +93,6 @@ public class ItemStorer
             int take = Mathf.Min(slot.amount, amount);
             slot.amount -= take;
             amount -= take;
-
-            //********changed********* 扣空就把格子清掉，别留一个 amount = 0 的空 stack（否则 UI 会显示 0 个）
             if (slot.amount <= 0) content[i] = null;
 
             notify(i);

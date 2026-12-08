@@ -343,7 +343,7 @@ public class Player : LivingEntity, IAttackAble
 
         if (collision.gameObject.TryGetComponent<IInteractable>(out var interactable))
         {
-            print($"{collision.tag} entered.");
+            // print($"{collision.tag} entered.");
             nearBy.Add(interactable);
             GameManager.manager.promptManager.updateNearBy(nearBy);
 

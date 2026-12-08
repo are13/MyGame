@@ -18,4 +18,4 @@ MonoBehaviour:
   maxStackNum: 128
   icon: {fileID: -385704499790416468, guid: 46bd63e967c992444b97725d8eec855b, type: 3}
   type: 3
-  preFab: {fileID: 3951123672961828238, guid: c9c461d180f07cf44a48b4797e012e17, type: 3}
+  preFab: {fileID: 3951123672961828238, guid: 97e1e3e4051cdeb4698badca40824bbe, type: 3}

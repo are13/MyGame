@@ -31,7 +31,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
             if (player != null)
             {
                 path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
-                //******changed******* find 返回的路径首元素是小怪自己所在的格，先剔掉，否则第一帧会朝自己脚下走一步
                 if (path != null && path.Count > 0 && path[0] == grid.WorldToCell(transform.position)) path.RemoveAt(0);
             }
             pathFindTimer = pathFindGap;

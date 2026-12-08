@@ -8,7 +8,9 @@ public class GameObjPoolManager : MonoBehaviour
 {
 
     public SwordSlashPool swordSlashPool;
-    readonly Dictionary<GameObject, IObjectPool<LivingEntity>> pools = new Dictionary<GameObject, IObjectPool<LivingEntity>>();
+    SpellCardBulletPool spellCardBullets;
+    public SpellCardBulletPool spellCardBulletPool => spellCardBullets ??= new SpellCardBulletPool(transform);
+    readonly Dictionary<GameObject, IObjectPool<LivingEntity>> LivingEntityPools = new Dictionary<GameObject, IObjectPool<LivingEntity>>();
     GameObject entityContainer;
 
     public LivingEntity spawnLivingEntity(GameObject prefab, Vector3 position, int hp, int maxHp)
@@ -19,11 +21,11 @@ public class GameObjPoolManager : MonoBehaviour
             return null;
         }
 
-        if (!pools.TryGetValue(prefab, out var pool))
+        if (!LivingEntityPools.TryGetValue(prefab, out var pool))
         {
 
             pool = createPool(prefab);
-            pools[prefab] = pool;
+            LivingEntityPools[prefab] = pool;
         }
 
         var t = pool.Get();
@@ -49,7 +51,7 @@ public class GameObjPoolManager : MonoBehaviour
             },
             null,                     
             e => e.onDespawn(),    
-            e => Destroy(e.gameObject),
+            e => {if(e != null) Destroy(e.gameObject);},
             true,         
             8);
         return pool;

@@ -141,14 +141,18 @@ public class GameManager : MonoBehaviour
     public ItemStack spawnItem(LootData loot, Vector2 pos,bool isDrop = true)
     {
         // print($"passed {pos}");
+        if(loot == null || loot.item == null) return null;
         var chanceGet = UnityEngine.Random.Range(0, 1);
+        print("to here");
         if (chanceGet <= loot.chance)
         {
 
             var amount = UnityEngine.Random.Range(loot.minAmount, loot.maxAmount);
             GameObject temp = null;
+            
             if(isDrop) temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
             var stack = new ItemStack(ItemDataInitializer.read[loot.item.id], amount);
+            
             temp?.GetComponent<ItemData>().create(stack);
             itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
             return stack;
@@ -163,16 +167,10 @@ public class GameManager : MonoBehaviour
 
     }
 
-    //********changed********* 符卡弹池：懒创建，池的容器挂在 GameManager 下面，跟着 DontDestroyOnLoad 跨场景复用
-    SpellCardBulletPool spellCardBullets;
-    public SpellCardBulletPool spellCardBulletPool => spellCardBullets ??= new SpellCardBulletPool(transform);
-
-    //********changed********* 符卡弹体的唯一生成入口：内部走对象池，不再每次 Instantiate/Destroy。
-    // 角度统一按"度"传，方向由 Maths.getDirection 换算，避免调用方各自算 cos/sin
     public SpellCardBullet spawnSpellCardBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed, float damage, float lifeTime = -1f)
     {
 
-        return spellCardBulletPool.get(prefab, position, angle, owner, speed, damage, lifeTime);
+        return gameObjPoolManager.spellCardBulletPool.get(prefab, position, angle, owner, speed, damage, lifeTime);
     }
 
     public void startGame()

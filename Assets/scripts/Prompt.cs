@@ -185,10 +185,10 @@ public class Prompt : MonoBehaviour
         if (options == null) return;
         foreach (Option option in options)
         {
-            print("invoked");
+            // print("invoked");
             if (option == null) continue;
             // option.transform.SetParent(null, false);
-            print($"{nearbyCount} npcs nearby.");
+            // print($"{nearbyCount} npcs nearby.");
             option.transform.SetParent(null);
             Destroy(option.gameObject);
         }

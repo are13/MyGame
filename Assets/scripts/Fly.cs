@@ -6,10 +6,17 @@ public class Fly : enemy, IAttackAble, INearAttackable
 {
 
     [field: SerializeField]
-    public float attackRange {set;get;} = 1.5f;
+    public float attackRange { set; get; } = 1.5f;
     public float searchGap = 0.3f;
+    // public Rigidbody2D visionRb;
 
     protected float searchTimer;
+
+    protected override void Start()
+    {
+        base.Start();
+        // visionRb.transform.position = transform.position;
+    }
 
     protected override void Update()
     {
@@ -20,7 +27,19 @@ public class Fly : enemy, IAttackAble, INearAttackable
             searchTarget();
             trackTarget();
             searchTimer = searchGap;
-        }else searchTimer -= Time.deltaTime;
+        }
+        else searchTimer -= Time.deltaTime;
+    }
+
+    protected override void LateUpdate()
+    {
+        base.LateUpdate();
+        if (doesHealthBarFollow)
+        {
+
+            healthBar.transform.rotation = Quaternion.identity;
+            healthBar.transform.position = new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z);
+        }
     }
 
     public override void hurt(float damage)
@@ -62,15 +81,15 @@ public class Fly : enemy, IAttackAble, INearAttackable
     {
         base.trackTarget();
 
-        if(attackTimer > 0 || player == null) return;
+        if (attackTimer > 0 || player == null) return;
 
         var related = player.transform.position - transform.position;
         if (related.magnitude <= attackRange)
         {
             attackTimer = attackCD;
             beginAttack();
-        }else selfRb.linearVelocity = related.normalized * speed;
-
-        selfRb.SetRotation(Quaternion.Euler(0,0,Maths.getAngleRelated(related)));
+        }
+        else selfRb.linearVelocity = related.normalized * speed;
+        selfRb.SetRotation(Quaternion.Euler(0, 0, Maths.getAngleRelated(related)));
     }
 }

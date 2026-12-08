@@ -9,11 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
-  m_Name: keine_give_key
-  m_EditorClassIdentifier: Assembly-CSharp::LootTable
-  loots:
-  - item: {fileID: 11400000, guid: 05afa7524489f0843bb29aacc73ebfcd, type: 2}
-    maxAmount: 1
-    minAmount: 1
-    chance: 1
+  m_Script: {fileID: 11500000, guid: 14319812a7985534f81853a841036ad0, type: 3}
+  m_Name: w4
+  m_EditorClassIdentifier: Assembly-CSharp::WaveSpawnData
+  EntityData:
+  - {fileID: 11400000, guid: 090f72b83e40b7747abe5b7f33fd20d3, type: 2}
+  maxSpawn: 1
+  minSpawn: 1

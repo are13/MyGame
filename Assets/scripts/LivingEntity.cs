@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Pool;
@@ -18,16 +19,16 @@ public class LivingEntity : MonoBehaviour
     public bool doesHealthBarFollow = false;
     public float HEALTH_BAR_OFFSET;
     public Camera cameraCache;
+    public Rigidbody2D selfRb;
+    public Animator animator;
 
 
     protected HealthBarUIController healthBarCs;
     protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
-    protected Animator animator;
     protected float HurtTimer;
     protected float attackTimer;
     protected float dieAnimationTimer;
-    protected Rigidbody2D selfRb;
     protected bool isDie = false;
     protected static readonly int isHurting = Animator.StringToHash("isHurting");
 
@@ -36,14 +37,15 @@ public class LivingEntity : MonoBehaviour
 
     protected virtual void Awake()
     {
-        selfRb = GetComponent<Rigidbody2D>();
-        animator = GetComponent<Animator>();
+        if (selfRb == null) selfRb = GetComponent<Rigidbody2D>();
+        if (animator == null) animator = GetComponent<Animator>();
     }
 
     protected virtual void Start()
     {
-        currentHealth = maxHealth;        
+        currentHealth = maxHealth;
         cameraCache = Camera.main;
+        if (doesHealthBarFollow) healthBar.transform.position = new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z);
     }
 
     protected virtual void Update()
@@ -53,12 +55,12 @@ public class LivingEntity : MonoBehaviour
     protected virtual void LateUpdate()
     {
 
-        if (doesHealthBarFollow && healthBar != null && Camera.main != null)
-        {
+        // if (doesHealthBarFollow && healthBar != null && Camera.main != null)
+        // {
 
-            var targetPos = cameraCache.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
-            healthBar.transform.position = Vector3.Lerp(healthBar.transform.position, targetPos, 0.5f);
-        }
+        //     var targetPos = cameraCache.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
+        //     healthBar.transform.position = Vector3.Lerp(healthBar.transform.position, targetPos, 0.5f);
+        // }
     }
 
 
@@ -132,8 +134,8 @@ public class LivingEntity : MonoBehaviour
         selfRb.linearVelocity = Vector2.zero;
 
         gameObject.SetActive(true);
-        animator.ResetControllerState();
-
+        // animator.ResetControllerState();
+        animator.Play("idle");
         isDie = false;
 
         animator.SetBool(isHurting, false);

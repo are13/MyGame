@@ -125,13 +125,13 @@ TextureImporter:
       name: summer_outdoorsTileSheet.zh-CN._1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1170
-        width: 49
-        height: 94
+        x: 15
+        y: 1168
+        width: 17
+        height: 31
       alignment: 9
       pivot: {x: 0.483861, y: 0.007846264}
-      border: {x: 11, y: 0, z: 11, w: 59}
+      border: {x: 4, y: 0, z: 3, w: 30}
       customData: 
       outline: []
       physicsShape: []
@@ -147,13 +147,13 @@ TextureImporter:
       name: summer_outdoorsTileSheet.zh-CN._2
       rect:
         serializedVersion: 2
-        x: 49
+        x: 63
         y: 1167
-        width: 47
-        height: 97
+        width: 17
+        height: 33
       alignment: 9
       pivot: {x: 0.5171912, y: -0.0013905948}
-      border: {x: 12, y: 0, z: 14, w: 61}
+      border: {x: 5, y: 0, z: 0, w: 30}
       customData: 
       outline: []
       physicsShape: []
@@ -169,13 +169,13 @@ TextureImporter:
       name: summer_outdoorsTileSheet.zh-CN._3
       rect:
         serializedVersion: 2
-        x: 97
+        x: 116
         y: 1153
-        width: 64
-        height: 111
+        width: 28
+        height: 40
       alignment: 9
       pivot: {x: 0.5, y: -0.005834081}
-      border: {x: 19, y: 0, z: 19, w: 68}
+      border: {x: 5, y: 0, z: 6, w: 40}
       customData: 
       outline: []
       physicsShape: []
@@ -183,6 +183,72 @@ TextureImporter:
       bones: []
       spriteID: 208617332e359fe4eaf969fcc3e95ba5
       internalID: -1640869758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summer_outdoorsTileSheet.zh-CN._4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0935f6353e23714ebad7fc048fb1b46
+      internalID: 252394328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summer_outdoorsTileSheet.zh-CN._5
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1201
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c78d14ae3523e4a9494d6c9794c3fb
+      internalID: -64187015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: summer_outdoorsTileSheet.zh-CN._6
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1193
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6949350b68d27c47935ec018018c346
+      internalID: -1520343473
       vertices: []
       indices: 
       edges: []
@@ -205,6 +271,9 @@ TextureImporter:
       summer_outdoorsTileSheet.zh-CN._1: 1628699577
       summer_outdoorsTileSheet.zh-CN._2: -1071668628
       summer_outdoorsTileSheet.zh-CN._3: -1640869758
+      summer_outdoorsTileSheet.zh-CN._4: 252394328
+      summer_outdoorsTileSheet.zh-CN._5: -64187015
+      summer_outdoorsTileSheet.zh-CN._6: -1520343473
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

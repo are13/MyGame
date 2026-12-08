@@ -9,11 +9,11 @@ public class enemy_cirno : enemy, IAttackAble
     public GameObject[] pillTypes;
     public float spawnHeight = 1.5f;
     public float walkCD = 2f;
+    // public float searchGap = 0.5f;
     public float dirGap = 10;
     GameObject isReleasingIce;
     [SerializeField]
     // public List<LootData> LootList = new List<LootData>();
-    public LootTable lootTable;
     float walkTimer;
     // Rigidbody2D selfRb;
 
@@ -33,11 +33,9 @@ public class enemy_cirno : enemy, IAttackAble
     protected override void Update()
     {
 
+        base.Update();
         if (selfRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
         else animator.SetBool(isWalking, true);
-
-        if (selfRb.linearVelocityX > 0) {transform.eulerAngles = new Vector3(0, 180, 0);}
-        else transform.eulerAngles = new Vector3(0, 0, 0);
 
     }
 
@@ -57,10 +55,13 @@ public class enemy_cirno : enemy, IAttackAble
 
         if (isReleasingIce == null)
         {
-            selfRb.constraints = RigidbodyConstraints2D.None;
+            selfRb.constraints = RigidbodyConstraints2D.FreezeRotation;
             if (walkTimer <= 0 && Random.Range(0, 100) <= 60)
             {
-                walk();
+
+                searchTarget();
+                trackTarget();
+                // walk();
                 walkTimer = walkCD;
             }
             else walkTimer -= Time.deltaTime;
@@ -68,7 +69,14 @@ public class enemy_cirno : enemy, IAttackAble
 
     }
 
+    public override void trackTarget()
+    {
+        base.trackTarget();
+        if (selfRb.linearVelocityX > 0) {transform.eulerAngles = new Vector3(0, 180, 0);}
+        else transform.eulerAngles = new Vector3(0, 0, 0);
 
+        walk();
+    }
 
     public override void beginAttack()
     {
@@ -132,21 +140,6 @@ public class enemy_cirno : enemy, IAttackAble
     {
         if (isReleasingIce != null) return;
         base.hurt(damage);
-        if (currentHealth <= 0)
-        {
-
-            // LootData data = LootList[1];
-            LootData data = lootTable.loots[Random.Range(0,lootTable.loots.Count)];
-            if (Random.Range(0f, 1f) < data.chance)
-            {
-
-                // print("loot");
-                GameObject loot = Instantiate(data.item.preFab, transform.position, Quaternion.identity);
-                ItemData itemData = loot.GetComponent<ItemData>();
-                itemData.create(new ItemStack(ItemDataInitializer.read[data.item.id], Random.Range(data.minAmount, data.maxAmount)));
-            }
-            Destroy(gameObject,1);
-        }
     }
 
     public void attack(LivingEntity attacker, float damage)

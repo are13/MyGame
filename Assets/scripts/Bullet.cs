@@ -31,21 +31,12 @@ public abstract class Bullet : MonoBehaviour
         // print(collision.gameObject.GetComponent<Player>());
         if (collision.gameObject.CompareTag("Player"))
         {
-
-            if (collision is IAttackAble attackAble)
+            if (collision.gameObject.TryGetComponent<IAttackAble>(out var attackAble))
             {
-
-
+                if (collision.gameObject == gameObject || attackAble is enemy) return;
                 attackAble.attack(owner, baseDamage * owner.getDamage());
                 Destroy(gameObject);
             }
         }
     }
-
-    // public virtual void OnTriggerEnter2D(Collision2D collision2D)
-    // {
-
-    //     
-    // }
-
 }
