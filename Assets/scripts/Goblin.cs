@@ -21,28 +21,28 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     // IObjectPool<Goblin> ownPool;
     // public LivingEntity target;
 
-    protected override void FixedUpdate()
+    //********changed********* 原来 FixedUpdate 里的寻路逻辑，挪成 TRACK 状态调用的动作
+    public override void updatePath(float deltaTime)
     {
-        base.FixedUpdate();
-        // print(player);
-        if (pathFindTimer <= 0)
+        if (pathFindTimer > 0f)
         {
-            searchTarget();
-            if (player != null)
-            {
-                path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
-                if (path != null && path.Count > 0 && path[0] == grid.WorldToCell(transform.position)) path.RemoveAt(0);
-            }
-            pathFindTimer = pathFindGap;
+            pathFindTimer -= deltaTime;
+            return;
         }
-        else pathFindTimer -= Time.fixedDeltaTime;
-        trackTarget();
 
+        searchTarget();
+        if (player != null)
+        {
+            path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
+            //******changed******* find 返回的路径首元素是小怪自己所在的格，先剔掉，否则第一帧会朝自己脚下走一步
+            if (path != null && path.Count > 0 && path[0] == grid.WorldToCell(transform.position)) path.RemoveAt(0);
+        }
+        pathFindTimer = pathFindGap;
     }
 
-    protected override void Update()
+    //********changed********* 原来 Update 里的行走动画，挪成表现层动作（enemy.Update 每帧调）
+    public override void updateWalkAnimation()
     {
-        base.Update();
         updateWalkingState(false);
         if (!isAttackState && selfRb.linearVelocity.magnitude > 1E-3)
         {
@@ -70,10 +70,13 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         animator.SetBool(isAttacking, true);
     }
 
-    public void setAttacking()
-    {
+    //********changed********* 攻击距离交给状态机判（原来写在 moveToTarget 里）
+    public override float getAttackRange() => attackRange;
 
-        isAttackState = true;
+    //********changed********* 动画事件 t=0：状态切换交给 base（进 ATTACK），这里只负责生成刀光
+    public override void setAttacking()
+    {
+        base.setAttacking();
 
         var relatedDir = (player.transform.position - transform.position).normalized;
 
@@ -83,7 +86,9 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
         // animator.SetBool(attackPointAnime,false);
     }
-    public void doDamage()
+
+    //********changed********* 原来的 doDamage()，改成"伤害判定"动作：动画事件 doDamage 由 base 转发进来
+    public override void dealDamage()
     {
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
         foreach (var e in livingEnetities)
@@ -102,7 +107,8 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     }
 
-    public override void trackTarget()
+    //********changed********* 原来是 trackTarget()（由 Goblin.FixedUpdate 每帧调），现在改成状态机调用的移动动作
+    public override void moveToTarget(float deltaTime)
     {
         // print(path.Count);
         //******changed******* 原来 null 时直接 return，上一帧残留的 linearVelocity 会让小怪一直滑行；这里把速度归零
@@ -110,19 +116,8 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         if(isAttackState) return;
         if (path.Count <= 0)
         {
-
-            var related = player.transform.position - transform.position;
-            if (related.magnitude <= attackRange)
-            {
-
-                if (attackTimer > 0) return;
-                attackTimer = attackCD;
-            }else selfRb.linearVelocity = related.normalized * speed;
-
-            //******changed******* attackTimer 在 LivingEntity.FixedUpdate 里已经每帧递减，这里不再重复减（否则 attackCD 实际只有一半）
-            beginAttack();
+            //********changed********* 攻击决策挪到 EnemyTrack / canBeginAttack，这里只负责"到点了就停住"
             selfRb.linearVelocity = Vector2.zero;
-            //******changed******* 原来这里没有 return，路径耗尽后紧接着还会执行 path[0]，必然 IndexOutOfRangeException
             return;
         }
         //******changed******* CellToWorld 返回的是格子左下角（正好压在格子边界上，追击时会围着角点来回过冲）；改用格心（tileAnchor 为 0.5,0.5）
@@ -153,13 +148,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     public virtual Vector3Int getPos() => grid.WorldToCell(transform.position);
 
-    public void endAttack()
-    {
-
-        // print("Invoked");
-        animator.SetBool(isAttacking, false);
-        isAttackState = false;
-    }
+    //********changed********* endAttack() 挪到 enemy 基类（动画事件仍然绑同一个名字），收尾工作统一在 ATTACK.onExit 里做
 
 
 

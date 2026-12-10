@@ -23,6 +23,7 @@ public class ZoneManager : MonoBehaviour
     public List<GameObject> unlockOnFinish;
     public BoxCollider2D box;
     public GameObject[] scales;
+    public float offset = 2.5f;
     Vector3Int minP, maxP;
     // public int total;
     WaveSpawnData currentWave;
@@ -47,10 +48,10 @@ public class ZoneManager : MonoBehaviour
         minP = ground.WorldToCell(box.bounds.min);
         maxP = ground.WorldToCell(box.bounds.max);
         var cell = new Vector3Int(10, 10, 0);
-        startPoint = new List<Vector3> { new Vector2(0, -5), new Vector2(5, 0), new Vector2(0, 5), new Vector2(-5, 0) };
+        startPoint = new List<Vector3> { new Vector2(0, -offset), new Vector2(offset, 0), new Vector2(0, offset), new Vector2(-offset, 0) };
 
         waveController = new WaveController(new List<WaveSpawnData>(waveDatas));
-        foreach(var door in doors) door.gameObject.SetActive(false);
+        foreach (var door in doors) door.gameObject.SetActive(false);
 
         // total += prePlaced.Count;
     }

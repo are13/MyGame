@@ -10,7 +10,8 @@ public class Fly : enemy, IAttackAble, INearAttackable
     public float searchGap = 0.3f;
     // public Rigidbody2D visionRb;
 
-    protected float searchTimer;
+    //********changed********* searchTimer 挪到 enemy 基类了（IDLE 状态用），这里只保留自己的间隔
+    public override float getSearchInterval() => searchGap;
 
     protected override void Start()
     {
@@ -18,18 +19,8 @@ public class Fly : enemy, IAttackAble, INearAttackable
         // visionRb.transform.position = transform.position;
     }
 
-    protected override void Update()
-    {
-        base.Update();
-
-        if (searchTimer <= 0)
-        {
-            searchTarget();
-            trackTarget();
-            searchTimer = searchGap;
-        }
-        else searchTimer -= Time.deltaTime;
-    }
+    //********changed********* 原来 Update 里的 searchTimer + trackTarget，现在由 IDLE / TRACK 状态驱动
+    //********changed********* 原来 trackTarget()，现在改成状态机调用的移动动作（每物理帧一次，比原来 0.3s 一次更顺）
 
     protected override void LateUpdate()
     {
@@ -62,9 +53,15 @@ public class Fly : enemy, IAttackAble, INearAttackable
         }
     }
 
-    public override void beginAttack()
+    //********changed********* 攻击距离交给状态机判（原来写在 moveToTarget 里）
+    public override float getAttackRange() => attackRange;
+
+    //********changed********* Fly 没有攻击动画：前摇/命中合并，伤害在 ATTACK.onEnter 里直接结算
+    public override bool hasAttackAnimation => false;
+
+    //********changed********* 原来的 beginAttack()（范围判定 + 伤害），改成"伤害判定"动作
+    public override void dealDamage()
     {
-        base.beginAttack();
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
         foreach (var e in livingEnetities)
         {
@@ -77,19 +74,13 @@ public class Fly : enemy, IAttackAble, INearAttackable
         }
     }
 
-    public override void trackTarget()
+    public override void moveToTarget(float deltaTime)
     {
-        base.trackTarget();
-
+        //********changed********* 冷却中保持直飞（和原来的手感一致：撞一下之后会径直飞出去再折回来）
         if (attackTimer > 0 || player == null) return;
 
         var related = player.transform.position - transform.position;
-        if (related.magnitude <= attackRange)
-        {
-            attackTimer = attackCD;
-            beginAttack();
-        }
-        else selfRb.linearVelocity = related.normalized * speed;
+        selfRb.linearVelocity = related.normalized * speed;
         selfRb.SetRotation(Quaternion.Euler(0, 0, Maths.getAngleRelated(related)));
     }
 }
