@@ -20,7 +20,6 @@ public class EnemyStateMachine
     public void changeState(EnemyStateTypes targetType, bool isForced=false)
     {
 
-        //********changed********* 没注册的状态直接报错返回，别让后面 currentState.onEnter() 变成 NRE
         if (!states.TryGetValue(targetType, out var next))
         {
             Debug.LogError($"EnemyStateMachine: {targetType} 没有注册");
@@ -42,13 +41,10 @@ public class EnemyStateMachine
         next.onEnter();
     }
 
-    //********changed********* 逻辑层：在 enemy.FixedUpdate 里用 Time.fixedDeltaTime 调
     public void FixedUpdate(float deltaTime)
     {
         if (currentState != null) currentState.onFixedUpdate(deltaTime);
     }
-
-    //********changed********* 表现层：在 enemy.Update 里用 Time.deltaTime 调
     public void Update(float deltaTime)
     {
         if (currentState != null) currentState.onUpdate(deltaTime);

@@ -74,10 +74,15 @@ public abstract class enemy : LivingEntity
         stateMachine.FixedUpdate(Time.fixedDeltaTime);
     }
 
-    //********changed********* 攻击节奏的兜底时间：正常情况下靠动画事件驱动，事件没触发时用这两个值强行推进，避免卡死
     [Header("Attack Timing (fallback)")]
     public float attackWindup = 0.3f;
     public float attackDuration = 0.6f;
+
+    [Header("Hurt / Die Timing (fallback)")]
+    public float hurtStateTime = 0.2f;
+    public float dieStateTime = 2f;
+
+    bool isReleased;
 
     public virtual void beginAttack()
     {
@@ -85,12 +90,7 @@ public abstract class enemy : LivingEntity
     }
 
     //********changed********* ===== 攻击相关的状态机接口 =====
-
-    /// <summary>有没有攻击动画。有：ATTACK_POINT 播动画 → setAttacking 事件进 ATTACK → endAttack 事件回 TRACK。
-    /// 没有（Fly）：ATTACK_POINT 直接进 ATTACK，由状态自己调 dealDamage()。</summary>
     public virtual bool hasAttackAnimation => true;
-
-    /// <summary>攻击距离，子类 override（Goblin / Fly 都是 INearAttackable.attackRange）。</summary>
     public virtual float getAttackRange() => 0f;
 
     public bool isTargetInAttackRange()
@@ -100,7 +100,7 @@ public abstract class enemy : LivingEntity
         return (player.transform.position - transform.position).magnitude <= getAttackRange();
     }
 
-    /// <summary>TRACK 每帧问一次：现在能不能开打。</summary>
+    // invoked by EnemyTrack
     public virtual bool canBeginAttack()
     {
         if (isAttackState) return false;
@@ -109,14 +109,14 @@ public abstract class enemy : LivingEntity
         return isTargetInAttackRange();
     }
 
-    /// <summary>动画事件（t=0）：挥到出手那一帧 → 进 ATTACK 命中窗口。</summary>
+    // animation use
     public virtual void setAttacking()
     {
         isAttackState = true;
         stateMachine.changeState(EnemyStateTypes.ATTACK);
     }
 
-    /// <summary>动画事件（命中帧）：只在 ATTACK 状态里生效，防止残留事件打出幽灵伤害。</summary>
+    // animation use
     public virtual void doDamage()
     {
         if (stateMachine.currentType != EnemyStateTypes.ATTACK) return;
@@ -124,19 +124,16 @@ public abstract class enemy : LivingEntity
         dealDamage();
     }
 
-    /// <summary>动画事件（最后一帧）：攻击动作结束。</summary>
+    // animation use
     public virtual void endAttack()
     {
         stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
     }
 
-    /// <summary>真正的伤害判定，子类实现。</summary>
     public virtual void dealDamage() { }
 
-    /// <summary>离开 ATTACK 时的统一清理（动画 bool / 攻击标记 / 攻击冷却）。</summary>
     public virtual void onAttackFinished()
     {
-        //********changed********* 没有攻击动画的怪（Fly）控制器里没有 isAttacking 参数，别去设它，否则每刀刷一条警告
         if (hasAttackAnimation) animator.SetBool(isAttacking, false);
 
         isAttackState = false;
@@ -147,8 +144,6 @@ public abstract class enemy : LivingEntity
     {
 
         base.hurt(damage);
-
-        //********changed********* 已经死了就别再切状态（LivingEntity.hurt 会 early-return，但这里仍然会被调用）
         if (isDie && stateMachine.IsDead) return;
 
         if (currentHealth <= 0)
@@ -165,7 +160,6 @@ public abstract class enemy : LivingEntity
         gameObject.SetActive(false);
     }
 
-    //********changed********* 状态机（IDLE）要调它，所以从 protected 改成 public
     public virtual void searchTarget()
     {
 
@@ -211,16 +205,27 @@ public abstract class enemy : LivingEntity
 
     public override void afterDie()
     {
-        // animator.SetBool(hasDie, false);
         stateMachine.changeState(EnemyStateTypes.DIE, true);
-        dropLoot();
-        base.afterDie();
+        releaseToPool();
+    }
+
+    public override void endHurting()
+    {
+        base.endHurting();
+
+        if (stateMachine.currentType == EnemyStateTypes.HURT)
+            stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
+    }
+
+    public override void releaseToPool()
+    {
+        if (isReleased) return;
+
+        isReleased = true;
+        base.releaseToPool();
     }
 
     public virtual void trackTarget() { }
-
-    //********changed********* ===== 状态机用的 virtual 动作（共用一套状态，子类只 override 这些）=====
-
     public virtual bool hasTarget => player != null;
     public virtual float getSearchInterval() => 0.5f;
     public virtual void updatePath(float deltaTime) { }
@@ -241,6 +246,10 @@ public abstract class enemy : LivingEntity
     public override void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
         base.onSpawn(position, hp, maxHp);
+
+        isReleased = false;
+        searchTimer = 0f;
+
         stateMachine.changeState(EnemyStateTypes.IDLE, true);
         healthBarCs.init(maxHealth, currentHealth);
         // animator.SetBool(isAttacking, false);

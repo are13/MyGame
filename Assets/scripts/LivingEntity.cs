@@ -148,14 +148,13 @@ public class LivingEntity : MonoBehaviour
 
     public virtual void afterDie()
     {
+        releaseToPool();
+    }
 
-        // print(dieAnimationTimer);
-        // if (dieAnimationTimer <= 0)
-        // {
-        //     ownPool.Release(this);
-        // }else dieAnimationTimer -= Time.deltaTime;
-        print("invoked");
-        ownPool.Release(this);
+    public virtual void releaseToPool()
+    {
+        if (ownPool != null) ownPool.Release(this);
+        else gameObject.SetActive(false);
     }
 
     public void onDespawn()
@@ -165,7 +164,7 @@ public class LivingEntity : MonoBehaviour
         gameObject.SetActive(false);
     }
 
-    public void endHurting()
+    public virtual void endHurting()
     {
         animator.SetBool(isHurting, false);
     }
