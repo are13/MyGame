@@ -5,7 +5,7 @@ public interface IState
     
     void onEnter();
 
-    void onUpdate();
+    void onUpdate(float deltaTime);
 
     void onExit();
 }

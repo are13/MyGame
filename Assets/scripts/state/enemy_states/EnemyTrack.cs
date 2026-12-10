@@ -1,20 +1,22 @@
 
 
-public class EnemyTrack : IState
+public class EnemyTrack : EnemyStateBase
 {
+
+    public EnemyTrack(enemy enemy) : base(enemy){}
     
-    public void onEnter()
+    public override void onEnter()
     {
         
     }
 
-    public void onUpdate()
+    public override void onUpdate(float deltaTime)
     {
         
 
     }
 
-    public void onExit()
+    public override void onExit()
     {
         
     }

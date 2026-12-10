@@ -1,19 +1,21 @@
 
-public class EnemyDie : IState
+public class EnemyDie : EnemyStateBase
 {
     
-    public void onEnter()
+    public EnemyDie(enemy enemy) : base(enemy){}
+    
+    public override void onEnter()
     {
         
     }
 
-    public void onUpdate()
+    public override void onUpdate(float deltaTime)
     {
         
 
     }
 
-    public void onExit()
+    public override void onExit()
     {
         
     }

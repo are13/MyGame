@@ -15,6 +15,8 @@ public abstract class enemy : LivingEntity
     public bool isAttackState = false;
     public LootTable lootTable;
 
+    public EnemyStateMachine stateMachine;
+
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
     protected static readonly int[] walkingDirs = { Animator.StringToHash("isWalkingB"), Animator.StringToHash("isWalkingR"), Animator.StringToHash("isWalkingF"), Animator.StringToHash("isWalkingL") };
@@ -27,6 +29,15 @@ public abstract class enemy : LivingEntity
     {
         base.Awake();
         healthBarCs = healthBar.GetComponent<HealthBarUIController>();
+
+        //state machine
+        stateMachine = new EnemyStateMachine();
+        stateMachine.register(EnemyStateTypes.IDLE, new EnemyIdle(this));
+        stateMachine.register(EnemyStateTypes.TRACK, new EnemyTrack(this));
+        stateMachine.register(EnemyStateTypes.ATTACK_POINT, new EnemyAttackPoint(this));
+        stateMachine.register(EnemyStateTypes.ATTACK, new EnemyAttack(this));
+        stateMachine.register(EnemyStateTypes.HURT, new EnemyHurt(this));
+        stateMachine.register(EnemyStateTypes.DIE, new EnemyDie(this));
     }
 
     protected override void Start()
@@ -52,12 +63,14 @@ public abstract class enemy : LivingEntity
         base.FixedUpdate();
         HurtTimer -= Time.deltaTime;
         if (!isAttackState) attackTimer -= Time.deltaTime;
+
+        stateMachine.FixedUpdate(Time.deltaTime);
     }
 
     public virtual void beginAttack()
     {
 
-
+        stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
     }
 
     public override void hurt(float damage)
@@ -68,9 +81,11 @@ public abstract class enemy : LivingEntity
         if (currentHealth <= 0)
         {
 
-            animator.SetBool(hasDie, true);
+            // animator.SetBool(hasDie, true);
+            stateMachine.changeState(EnemyStateTypes.DIE);
         }
-        else animator.SetBool(isHurting, true);
+        // else animator.SetBool(isHurting, true);
+        else stateMachine.changeState(EnemyStateTypes.HURT);
     }
 
     public void stopOnPlayerDie()
@@ -115,7 +130,7 @@ public abstract class enemy : LivingEntity
         // GameObject loot = Instantiate(data.item.preFab, transform.position, Quaternion.identity);
         // ItemData itemData = loot.GetComponent<ItemData>();
         // itemData.create(new ItemStack(ItemDataInitializer.read[data.item.id], Random.Range(data.minAmount, data.maxAmount)));
-        if(data != null)
+        if (data != null)
         {
             print("to here enemy");
             GameManager.manager.spawnItem(data, transform.position);
@@ -124,7 +139,8 @@ public abstract class enemy : LivingEntity
 
     public override void afterDie()
     {
-        animator.SetBool(hasDie, false);
+        // animator.SetBool(hasDie, false);
+        stateMachine.changeState(EnemyStateTypes.DIE, true);
         dropLoot();
         base.afterDie();
     }
@@ -141,9 +157,10 @@ public abstract class enemy : LivingEntity
     public override void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
         base.onSpawn(position, hp, maxHp);
+        stateMachine.changeState(EnemyStateTypes.IDLE, true);
         healthBarCs.init(maxHealth, currentHealth);
-        animator.SetBool(isAttacking, false);
-        animator.SetBool(hasDie, false);
+        // animator.SetBool(isAttacking, false);
+        // animator.SetBool(hasDie, false);
         healthBarCs.onSpawn();
     }
 }

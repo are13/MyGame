@@ -1,20 +1,21 @@
 
 
-public class EnemyHurt : IState
+public class EnemyHurt : EnemyStateBase
 {
     
-    public void onEnter()
+    public EnemyHurt(enemy enemy):base(enemy){}
+    public override void onEnter()
     {
         
     }
 
-    public void onUpdate()
+    public override void onUpdate(float deltaTime)
     {
         
 
     }
 
-    public void onExit()
+    public override void onExit()
     {
         
     }

@@ -105,7 +105,7 @@ public class LivingEntity : MonoBehaviour
             isDie = true;
 
         }
-        animator.SetBool(isHurting, true);
+        // animator.SetBool(isHurting, true);
     }
 
     public virtual void setAttack(float attack)
@@ -135,10 +135,10 @@ public class LivingEntity : MonoBehaviour
 
         gameObject.SetActive(true);
         // animator.ResetControllerState();
-        animator.Play("idle");
+        // animator.Play("idle");
         isDie = false;
 
-        animator.SetBool(isHurting, false);
+        // animator.SetBool(isHurting, false);
         transform.position = position;
         if (maxHp > 0) { maxHealth = maxHp; }
 

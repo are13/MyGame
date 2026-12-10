@@ -1,20 +1,22 @@
 
 
-public class EnemyIdle : IState
+public class EnemyIdle : EnemyStateBase
 {
     
-    public void onEnter()
+    public EnemyIdle(enemy enemy) : base(enemy){}
+    
+    public override void onEnter()
     {
         
     }
 
-    public void onUpdate()
+    public override void onUpdate(float deltaTime)
     {
         
 
     }
 
-    public void onExit()
+    public override void onExit()
     {
         
     }
