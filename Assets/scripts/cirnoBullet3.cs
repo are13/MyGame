@@ -35,7 +35,7 @@ public class cirnoBullet3 : Bullet
         this.scale = scale * Mathf.Deg2Rad;
     }
 
-    void OnTriggerEnter2D(Collider2D collision)
+    protected override void OnTriggerEnter2D(Collider2D collision)
     {
         
     }

@@ -26,7 +26,7 @@ public abstract class Bullet : MonoBehaviour
         if (lifeTime <= 0) Destroy(gameObject);
     }
 
-    void OnTriggerEnter2D(Collider2D collision)
+    protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
         // print(collision.gameObject.GetComponent<Player>());
         if (collision.gameObject.CompareTag("Player"))

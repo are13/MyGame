@@ -1,0 +1,6985 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2412553604852002842
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 320087919388393422}
+  - component: {fileID: 3850212829480847612}
+  m_Layer: 0
+  m_Name: Grid
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &320087919388393422
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2412553604852002842}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 100, y: 100, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 337443509753881364}
+  - {fileID: 3747848771118116115}
+  m_Father: {fileID: 2639486074807634405}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!156049354 &3850212829480847612
+Grid:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2412553604852002842}
+  m_Enabled: 1
+  m_CellSize: {x: 1, y: 1, z: 0}
+  m_CellGap: {x: 0, y: 0, z: 0}
+  m_CellLayout: 0
+  m_CellSwizzle: 0
+--- !u!1 &4437524213442177567
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2639486074807634405}
+  m_Layer: 0
+  m_Name: aisle3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2639486074807634405
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4437524213442177567}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 138.42621, y: 92.1747, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 320087919388393422}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5140169502547373126
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 337443509753881364}
+  - component: {fileID: 8790436349270681580}
+  - component: {fileID: 4652650355432013661}
+  m_Layer: 0
+  m_Name: ground
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &337443509753881364
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140169502547373126}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 320087919388393422}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &8790436349270681580
+Tilemap:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140169502547373126}
+  m_Enabled: 1
+  m_Tiles:
+  - first: {x: -16, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -15, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -14, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -13, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -12, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -11, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -10, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -9, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -8, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -7, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -6, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -5, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -4, y: 42, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -16, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -15, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -14, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -13, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -12, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -11, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -10, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -9, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -8, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -7, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -6, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -5, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -4, y: 43, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -16, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -15, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -14, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -13, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -12, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -11, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -10, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -9, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -8, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -7, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -6, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -5, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: -4, y: 44, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  - first: {x: 130, y: 49, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  m_AnimatedTiles: {}
+  m_TileAssetArray:
+  - m_RefCount: 40
+    m_Data: {fileID: 11400000, guid: a5f5fc0991bebe74dbf08e8c0a2f7e51, type: 2}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  m_TileSpriteArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 40
+    m_Data: {fileID: -1287901958, guid: 6faa27c69a05c6b409d46c27353e992d, type: 3}
+  m_TileMatrixArray:
+  - m_RefCount: 40
+    m_Data:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_TileColorArray:
+  - m_RefCount: 40
+    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileObjectToInstantiateArray: []
+  m_AnimationFrameRate: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Origin: {x: -16, y: 0, z: 0}
+  m_Size: {x: 147, y: 50, z: 1}
+  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileOrientation: 0
+  m_TileOrientationMatrix:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+--- !u!483693784 &4652650355432013661
+TilemapRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5140169502547373126}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_ChunkSize: {x: 32, y: 32, z: 32}
+  m_ChunkCullingBounds: {x: 0.013227522, y: 0.013227522, z: 0}
+  m_MaxChunkCount: 16
+  m_MaxFrameAge: 16
+  m_SortOrder: 0
+  m_Mode: 0
+  m_DetectChunkCullingBounds: 0
+--- !u!1 &7300275383836383242
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3747848771118116115}
+  - component: {fileID: 3025208518650078947}
+  - component: {fileID: 4139990073402099841}
+  - component: {fileID: 8525798447177113619}
+  - component: {fileID: 496861278117111406}
+  - component: {fileID: 5458131199585000756}
+  m_Layer: 6
+  m_Name: obstacles
+  m_TagString: bgs
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3747848771118116115
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 320087919388393422}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &3025208518650078947
+Tilemap:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  m_Enabled: 1
+  m_Tiles:
+  - first: {x: -16, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -15, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -14, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -13, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -12, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -11, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -10, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -9, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -8, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -7, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -6, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -5, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -4, y: 41, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -16, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -15, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -14, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -13, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -12, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -11, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -10, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -9, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -8, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -7, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -6, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -5, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -4, y: 45, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 130, y: 49, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 4
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741824
+  m_AnimatedTiles: {}
+  m_TileAssetArray:
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a5f5fc0991bebe74dbf08e8c0a2f7e51, type: 2}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 26
+    m_Data: {fileID: 11400000, guid: a3d66573c1079e44b978dbc94cce8687, type: 2}
+  m_TileSpriteArray:
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: -1287901958, guid: 6faa27c69a05c6b409d46c27353e992d, type: 3}
+  - m_RefCount: 26
+    m_Data: {fileID: 1080992819723107037, guid: ef6a268bf35231548997c9ed287d15cd, type: 3}
+  m_TileMatrixArray:
+  - m_RefCount: 27
+    m_Data:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_TileColorArray:
+  - m_RefCount: 27
+    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileObjectToInstantiateArray: []
+  m_AnimationFrameRate: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Origin: {x: -35, y: 0, z: 0}
+  m_Size: {x: 166, y: 55, z: 1}
+  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileOrientation: 0
+  m_TileOrientationMatrix:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+--- !u!483693784 &4139990073402099841
+TilemapRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_MaskInteraction: 0
+  m_ChunkSize: {x: 32, y: 32, z: 32}
+  m_ChunkCullingBounds: {x: 0.69576716, y: 0.21693122, z: 0}
+  m_MaxChunkCount: 16
+  m_MaxFrameAge: 16
+  m_SortOrder: 0
+  m_Mode: 0
+  m_DetectChunkCullingBounds: 0
+--- !u!19719996 &8525798447177113619
+TilemapCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_MaximumTileChangeCount: 1000
+  m_ExtrusionFactor: 0
+  m_UseDelaunayMesh: 0
+--- !u!50 &496861278117111406
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  m_BodyType: 2
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!66 &5458131199585000756
+CompositeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7300275383836383242}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_GeometryType: 0
+  m_GenerationType: 0
+  m_EdgeRadius: 0
+  m_ColliderPaths:
+  - m_Collider: {fileID: 8525798447177113619}
+    m_ColliderPaths:
+    - - X: 1310132352
+        Y: 500132288
+      - X: 1299867648
+        Y: 500132288
+      - X: 1299867648
+        Y: 489867712
+      - X: 1310132352
+        Y: 489867712
+    - - X: -154894176
+        Y: 447989440
+      - X: -155740736
+        Y: 448412704
+      - X: -156111104
+        Y: 448518528
+      - X: -156481488
+        Y: 448571424
+      - X: -156005280
+        Y: 448994720
+      - X: -156164016
+        Y: 449365088
+      - X: -155793648
+        Y: 449735456
+      - X: -155793648
+        Y: 449841280
+      - X: -155370368
+        Y: 450000000
+      - X: -155423280
+        Y: 449576736
+      - X: -155211632
+        Y: 449365088
+      - X: -154894176
+        Y: 449470912
+      - X: -154788368
+        Y: 449629632
+      - X: -154788368
+        Y: 449735456
+      - X: -154735456
+        Y: 449629632
+      - X: -154523808
+        Y: 449365088
+      - X: -154312176
+        Y: 449312160
+      - X: -154100528
+        Y: 449523808
+      - X: -153677248
+        Y: 449682528
+      - X: -153359792
+        Y: 449629632
+      - X: -152936512
+        Y: 449735456
+      - X: -152248672
+        Y: 450211648
+      - X: -151984128
+        Y: 450423264
+      - X: -151825392
+        Y: 450687840
+      - X: -151768411
+        Y: 450695978
+      - X: -151825392
+        Y: 450582016
+      - X: -151795151
+        Y: 450521529
+      - X: -151825392
+        Y: 450529088
+      - X: -152089952
+        Y: 450317472
+      - X: -152142864
+        Y: 450052896
+      - X: -152089952
+        Y: 449682528
+      - X: -152037040
+        Y: 449470912
+      - X: -151931216
+        Y: 449206368
+      - X: -151190464
+        Y: 448412704
+      - X: -150820096
+        Y: 447989440
+      - X: -150502640
+        Y: 447830688
+      - X: -145000000
+        Y: 447830688
+      - X: -144894176
+        Y: 447989440
+      - X: -145493791
+        Y: 448289236
+      - X: -144788368
+        Y: 448148160
+      - X: -144047616
+        Y: 448518528
+      - X: -143677248
+        Y: 448042336
+      - X: -143359792
+        Y: 448042336
+      - X: -143042320
+        Y: 448253984
+      - X: -143042320
+        Y: 449709003
+      - X: -142936512
+        Y: 449735456
+      - X: -142248672
+        Y: 450211648
+      - X: -141984128
+        Y: 450423264
+      - X: -141825392
+        Y: 450687840
+      - X: -141768411
+        Y: 450695978
+      - X: -141825392
+        Y: 450582016
+      - X: -141795151
+        Y: 450521529
+      - X: -141825392
+        Y: 450529088
+      - X: -142089952
+        Y: 450317472
+      - X: -142142864
+        Y: 450052896
+      - X: -142089952
+        Y: 449682528
+      - X: -142037040
+        Y: 449470912
+      - X: -141931216
+        Y: 449206368
+      - X: -141190464
+        Y: 448412704
+      - X: -140820096
+        Y: 447989440
+      - X: -140502640
+        Y: 447830688
+      - X: -135000000
+        Y: 447830688
+      - X: -134894176
+        Y: 447989440
+      - X: -135493791
+        Y: 448289236
+      - X: -134788368
+        Y: 448148160
+      - X: -134047624
+        Y: 448518528
+      - X: -133677256
+        Y: 448042336
+      - X: -133359784
+        Y: 448042336
+      - X: -133042328
+        Y: 448253984
+      - X: -133042328
+        Y: 449708999
+      - X: -132936504
+        Y: 449735456
+      - X: -132248680
+        Y: 450211648
+      - X: -131984128
+        Y: 450423264
+      - X: -131825400
+        Y: 450687840
+      - X: -131768419
+        Y: 450695978
+      - X: -131825400
+        Y: 450582016
+      - X: -131795158
+        Y: 450521529
+      - X: -131825400
+        Y: 450529088
+      - X: -132089952
+        Y: 450317472
+      - X: -132142856
+        Y: 450052896
+      - X: -132089952
+        Y: 449682528
+      - X: -132037040
+        Y: 449470912
+      - X: -131931216
+        Y: 449206368
+      - X: -131190472
+        Y: 448412704
+      - X: -130820104
+        Y: 447989440
+      - X: -130502640
+        Y: 447830688
+      - X: -125000000
+        Y: 447830688
+      - X: -124894184
+        Y: 447989440
+      - X: -125493800
+        Y: 448289239
+      - X: -124788360
+        Y: 448148160
+      - X: -124047624
+        Y: 448518528
+      - X: -123677256
+        Y: 448042336
+      - X: -123359784
+        Y: 448042336
+      - X: -123042328
+        Y: 448253984
+      - X: -123042328
+        Y: 449708999
+      - X: -122936504
+        Y: 449735456
+      - X: -122248680
+        Y: 450211648
+      - X: -121984128
+        Y: 450423264
+      - X: -121825400
+        Y: 450687840
+      - X: -121768419
+        Y: 450695978
+      - X: -121825400
+        Y: 450582016
+      - X: -121795158
+        Y: 450521529
+      - X: -121825400
+        Y: 450529088
+      - X: -122089952
+        Y: 450317472
+      - X: -122142856
+        Y: 450052896
+      - X: -122089952
+        Y: 449682528
+      - X: -122037040
+        Y: 449470912
+      - X: -121931216
+        Y: 449206368
+      - X: -121190472
+        Y: 448412704
+      - X: -120820104
+        Y: 447989440
+      - X: -120502640
+        Y: 447830688
+      - X: -115000000
+        Y: 447830688
+      - X: -114894184
+        Y: 447989440
+      - X: -115493800
+        Y: 448289239
+      - X: -114788360
+        Y: 448148160
+      - X: -114047624
+        Y: 448518528
+      - X: -113677256
+        Y: 448042336
+      - X: -113359784
+        Y: 448042336
+      - X: -113042328
+        Y: 448253984
+      - X: -113042328
+        Y: 449708999
+      - X: -112936504
+        Y: 449735456
+      - X: -112248680
+        Y: 450211648
+      - X: -111984128
+        Y: 450423264
+      - X: -111825400
+        Y: 450687840
+      - X: -111768419
+        Y: 450695978
+      - X: -111825400
+        Y: 450582016
+      - X: -111795158
+        Y: 450521529
+      - X: -111825400
+        Y: 450529088
+      - X: -112089952
+        Y: 450317472
+      - X: -112142856
+        Y: 450052896
+      - X: -112089952
+        Y: 449682528
+      - X: -112037040
+        Y: 449470912
+      - X: -111931216
+        Y: 449206368
+      - X: -111190472
+        Y: 448412704
+      - X: -110820104
+        Y: 447989440
+      - X: -110502640
+        Y: 447830688
+      - X: -105000000
+        Y: 447830688
+      - X: -104894184
+        Y: 447989440
+      - X: -105493800
+        Y: 448289239
+      - X: -104788360
+        Y: 448148160
+      - X: -104047624
+        Y: 448518528
+      - X: -103677256
+        Y: 448042336
+      - X: -103359784
+        Y: 448042336
+      - X: -103042328
+        Y: 448253984
+      - X: -103042328
+        Y: 449708999
+      - X: -102936504
+        Y: 449735456
+      - X: -102248680
+        Y: 450211648
+      - X: -101984128
+        Y: 450423264
+      - X: -101825400
+        Y: 450687840
+      - X: -101768419
+        Y: 450695978
+      - X: -101825400
+        Y: 450582016
+      - X: -101795158
+        Y: 450521529
+      - X: -101825400
+        Y: 450529088
+      - X: -102089952
+        Y: 450317472
+      - X: -102142856
+        Y: 450052896
+      - X: -102089952
+        Y: 449682528
+      - X: -102037040
+        Y: 449470912
+      - X: -101931216
+        Y: 449206368
+      - X: -101190472
+        Y: 448412704
+      - X: -100820104
+        Y: 447989440
+      - X: -100502640
+        Y: 447830688
+      - X: -95000000
+        Y: 447830688
+      - X: -94894184
+        Y: 447989440
+      - X: -95493800
+        Y: 448289239
+      - X: -94788360
+        Y: 448148160
+      - X: -94047624
+        Y: 448518528
+      - X: -93677256
+        Y: 448042336
+      - X: -93359784
+        Y: 448042336
+      - X: -93042328
+        Y: 448253984
+      - X: -93042328
+        Y: 449708999
+      - X: -92936504
+        Y: 449735456
+      - X: -92248680
+        Y: 450211648
+      - X: -91984128
+        Y: 450423264
+      - X: -91825400
+        Y: 450687840
+      - X: -91768419
+        Y: 450695978
+      - X: -91825400
+        Y: 450582016
+      - X: -91795158
+        Y: 450521529
+      - X: -91825400
+        Y: 450529088
+      - X: -92089952
+        Y: 450317472
+      - X: -92142856
+        Y: 450052896
+      - X: -92089952
+        Y: 449682528
+      - X: -92037040
+        Y: 449470912
+      - X: -91931216
+        Y: 449206368
+      - X: -91190472
+        Y: 448412704
+      - X: -90820104
+        Y: 447989440
+      - X: -90502640
+        Y: 447830688
+      - X: -85000000
+        Y: 447830688
+      - X: -84894184
+        Y: 447989440
+      - X: -85493800
+        Y: 448289239
+      - X: -84788360
+        Y: 448148160
+      - X: -84047624
+        Y: 448518528
+      - X: -83677256
+        Y: 448042336
+      - X: -83359784
+        Y: 448042336
+      - X: -83042328
+        Y: 448253984
+      - X: -83042328
+        Y: 449708999
+      - X: -82936504
+        Y: 449735456
+      - X: -82248680
+        Y: 450211648
+      - X: -81984128
+        Y: 450423264
+      - X: -81825400
+        Y: 450687840
+      - X: -81768419
+        Y: 450695978
+      - X: -81825400
+        Y: 450582016
+      - X: -81795158
+        Y: 450521529
+      - X: -81825400
+        Y: 450529088
+      - X: -82089952
+        Y: 450317472
+      - X: -82142856
+        Y: 450052896
+      - X: -82089952
+        Y: 449682528
+      - X: -82037040
+        Y: 449470912
+      - X: -81931216
+        Y: 449206368
+      - X: -81190472
+        Y: 448412704
+      - X: -80820104
+        Y: 447989440
+      - X: -80502640
+        Y: 447830688
+      - X: -75000000
+        Y: 447830688
+      - X: -74894184
+        Y: 447989440
+      - X: -75493809
+        Y: 448289241
+      - X: -74788360
+        Y: 448148160
+      - X: -74047616
+        Y: 448518528
+      - X: -73677248
+        Y: 448042336
+      - X: -73359792
+        Y: 448042336
+      - X: -73042328
+        Y: 448253984
+      - X: -73042328
+        Y: 449708999
+      - X: -72936504
+        Y: 449735456
+      - X: -72248680
+        Y: 450211648
+      - X: -71984128
+        Y: 450423264
+      - X: -71825400
+        Y: 450687840
+      - X: -71768410
+        Y: 450695979
+      - X: -71825392
+        Y: 450582016
+      - X: -71795149
+        Y: 450521528
+      - X: -71825400
+        Y: 450529088
+      - X: -72089952
+        Y: 450317472
+      - X: -72142856
+        Y: 450052896
+      - X: -72089952
+        Y: 449682528
+      - X: -72037040
+        Y: 449470912
+      - X: -71931216
+        Y: 449206368
+      - X: -71190480
+        Y: 448412704
+      - X: -70820104
+        Y: 447989440
+      - X: -70502640
+        Y: 447830688
+      - X: -65000000
+        Y: 447830688
+      - X: -64894180
+        Y: 447989440
+      - X: -65493807
+        Y: 448289241
+      - X: -64788360
+        Y: 448148160
+      - X: -64047616
+        Y: 448518528
+      - X: -63677248
+        Y: 448042336
+      - X: -63359788
+        Y: 448042336
+      - X: -63042324
+        Y: 448253984
+      - X: -63042324
+        Y: 449709001
+      - X: -62936508
+        Y: 449735456
+      - X: -62248680
+        Y: 450211648
+      - X: -61984128
+        Y: 450423264
+      - X: -61825400
+        Y: 450687840
+      - X: -61768414
+        Y: 450695979
+      - X: -61825396
+        Y: 450582016
+      - X: -61795153
+        Y: 450521528
+      - X: -61825400
+        Y: 450529088
+      - X: -62089948
+        Y: 450317472
+      - X: -62142860
+        Y: 450052896
+      - X: -62089948
+        Y: 449682528
+      - X: -62037040
+        Y: 449470912
+      - X: -61931220
+        Y: 449206368
+      - X: -61190476
+        Y: 448412704
+      - X: -60820108
+        Y: 447989440
+      - X: -60502644
+        Y: 447830688
+      - X: -55000000
+        Y: 447830688
+      - X: -54894180
+        Y: 447989440
+      - X: -55493807
+        Y: 448289241
+      - X: -54788360
+        Y: 448148160
+      - X: -54047616
+        Y: 448518528
+      - X: -53677248
+        Y: 448042336
+      - X: -53359788
+        Y: 448042336
+      - X: -53042324
+        Y: 448253984
+      - X: -53042324
+        Y: 449709001
+      - X: -52936508
+        Y: 449735456
+      - X: -52248680
+        Y: 450211648
+      - X: -51984128
+        Y: 450423264
+      - X: -51825400
+        Y: 450687840
+      - X: -51768414
+        Y: 450695979
+      - X: -51825396
+        Y: 450582016
+      - X: -51795153
+        Y: 450521528
+      - X: -51825400
+        Y: 450529088
+      - X: -52089948
+        Y: 450317472
+      - X: -52142860
+        Y: 450052896
+      - X: -52089948
+        Y: 449682528
+      - X: -52037040
+        Y: 449470912
+      - X: -51931220
+        Y: 449206368
+      - X: -51190476
+        Y: 448412704
+      - X: -50820108
+        Y: 447989440
+      - X: -50502644
+        Y: 447830688
+      - X: -45000000
+        Y: 447830688
+      - X: -44894180
+        Y: 447989440
+      - X: -45493807
+        Y: 448289241
+      - X: -44788360
+        Y: 448148160
+      - X: -44047616
+        Y: 448518528
+      - X: -43677248
+        Y: 448042336
+      - X: -43359788
+        Y: 448042336
+      - X: -43042324
+        Y: 448253984
+      - X: -43042324
+        Y: 449709001
+      - X: -42936508
+        Y: 449735456
+      - X: -42248680
+        Y: 450211648
+      - X: -41984128
+        Y: 450423264
+      - X: -41825400
+        Y: 450687840
+      - X: -41768414
+        Y: 450695979
+      - X: -41825396
+        Y: 450582016
+      - X: -41795153
+        Y: 450521528
+      - X: -41825400
+        Y: 450529088
+      - X: -42089948
+        Y: 450317472
+      - X: -42142860
+        Y: 450052896
+      - X: -42089948
+        Y: 449682528
+      - X: -42037040
+        Y: 449470912
+      - X: -41931220
+        Y: 449206368
+      - X: -41190476
+        Y: 448412704
+      - X: -40820108
+        Y: 447989440
+      - X: -40502644
+        Y: 447830688
+      - X: -35000000
+        Y: 447830688
+      - X: -34894180
+        Y: 447989440
+      - X: -35493800
+        Y: 448289239
+      - X: -34788360
+        Y: 448148160
+      - X: -34047616
+        Y: 448518528
+      - X: -33677248
+        Y: 448042336
+      - X: -33359790
+        Y: 448042336
+      - X: -33042328
+        Y: 448253984
+      - X: -33042328
+        Y: 449709000
+      - X: -32936508
+        Y: 449735456
+      - X: -32248678
+        Y: 450211648
+      - X: -31984126
+        Y: 450423264
+      - X: -31825398
+        Y: 450687840
+      - X: -31455026
+        Y: 450740736
+      - X: -31455026
+        Y: 450370368
+      - X: -31349206
+        Y: 450211648
+      - X: -31349206
+        Y: 449947104
+      - X: -31137566
+        Y: 449735456
+      - X: -31402116
+        Y: 449788352
+      - X: -31402116
+        Y: 450211648
+      - X: -31613758
+        Y: 450476192
+      - X: -31825398
+        Y: 450529088
+      - X: -32089946
+        Y: 450317472
+      - X: -32142858
+        Y: 450052896
+      - X: -32089946
+        Y: 449682528
+      - X: -32037036
+        Y: 449470912
+      - X: -31931216
+        Y: 449206368
+      - X: -31190476
+        Y: 448412704
+      - X: -30820106
+        Y: 447989440
+      - X: -30502646
+        Y: 447830688
+      - X: -27063494
+        Y: 447830688
+      - X: -26587302
+        Y: 447989440
+      - X: -25952382
+        Y: 448412704
+      - X: -25582010
+        Y: 448306880
+      - X: -24788360
+        Y: 448148160
+      - X: -24047618
+        Y: 448518528
+      - X: -23677248
+        Y: 448042336
+      - X: -23359790
+        Y: 448042336
+      - X: -23042328
+        Y: 448253984
+      - X: -23042328
+        Y: 453862432
+      - X: -23253970
+        Y: 454074048
+      - X: -23624340
+        Y: 454179872
+      - X: -24259260
+        Y: 454285696
+      - X: -24629632
+        Y: 454021152
+      - X: -24894180
+        Y: 454444416
+      - X: -26111112
+        Y: 454444416
+      - X: -26587302
+        Y: 454761888
+      - X: -25846562
+        Y: 454603168
+      - X: -24735450
+        Y: 454708992
+      - X: -24417990
+        Y: 454603168
+      - X: -23465610
+        Y: 454814784
+      - X: -23042328
+        Y: 455079392
+      - X: -23042328
+        Y: 455555584
+      - X: -23306880
+        Y: 455820128
+      - X: -23148148
+        Y: 456190496
+      - X: -23624340
+        Y: 456613760
+      - X: -23888888
+        Y: 456825408
+      - X: -24576722
+        Y: 456984128
+      - X: -25000000
+        Y: 457248672
+      - X: -25476192
+        Y: 457407424
+      - X: -25952382
+        Y: 457195776
+      - X: -26375660
+        Y: 457513248
+      - X: -26798942
+        Y: 457671968
+      - X: -27116404
+        Y: 458148160
+      - X: -27910054
+        Y: 457566144
+      - X: -28227512
+        Y: 457777792
+      - X: -28386244
+        Y: 457777792
+      - X: -28968254
+        Y: 457301600
+      - X: -29285714
+        Y: 457301600
+      - X: -29603176
+        Y: 456825408
+      - X: -29603176
+        Y: 456402144
+      - X: -30396826
+        Y: 456455040
+      - X: -30820106
+        Y: 456455040
+      - X: -31243386
+        Y: 455820128
+      - X: -31296296
+        Y: 455502656
+      - X: -31031746
+        Y: 455185216
+      - X: -30978838
+        Y: 454603168
+      - X: -31349206
+        Y: 454814784
+      - X: -32671958
+        Y: 454814784
+      - X: -33306878
+        Y: 454550240
+      - X: -33571428
+        Y: 454391520
+      - X: -33691686
+        Y: 454191097
+      - X: -34259260
+        Y: 454285696
+      - X: -34390685
+        Y: 454191824
+      - X: -34629628
+        Y: 454550240
+      - X: -35317460
+        Y: 454497344
+      - X: -34989420
+        Y: 454684804
+      - X: -34735452
+        Y: 454708992
+      - X: -34417988
+        Y: 454603168
+      - X: -33465610
+        Y: 454814784
+      - X: -33042328
+        Y: 455079392
+      - X: -33042328
+        Y: 455555584
+      - X: -33262325
+        Y: 455775574
+      - X: -33095238
+        Y: 455925952
+      - X: -32777776
+        Y: 455873024
+      - X: -31931216
+        Y: 455820128
+      - X: -31402116
+        Y: 456084672
+      - X: -30820106
+        Y: 456613760
+      - X: -30873018
+        Y: 456878304
+      - X: -31031746
+        Y: 457354496
+      - X: -31613758
+        Y: 457354496
+      - X: -31666668
+        Y: 457619072
+      - X: -31931216
+        Y: 458042336
+      - X: -32671958
+        Y: 458253984
+      - X: -33518520
+        Y: 458624352
+      - X: -34153440
+        Y: 458677248
+      - X: -34947092
+        Y: 458677248
+      - X: -35476192
+        Y: 458783072
+      - X: -35687832
+        Y: 459470912
+      - X: -36428572
+        Y: 459312160
+      - X: -36269840
+        Y: 459576736
+      - X: -36164020
+        Y: 460052896
+      - X: -36587300
+        Y: 460582016
+      - X: -36904760
+        Y: 460476192
+      - X: -37010580
+        Y: 460476192
+      - X: -37222224
+        Y: 460899456
+      - X: -38015872
+        Y: 460952384
+      - X: -38386244
+        Y: 461269824
+      - X: -38968252
+        Y: 460740736
+      - X: -39708996
+        Y: 461164032
+      - X: -40291004
+        Y: 461164032
+      - X: -40661372
+        Y: 460952384
+      - X: -41031748
+        Y: 461111104
+      - X: -41243388
+        Y: 460952384
+      - X: -41666664
+        Y: 460370368
+      - X: -42089948
+        Y: 460264544
+      - X: -42513228
+        Y: 460370368
+      - X: -42619048
+        Y: 460793632
+      - X: -43253964
+        Y: 461375648
+      - X: -43941800
+        Y: 461375648
+      - X: -44629632
+        Y: 461746016
+      - X: -44682540
+        Y: 461746016
+      - X: -45105820
+        Y: 461428576
+      - X: -45264548
+        Y: 461640192
+      - X: -45529100
+        Y: 461746016
+      - X: -46164020
+        Y: 461746016
+      - X: -46693120
+        Y: 461375648
+      - X: -46957676
+        Y: 460582016
+      - X: -46957676
+        Y: 460476192
+      - X: -47010584
+        Y: 460476192
+      - X: -47222224
+        Y: 460899456
+      - X: -48015872
+        Y: 460952384
+      - X: -48386244
+        Y: 461269824
+      - X: -48968252
+        Y: 460740736
+      - X: -49708996
+        Y: 461164032
+      - X: -50291004
+        Y: 461164032
+      - X: -50661372
+        Y: 460952384
+      - X: -51031748
+        Y: 461111104
+      - X: -51243388
+        Y: 460952384
+      - X: -51666664
+        Y: 460370368
+      - X: -52089948
+        Y: 460264544
+      - X: -52513228
+        Y: 460370368
+      - X: -52619048
+        Y: 460793632
+      - X: -53253964
+        Y: 461375648
+      - X: -53941800
+        Y: 461375648
+      - X: -54629632
+        Y: 461746016
+      - X: -54682540
+        Y: 461746016
+      - X: -55105820
+        Y: 461428576
+      - X: -55264548
+        Y: 461640192
+      - X: -55529100
+        Y: 461746016
+      - X: -56164020
+        Y: 461746016
+      - X: -56693120
+        Y: 461375648
+      - X: -56957676
+        Y: 460582016
+      - X: -56957676
+        Y: 460476192
+      - X: -57010584
+        Y: 460476192
+      - X: -57222224
+        Y: 460899456
+      - X: -58015872
+        Y: 460952384
+      - X: -58386244
+        Y: 461269824
+      - X: -58968252
+        Y: 460740736
+      - X: -59708996
+        Y: 461164032
+      - X: -60291004
+        Y: 461164032
+      - X: -60661372
+        Y: 460952384
+      - X: -61031748
+        Y: 461111104
+      - X: -61243388
+        Y: 460952384
+      - X: -61666664
+        Y: 460370368
+      - X: -62089948
+        Y: 460264544
+      - X: -62513228
+        Y: 460370368
+      - X: -62619048
+        Y: 460793632
+      - X: -63253964
+        Y: 461375648
+      - X: -63941800
+        Y: 461375648
+      - X: -64629632
+        Y: 461746016
+      - X: -64682540
+        Y: 461746016
+      - X: -65105820
+        Y: 461428576
+      - X: -65264548
+        Y: 461640192
+      - X: -65529100
+        Y: 461746016
+      - X: -66164020
+        Y: 461746016
+      - X: -66693120
+        Y: 461375648
+      - X: -66957676
+        Y: 460582016
+      - X: -66957676
+        Y: 460476192
+      - X: -67010584
+        Y: 460476192
+      - X: -67222224
+        Y: 460899456
+      - X: -68015872
+        Y: 460952384
+      - X: -68386248
+        Y: 461269824
+      - X: -68968256
+        Y: 460740736
+      - X: -69708992
+        Y: 461164032
+      - X: -70291008
+        Y: 461164032
+      - X: -70661376
+        Y: 460952384
+      - X: -71031744
+        Y: 461111104
+      - X: -71243384
+        Y: 460952384
+      - X: -71666664
+        Y: 460370368
+      - X: -72089952
+        Y: 460264544
+      - X: -72513224
+        Y: 460370368
+      - X: -72619048
+        Y: 460793632
+      - X: -73253968
+        Y: 461375648
+      - X: -73941800
+        Y: 461375648
+      - X: -74629632
+        Y: 461746016
+      - X: -74682544
+        Y: 461746016
+      - X: -75105816
+        Y: 461428576
+      - X: -75264552
+        Y: 461640192
+      - X: -75529096
+        Y: 461746016
+      - X: -76164024
+        Y: 461746016
+      - X: -76693120
+        Y: 461375648
+      - X: -76957672
+        Y: 460582016
+      - X: -76957672
+        Y: 460476192
+      - X: -77010584
+        Y: 460476192
+      - X: -77222224
+        Y: 460899456
+      - X: -78015872
+        Y: 460952384
+      - X: -78386248
+        Y: 461269824
+      - X: -78968256
+        Y: 460740736
+      - X: -79708992
+        Y: 461164032
+      - X: -80291008
+        Y: 461164032
+      - X: -80661376
+        Y: 460952384
+      - X: -81031744
+        Y: 461111104
+      - X: -81243384
+        Y: 460952384
+      - X: -81666672
+        Y: 460370368
+      - X: -82089952
+        Y: 460264544
+      - X: -82513224
+        Y: 460370368
+      - X: -82619048
+        Y: 460793632
+      - X: -83253968
+        Y: 461375648
+      - X: -83941800
+        Y: 461375648
+      - X: -84629632
+        Y: 461746016
+      - X: -84682544
+        Y: 461746016
+      - X: -85105816
+        Y: 461428576
+      - X: -85264552
+        Y: 461640192
+      - X: -85529096
+        Y: 461746016
+      - X: -86164016
+        Y: 461746016
+      - X: -86693128
+        Y: 461375648
+      - X: -86957672
+        Y: 460582016
+      - X: -86957672
+        Y: 460476192
+      - X: -87010584
+        Y: 460476192
+      - X: -87222224
+        Y: 460899456
+      - X: -88015872
+        Y: 460952384
+      - X: -88386240
+        Y: 461269824
+      - X: -88968256
+        Y: 460740736
+      - X: -89708992
+        Y: 461164032
+      - X: -90291008
+        Y: 461164032
+      - X: -90661376
+        Y: 460952384
+      - X: -91031744
+        Y: 461111104
+      - X: -91243384
+        Y: 460952384
+      - X: -91666672
+        Y: 460370368
+      - X: -92089952
+        Y: 460264544
+      - X: -92513224
+        Y: 460370368
+      - X: -92619048
+        Y: 460793632
+      - X: -93253968
+        Y: 461375648
+      - X: -93941800
+        Y: 461375648
+      - X: -94629632
+        Y: 461746016
+      - X: -94682544
+        Y: 461746016
+      - X: -95105816
+        Y: 461428576
+      - X: -95264552
+        Y: 461640192
+      - X: -95529096
+        Y: 461746016
+      - X: -96164016
+        Y: 461746016
+      - X: -96693128
+        Y: 461375648
+      - X: -96957672
+        Y: 460582016
+      - X: -96957672
+        Y: 460476192
+      - X: -97010584
+        Y: 460476192
+      - X: -97222224
+        Y: 460899456
+      - X: -98015872
+        Y: 460952384
+      - X: -98386240
+        Y: 461269824
+      - X: -98968256
+        Y: 460740736
+      - X: -99708992
+        Y: 461164032
+      - X: -100291008
+        Y: 461164032
+      - X: -100661376
+        Y: 460952384
+      - X: -101031744
+        Y: 461111104
+      - X: -101243384
+        Y: 460952384
+      - X: -101666672
+        Y: 460370368
+      - X: -102089952
+        Y: 460264544
+      - X: -102513224
+        Y: 460370368
+      - X: -102619048
+        Y: 460793632
+      - X: -103253968
+        Y: 461375648
+      - X: -103941800
+        Y: 461375648
+      - X: -104629632
+        Y: 461746016
+      - X: -104682544
+        Y: 461746016
+      - X: -105105816
+        Y: 461428576
+      - X: -105264552
+        Y: 461640192
+      - X: -105529096
+        Y: 461746016
+      - X: -106164016
+        Y: 461746016
+      - X: -106693128
+        Y: 461375648
+      - X: -106957672
+        Y: 460582016
+      - X: -106957672
+        Y: 460476192
+      - X: -107010584
+        Y: 460476192
+      - X: -107222224
+        Y: 460899456
+      - X: -108015872
+        Y: 460952384
+      - X: -108386240
+        Y: 461269824
+      - X: -108968256
+        Y: 460740736
+      - X: -109708992
+        Y: 461164032
+      - X: -110291008
+        Y: 461164032
+      - X: -110661376
+        Y: 460952384
+      - X: -111031744
+        Y: 461111104
+      - X: -111243384
+        Y: 460952384
+      - X: -111666672
+        Y: 460370368
+      - X: -112089952
+        Y: 460264544
+      - X: -112513224
+        Y: 460370368
+      - X: -112619048
+        Y: 460793632
+      - X: -113253968
+        Y: 461375648
+      - X: -113941800
+        Y: 461375648
+      - X: -114629632
+        Y: 461746016
+      - X: -114682544
+        Y: 461746016
+      - X: -115105816
+        Y: 461428576
+      - X: -115264552
+        Y: 461640192
+      - X: -115529096
+        Y: 461746016
+      - X: -116164016
+        Y: 461746016
+      - X: -116693128
+        Y: 461375648
+      - X: -116957672
+        Y: 460582016
+      - X: -116957672
+        Y: 460476192
+      - X: -117010584
+        Y: 460476192
+      - X: -117222224
+        Y: 460899456
+      - X: -118015872
+        Y: 460952384
+      - X: -118386240
+        Y: 461269824
+      - X: -118968256
+        Y: 460740736
+      - X: -119708992
+        Y: 461164032
+      - X: -120291008
+        Y: 461164032
+      - X: -120661376
+        Y: 460952384
+      - X: -121031744
+        Y: 461111104
+      - X: -121243384
+        Y: 460952384
+      - X: -121666672
+        Y: 460370368
+      - X: -122089952
+        Y: 460264544
+      - X: -122513224
+        Y: 460370368
+      - X: -122619048
+        Y: 460793632
+      - X: -123253968
+        Y: 461375648
+      - X: -123941800
+        Y: 461375648
+      - X: -124629632
+        Y: 461746016
+      - X: -124682544
+        Y: 461746016
+      - X: -125105816
+        Y: 461428576
+      - X: -125264552
+        Y: 461640192
+      - X: -125529096
+        Y: 461746016
+      - X: -126164016
+        Y: 461746016
+      - X: -126693128
+        Y: 461375648
+      - X: -126957672
+        Y: 460582016
+      - X: -126957672
+        Y: 460476192
+      - X: -127010584
+        Y: 460476192
+      - X: -127222224
+        Y: 460899456
+      - X: -128015872
+        Y: 460952384
+      - X: -128386240
+        Y: 461269824
+      - X: -128968256
+        Y: 460740736
+      - X: -129708992
+        Y: 461164032
+      - X: -130291008
+        Y: 461164032
+      - X: -130661376
+        Y: 460952384
+      - X: -131031744
+        Y: 461111104
+      - X: -131243384
+        Y: 460952384
+      - X: -131666672
+        Y: 460370368
+      - X: -132089952
+        Y: 460264544
+      - X: -132513224
+        Y: 460370368
+      - X: -132619048
+        Y: 460793632
+      - X: -133253968
+        Y: 461375648
+      - X: -133941800
+        Y: 461375648
+      - X: -134629632
+        Y: 461746016
+      - X: -134682544
+        Y: 461746016
+      - X: -135105824
+        Y: 461428576
+      - X: -135264544
+        Y: 461640192
+      - X: -135529104
+        Y: 461746016
+      - X: -136164016
+        Y: 461746016
+      - X: -136693120
+        Y: 461375648
+      - X: -136957680
+        Y: 460582016
+      - X: -136957680
+        Y: 460476192
+      - X: -137010576
+        Y: 460476192
+      - X: -137222224
+        Y: 460899456
+      - X: -138015872
+        Y: 460952384
+      - X: -138386240
+        Y: 461269824
+      - X: -138968256
+        Y: 460740736
+      - X: -139708992
+        Y: 461164032
+      - X: -140291008
+        Y: 461164032
+      - X: -140661376
+        Y: 460952384
+      - X: -141031744
+        Y: 461111104
+      - X: -141243376
+        Y: 460952384
+      - X: -141666672
+        Y: 460370368
+      - X: -142089952
+        Y: 460264544
+      - X: -142513232
+        Y: 460370368
+      - X: -142619040
+        Y: 460793632
+      - X: -143253968
+        Y: 461375648
+      - X: -143941808
+        Y: 461375648
+      - X: -144629632
+        Y: 461746016
+      - X: -144682544
+        Y: 461746016
+      - X: -145105824
+        Y: 461428576
+      - X: -145264544
+        Y: 461640192
+      - X: -145529104
+        Y: 461746016
+      - X: -146164016
+        Y: 461746016
+      - X: -146693120
+        Y: 461375648
+      - X: -146957680
+        Y: 460582016
+      - X: -146957680
+        Y: 460476192
+      - X: -147010576
+        Y: 460476192
+      - X: -147222224
+        Y: 460899456
+      - X: -148015872
+        Y: 460952384
+      - X: -148386240
+        Y: 461269824
+      - X: -148968256
+        Y: 460740736
+      - X: -149708992
+        Y: 461164032
+      - X: -150291008
+        Y: 461164032
+      - X: -150661376
+        Y: 460952384
+      - X: -151031744
+        Y: 461111104
+      - X: -151243376
+        Y: 460952384
+      - X: -151666672
+        Y: 460370368
+      - X: -152089952
+        Y: 460264544
+      - X: -152513232
+        Y: 460370368
+      - X: -152619040
+        Y: 460793632
+      - X: -153253968
+        Y: 461375648
+      - X: -153941808
+        Y: 461375648
+      - X: -154629632
+        Y: 461746016
+      - X: -154682544
+        Y: 461746016
+      - X: -155105824
+        Y: 461428576
+      - X: -155264544
+        Y: 461640192
+      - X: -155529104
+        Y: 461746016
+      - X: -156164016
+        Y: 461746016
+      - X: -156693120
+        Y: 461375648
+      - X: -156957680
+        Y: 460582016
+      - X: -156957680
+        Y: 460476192
+      - X: -157010576
+        Y: 460476192
+      - X: -157222224
+        Y: 460899456
+      - X: -158015872
+        Y: 460952384
+      - X: -158386240
+        Y: 461269824
+      - X: -158968256
+        Y: 460740736
+      - X: -159708992
+        Y: 461164032
+      - X: -160291008
+        Y: 461164032
+      - X: -160661376
+        Y: 460952384
+      - X: -161031744
+        Y: 461111104
+      - X: -161243376
+        Y: 460952384
+      - X: -161666656
+        Y: 460370368
+      - X: -162089936
+        Y: 460264544
+      - X: -162513232
+        Y: 460370368
+      - X: -162619056
+        Y: 460793632
+      - X: -163253968
+        Y: 461375648
+      - X: -163941808
+        Y: 461375648
+      - X: -164629632
+        Y: 461746016
+      - X: -164682544
+        Y: 461746016
+      - X: -165105824
+        Y: 461428576
+      - X: -165264544
+        Y: 461640192
+      - X: -165529104
+        Y: 461746016
+      - X: -166164016
+        Y: 461746016
+      - X: -166693120
+        Y: 461375648
+      - X: -166957664
+        Y: 460582016
+      - X: -166957664
+        Y: 460476192
+      - X: -166746032
+        Y: 460370368
+      - X: -166428560
+        Y: 460317472
+      - X: -166798928
+        Y: 459894176
+      - X: -166904752
+        Y: 459735456
+      - X: -166534384
+        Y: 459735456
+      - X: -166957664
+        Y: 459417984
+      - X: -166957664
+        Y: 453439136
+      - X: -166798928
+        Y: 453121696
+      - X: -166957664
+        Y: 452910048
+      - X: -166957664
+        Y: 452063488
+      - X: -166851840
+        Y: 451640192
+      - X: -166322752
+        Y: 451216928
+      - X: -165423280
+        Y: 451481472
+      - X: -164894176
+        Y: 451587296
+      - X: -165052912
+        Y: 450952384
+      - X: -164523808
+        Y: 450740736
+      - X: -163888896
+        Y: 450634912
+      - X: -162989424
+        Y: 451375648
+      - X: -162936512
+        Y: 451640192
+      - X: -162724880
+        Y: 451640192
+      - X: -162460304
+        Y: 451851840
+      - X: -162089936
+        Y: 452275136
+      - X: -161878304
+        Y: 452804224
+      - X: -161560848
+        Y: 453121696
+      - X: -161666656
+        Y: 453439136
+      - X: -161296288
+        Y: 453809504
+      - X: -161243376
+        Y: 453121696
+      - X: -161084656
+        Y: 452857120
+      - X: -160714288
+        Y: 452962944
+      - X: -160449728
+        Y: 453386240
+      - X: -160343920
+        Y: 452804224
+      - X: -160132272
+        Y: 452645504
+      - X: -159973552
+        Y: 452645504
+      - X: -160185184
+        Y: 452486752
+      - X: -160343920
+        Y: 452222208
+      - X: -161243376
+        Y: 452222208
+      - X: -161560848
+        Y: 452063488
+      - X: -161878304
+        Y: 452380928
+      - X: -162142848
+        Y: 451798944
+      - X: -161878304
+        Y: 451375648
+      - X: -161507936
+        Y: 451216928
+      - X: -161825392
+        Y: 450582016
+      - X: -161613744
+        Y: 450158720
+      - X: -161560848
+        Y: 449312160
+      - X: -161402112
+        Y: 449100544
+      - X: -161190464
+        Y: 449100544
+      - X: -160502640
+        Y: 449312160
+      - X: -160291008
+        Y: 449576736
+      - X: -159867728
+        Y: 448994720
+      - X: -159444448
+        Y: 449047616
+      - X: -159179904
+        Y: 449259264
+      - X: -158862432
+        Y: 449047616
+      - X: -158809536
+        Y: 448730176
+      - X: -158280416
+        Y: 448148160
+      - X: -157645504
+        Y: 447936512
+      - X: -157380960
+        Y: 447830688
+      - X: -155000000
+        Y: 447830688
+    - - X: -90925920
+        Y: 461269824
+      - X: -90978832
+        Y: 461428576
+      - X: -91137560
+        Y: 461428576
+      - X: -91243384
+        Y: 461322752
+      - X: -91190472
+        Y: 461164032
+      - X: -91031744
+        Y: 461164032
+    - - X: -110925920
+        Y: 461269824
+      - X: -110978832
+        Y: 461428576
+      - X: -111137560
+        Y: 461428576
+      - X: -111243384
+        Y: 461322752
+      - X: -111190472
+        Y: 461164032
+      - X: -111031744
+        Y: 461164032
+    - - X: -150925920
+        Y: 461269824
+      - X: -150978832
+        Y: 461428576
+      - X: -151137568
+        Y: 461428576
+      - X: -151243376
+        Y: 461322752
+      - X: -151190464
+        Y: 461164032
+      - X: -151031744
+        Y: 461164032
+    - - X: -140925920
+        Y: 461269824
+      - X: -140978832
+        Y: 461428576
+      - X: -141137568
+        Y: 461428576
+      - X: -141243376
+        Y: 461322752
+      - X: -141190464
+        Y: 461164032
+      - X: -141031744
+        Y: 461164032
+    - - X: -70925928
+        Y: 461269824
+      - X: -70978840
+        Y: 461428576
+      - X: -71137568
+        Y: 461428576
+      - X: -71243384
+        Y: 461322752
+      - X: -71190480
+        Y: 461164032
+      - X: -71031744
+        Y: 461164032
+    - - X: -50925928
+        Y: 461269824
+      - X: -50978836
+        Y: 461428576
+      - X: -51137568
+        Y: 461428576
+      - X: -51243388
+        Y: 461322752
+      - X: -51190476
+        Y: 461164032
+      - X: -51031748
+        Y: 461164032
+    - - X: -60925928
+        Y: 461269824
+      - X: -60978836
+        Y: 461428576
+      - X: -61137568
+        Y: 461428576
+      - X: -61243388
+        Y: 461322752
+      - X: -61190476
+        Y: 461164032
+      - X: -61031748
+        Y: 461164032
+    - - X: -120925920
+        Y: 461269824
+      - X: -120978832
+        Y: 461428576
+      - X: -121137560
+        Y: 461428576
+      - X: -121243384
+        Y: 461322752
+      - X: -121190472
+        Y: 461164032
+      - X: -121031744
+        Y: 461164032
+    - - X: -80925920
+        Y: 461269824
+      - X: -80978832
+        Y: 461428576
+      - X: -81137560
+        Y: 461428576
+      - X: -81243384
+        Y: 461322752
+      - X: -81190472
+        Y: 461164032
+      - X: -81031744
+        Y: 461164032
+    - - X: -160925920
+        Y: 461269824
+      - X: -160978832
+        Y: 461428576
+      - X: -161137568
+        Y: 461428576
+      - X: -161243376
+        Y: 461322752
+      - X: -161190464
+        Y: 461164032
+      - X: -161031744
+        Y: 461164032
+    - - X: -40925928
+        Y: 461269824
+      - X: -40978836
+        Y: 461428576
+      - X: -41137568
+        Y: 461428576
+      - X: -41243388
+        Y: 461322752
+      - X: -41190476
+        Y: 461164032
+      - X: -41031748
+        Y: 461164032
+    - - X: -100925920
+        Y: 461269824
+      - X: -100978832
+        Y: 461428576
+      - X: -101137560
+        Y: 461428576
+      - X: -101243384
+        Y: 461322752
+      - X: -101190472
+        Y: 461164032
+      - X: -101031744
+        Y: 461164032
+    - - X: -130925920
+        Y: 461269824
+      - X: -130978832
+        Y: 461428576
+      - X: -131137560
+        Y: 461428576
+      - X: -131243384
+        Y: 461322752
+      - X: -131190472
+        Y: 461164032
+      - X: -131031744
+        Y: 461164032
+    - - X: -165740736
+        Y: 455238112
+      - X: -165687824
+        Y: 455291008
+      - X: -165740736
+        Y: 455185216
+    - - X: -160873008
+        Y: 454497344
+      - X: -160925920
+        Y: 454550240
+      - X: -160925920
+        Y: 454603168
+      - X: -160820096
+        Y: 454603168
+      - X: -160714288
+        Y: 454497344
+    - - X: -30396826
+        Y: 454126976
+      - X: -30291004
+        Y: 454232800
+      - X: -30343916
+        Y: 454126976
+    - - X: -27380952
+        Y: 452804224
+      - X: -27433862
+        Y: 452857120
+      - X: -27539682
+        Y: 452857120
+      - X: -27539682
+        Y: 452910048
+      - X: -27645502
+        Y: 453068768
+      - X: -27592592
+        Y: 453121696
+      - X: -27592592
+        Y: 453333312
+      - X: -27751322
+        Y: 453597856
+      - X: -28227512
+        Y: 453650784
+      - X: -28333334
+        Y: 453809504
+      - X: -28553778
+        Y: 453853608
+      - X: -28439154
+        Y: 453968224
+      - X: -28439154
+        Y: 454074048
+      - X: -28280422
+        Y: 454074048
+      - X: -28148147
+        Y: 454206343
+      - X: -27962964
+        Y: 454021152
+      - X: -27962964
+        Y: 453915328
+      - X: -27751322
+        Y: 453703680
+      - X: -27486772
+        Y: 453703680
+      - X: -27328042
+        Y: 453862432
+      - X: -27328042
+        Y: 454126976
+      - X: -27222224
+        Y: 454126976
+      - X: -27116404
+        Y: 454021152
+      - X: -26957672
+        Y: 454021152
+      - X: -26851852
+        Y: 454126976
+      - X: -26587302
+        Y: 454126976
+      - X: -26534390
+        Y: 454074048
+      - X: -26269842
+        Y: 454074048
+      - X: -26216932
+        Y: 454021152
+      - X: -26164022
+        Y: 454021152
+      - X: -26269842
+        Y: 453915328
+      - X: -26269842
+        Y: 453597856
+      - X: -26216932
+        Y: 453544960
+      - X: -26428570
+        Y: 453544960
+      - X: -26481480
+        Y: 453597856
+      - X: -26587302
+        Y: 453597856
+      - X: -26957672
+        Y: 453280416
+      - X: -26957672
+        Y: 453121696
+      - X: -27063494
+        Y: 453015872
+      - X: -27116404
+        Y: 453015872
+      - X: -27328042
+        Y: 452804224
+    - - X: -159920640
+        Y: 452645504
+      - X: -159814816
+        Y: 452751328
+      - X: -159814816
+        Y: 452645504
+    - - X: -164417984
+        Y: 452433856
+      - X: -164365088
+        Y: 452433856
+      - X: -164312176
+        Y: 452380928
+      - X: -164365088
+        Y: 452328032
+    - - X: -159761904
+        Y: 452116384
+      - X: -159814816
+        Y: 452169312
+      - X: -159708992
+        Y: 452063488
+      - X: -159761904
+        Y: 452010560
+    - - X: -159497360
+        Y: 451587296
+      - X: -159497371
+        Y: 451587296
+      - X: -159391536
+        Y: 451693120
+      - X: -159444448
+        Y: 451534400
+    - - X: -159179904
+        Y: 451005280
+      - X: -159126992
+        Y: 451005280
+      - X: -159126992
+        Y: 450952384
+    - - X: -153624336
+        Y: 450846560
+      - X: -153589011
+        Y: 450881874
+      - X: -153540700
+        Y: 450921660
+      - X: -153465600
+        Y: 450846560
+      - X: -153465600
+        Y: 450740736
+      - X: -153492053
+        Y: 450714291
+    - - X: -153518512
+        Y: 450634912
+      - X: -153500871
+        Y: 450652558
+      - X: -153465600
+        Y: 450582016
+    - - X: -154894176
+        Y: 407989440
+      - X: -155740736
+        Y: 408412704
+      - X: -156111104
+        Y: 408518528
+      - X: -156481488
+        Y: 408571424
+      - X: -156005280
+        Y: 408994720
+      - X: -156164016
+        Y: 409365088
+      - X: -155793648
+        Y: 409735456
+      - X: -155793648
+        Y: 409841280
+      - X: -155370368
+        Y: 410000000
+      - X: -155423280
+        Y: 409576736
+      - X: -155211632
+        Y: 409365088
+      - X: -154894176
+        Y: 409470912
+      - X: -154788368
+        Y: 409629632
+      - X: -154788368
+        Y: 409735456
+      - X: -154735456
+        Y: 409629632
+      - X: -154523808
+        Y: 409365088
+      - X: -154312176
+        Y: 409312160
+      - X: -154100528
+        Y: 409523808
+      - X: -153677248
+        Y: 409682528
+      - X: -153359792
+        Y: 409629632
+      - X: -152936512
+        Y: 409735456
+      - X: -152248672
+        Y: 410211648
+      - X: -151984128
+        Y: 410423264
+      - X: -151825392
+        Y: 410687840
+      - X: -151768411
+        Y: 410695978
+      - X: -151825392
+        Y: 410582016
+      - X: -151795151
+        Y: 410521529
+      - X: -151825392
+        Y: 410529088
+      - X: -152089952
+        Y: 410317472
+      - X: -152142864
+        Y: 410052896
+      - X: -152089952
+        Y: 409682528
+      - X: -152037040
+        Y: 409470912
+      - X: -151931216
+        Y: 409206368
+      - X: -151190464
+        Y: 408412704
+      - X: -150820096
+        Y: 407989440
+      - X: -150502640
+        Y: 407830688
+      - X: -145000000
+        Y: 407830688
+      - X: -144894176
+        Y: 407989440
+      - X: -145493791
+        Y: 408289236
+      - X: -144788368
+        Y: 408148160
+      - X: -144047616
+        Y: 408518528
+      - X: -143677248
+        Y: 408042336
+      - X: -143359792
+        Y: 408042336
+      - X: -143042320
+        Y: 408253984
+      - X: -143042320
+        Y: 409709003
+      - X: -142936512
+        Y: 409735456
+      - X: -142248672
+        Y: 410211648
+      - X: -141984128
+        Y: 410423264
+      - X: -141825392
+        Y: 410687840
+      - X: -141768411
+        Y: 410695978
+      - X: -141825392
+        Y: 410582016
+      - X: -141795151
+        Y: 410521529
+      - X: -141825392
+        Y: 410529088
+      - X: -142089952
+        Y: 410317472
+      - X: -142142864
+        Y: 410052896
+      - X: -142089952
+        Y: 409682528
+      - X: -142037040
+        Y: 409470912
+      - X: -141931216
+        Y: 409206368
+      - X: -141190464
+        Y: 408412704
+      - X: -140820096
+        Y: 407989440
+      - X: -140502640
+        Y: 407830688
+      - X: -135000000
+        Y: 407830688
+      - X: -134894176
+        Y: 407989440
+      - X: -135493791
+        Y: 408289236
+      - X: -134788368
+        Y: 408148160
+      - X: -134047624
+        Y: 408518528
+      - X: -133677256
+        Y: 408042336
+      - X: -133359784
+        Y: 408042336
+      - X: -133042328
+        Y: 408253984
+      - X: -133042328
+        Y: 409708999
+      - X: -132936504
+        Y: 409735456
+      - X: -132248680
+        Y: 410211648
+      - X: -131984128
+        Y: 410423264
+      - X: -131825400
+        Y: 410687840
+      - X: -131768419
+        Y: 410695978
+      - X: -131825400
+        Y: 410582016
+      - X: -131795158
+        Y: 410521529
+      - X: -131825400
+        Y: 410529088
+      - X: -132089952
+        Y: 410317472
+      - X: -132142856
+        Y: 410052896
+      - X: -132089952
+        Y: 409682528
+      - X: -132037040
+        Y: 409470912
+      - X: -131931216
+        Y: 409206368
+      - X: -131190472
+        Y: 408412704
+      - X: -130820104
+        Y: 407989440
+      - X: -130502640
+        Y: 407830688
+      - X: -125000000
+        Y: 407830688
+      - X: -124894184
+        Y: 407989440
+      - X: -125493800
+        Y: 408289239
+      - X: -124788360
+        Y: 408148160
+      - X: -124047624
+        Y: 408518528
+      - X: -123677256
+        Y: 408042336
+      - X: -123359784
+        Y: 408042336
+      - X: -123042328
+        Y: 408253984
+      - X: -123042328
+        Y: 409708999
+      - X: -122936504
+        Y: 409735456
+      - X: -122248680
+        Y: 410211648
+      - X: -121984128
+        Y: 410423264
+      - X: -121825400
+        Y: 410687840
+      - X: -121768419
+        Y: 410695978
+      - X: -121825400
+        Y: 410582016
+      - X: -121795158
+        Y: 410521529
+      - X: -121825400
+        Y: 410529088
+      - X: -122089952
+        Y: 410317472
+      - X: -122142856
+        Y: 410052896
+      - X: -122089952
+        Y: 409682528
+      - X: -122037040
+        Y: 409470912
+      - X: -121931216
+        Y: 409206368
+      - X: -121190472
+        Y: 408412704
+      - X: -120820104
+        Y: 407989440
+      - X: -120502640
+        Y: 407830688
+      - X: -115000000
+        Y: 407830688
+      - X: -114894184
+        Y: 407989440
+      - X: -115493800
+        Y: 408289239
+      - X: -114788360
+        Y: 408148160
+      - X: -114047624
+        Y: 408518528
+      - X: -113677256
+        Y: 408042336
+      - X: -113359784
+        Y: 408042336
+      - X: -113042328
+        Y: 408253984
+      - X: -113042328
+        Y: 409708999
+      - X: -112936504
+        Y: 409735456
+      - X: -112248680
+        Y: 410211648
+      - X: -111984128
+        Y: 410423264
+      - X: -111825400
+        Y: 410687840
+      - X: -111768419
+        Y: 410695978
+      - X: -111825400
+        Y: 410582016
+      - X: -111795158
+        Y: 410521529
+      - X: -111825400
+        Y: 410529088
+      - X: -112089952
+        Y: 410317472
+      - X: -112142856
+        Y: 410052896
+      - X: -112089952
+        Y: 409682528
+      - X: -112037040
+        Y: 409470912
+      - X: -111931216
+        Y: 409206368
+      - X: -111190472
+        Y: 408412704
+      - X: -110820104
+        Y: 407989440
+      - X: -110502640
+        Y: 407830688
+      - X: -105000000
+        Y: 407830688
+      - X: -104894184
+        Y: 407989440
+      - X: -105493800
+        Y: 408289239
+      - X: -104788360
+        Y: 408148160
+      - X: -104047624
+        Y: 408518528
+      - X: -103677256
+        Y: 408042336
+      - X: -103359784
+        Y: 408042336
+      - X: -103042328
+        Y: 408253984
+      - X: -103042328
+        Y: 409708999
+      - X: -102936504
+        Y: 409735456
+      - X: -102248680
+        Y: 410211648
+      - X: -101984128
+        Y: 410423264
+      - X: -101825400
+        Y: 410687840
+      - X: -101768419
+        Y: 410695978
+      - X: -101825400
+        Y: 410582016
+      - X: -101795158
+        Y: 410521529
+      - X: -101825400
+        Y: 410529088
+      - X: -102089952
+        Y: 410317472
+      - X: -102142856
+        Y: 410052896
+      - X: -102089952
+        Y: 409682528
+      - X: -102037040
+        Y: 409470912
+      - X: -101931216
+        Y: 409206368
+      - X: -101190472
+        Y: 408412704
+      - X: -100820104
+        Y: 407989440
+      - X: -100502640
+        Y: 407830688
+      - X: -95000000
+        Y: 407830688
+      - X: -94894184
+        Y: 407989440
+      - X: -95493800
+        Y: 408289239
+      - X: -94788360
+        Y: 408148160
+      - X: -94047624
+        Y: 408518528
+      - X: -93677256
+        Y: 408042336
+      - X: -93359784
+        Y: 408042336
+      - X: -93042328
+        Y: 408253984
+      - X: -93042328
+        Y: 409708999
+      - X: -92936504
+        Y: 409735456
+      - X: -92248680
+        Y: 410211648
+      - X: -91984128
+        Y: 410423264
+      - X: -91825400
+        Y: 410687840
+      - X: -91768419
+        Y: 410695978
+      - X: -91825400
+        Y: 410582016
+      - X: -91795158
+        Y: 410521529
+      - X: -91825400
+        Y: 410529088
+      - X: -92089952
+        Y: 410317472
+      - X: -92142856
+        Y: 410052896
+      - X: -92089952
+        Y: 409682528
+      - X: -92037040
+        Y: 409470912
+      - X: -91931216
+        Y: 409206368
+      - X: -91190472
+        Y: 408412704
+      - X: -90820104
+        Y: 407989440
+      - X: -90502640
+        Y: 407830688
+      - X: -85000000
+        Y: 407830688
+      - X: -84894184
+        Y: 407989440
+      - X: -85493800
+        Y: 408289239
+      - X: -84788360
+        Y: 408148160
+      - X: -84047624
+        Y: 408518528
+      - X: -83677256
+        Y: 408042336
+      - X: -83359784
+        Y: 408042336
+      - X: -83042328
+        Y: 408253984
+      - X: -83042328
+        Y: 409708999
+      - X: -82936504
+        Y: 409735456
+      - X: -82248680
+        Y: 410211648
+      - X: -81984128
+        Y: 410423264
+      - X: -81825400
+        Y: 410687840
+      - X: -81768419
+        Y: 410695978
+      - X: -81825400
+        Y: 410582016
+      - X: -81795158
+        Y: 410521529
+      - X: -81825400
+        Y: 410529088
+      - X: -82089952
+        Y: 410317472
+      - X: -82142856
+        Y: 410052896
+      - X: -82089952
+        Y: 409682528
+      - X: -82037040
+        Y: 409470912
+      - X: -81931216
+        Y: 409206368
+      - X: -81190472
+        Y: 408412704
+      - X: -80820104
+        Y: 407989440
+      - X: -80502640
+        Y: 407830688
+      - X: -75000000
+        Y: 407830688
+      - X: -74894184
+        Y: 407989440
+      - X: -75493809
+        Y: 408289241
+      - X: -74788360
+        Y: 408148160
+      - X: -74047616
+        Y: 408518528
+      - X: -73677248
+        Y: 408042336
+      - X: -73359792
+        Y: 408042336
+      - X: -73042328
+        Y: 408253984
+      - X: -73042328
+        Y: 409708999
+      - X: -72936504
+        Y: 409735456
+      - X: -72248680
+        Y: 410211648
+      - X: -71984128
+        Y: 410423264
+      - X: -71825400
+        Y: 410687840
+      - X: -71768410
+        Y: 410695979
+      - X: -71825392
+        Y: 410582016
+      - X: -71795149
+        Y: 410521528
+      - X: -71825400
+        Y: 410529088
+      - X: -72089952
+        Y: 410317472
+      - X: -72142856
+        Y: 410052896
+      - X: -72089952
+        Y: 409682528
+      - X: -72037040
+        Y: 409470912
+      - X: -71931216
+        Y: 409206368
+      - X: -71190480
+        Y: 408412704
+      - X: -70820104
+        Y: 407989440
+      - X: -70502640
+        Y: 407830688
+      - X: -65000000
+        Y: 407830688
+      - X: -64894180
+        Y: 407989440
+      - X: -65493807
+        Y: 408289241
+      - X: -64788360
+        Y: 408148160
+      - X: -64047616
+        Y: 408518528
+      - X: -63677248
+        Y: 408042336
+      - X: -63359788
+        Y: 408042336
+      - X: -63042324
+        Y: 408253984
+      - X: -63042324
+        Y: 409709001
+      - X: -62936508
+        Y: 409735456
+      - X: -62248680
+        Y: 410211648
+      - X: -61984128
+        Y: 410423264
+      - X: -61825400
+        Y: 410687840
+      - X: -61768414
+        Y: 410695979
+      - X: -61825396
+        Y: 410582016
+      - X: -61795153
+        Y: 410521528
+      - X: -61825400
+        Y: 410529088
+      - X: -62089948
+        Y: 410317472
+      - X: -62142860
+        Y: 410052896
+      - X: -62089948
+        Y: 409682528
+      - X: -62037040
+        Y: 409470912
+      - X: -61931220
+        Y: 409206368
+      - X: -61190476
+        Y: 408412704
+      - X: -60820108
+        Y: 407989440
+      - X: -60502644
+        Y: 407830688
+      - X: -55000000
+        Y: 407830688
+      - X: -54894180
+        Y: 407989440
+      - X: -55493807
+        Y: 408289241
+      - X: -54788360
+        Y: 408148160
+      - X: -54047616
+        Y: 408518528
+      - X: -53677248
+        Y: 408042336
+      - X: -53359788
+        Y: 408042336
+      - X: -53042324
+        Y: 408253984
+      - X: -53042324
+        Y: 409709001
+      - X: -52936508
+        Y: 409735456
+      - X: -52248680
+        Y: 410211648
+      - X: -51984128
+        Y: 410423264
+      - X: -51825400
+        Y: 410687840
+      - X: -51768414
+        Y: 410695979
+      - X: -51825396
+        Y: 410582016
+      - X: -51795153
+        Y: 410521528
+      - X: -51825400
+        Y: 410529088
+      - X: -52089948
+        Y: 410317472
+      - X: -52142860
+        Y: 410052896
+      - X: -52089948
+        Y: 409682528
+      - X: -52037040
+        Y: 409470912
+      - X: -51931220
+        Y: 409206368
+      - X: -51190476
+        Y: 408412704
+      - X: -50820108
+        Y: 407989440
+      - X: -50502644
+        Y: 407830688
+      - X: -45000000
+        Y: 407830688
+      - X: -44894180
+        Y: 407989440
+      - X: -45493807
+        Y: 408289241
+      - X: -44788360
+        Y: 408148160
+      - X: -44047616
+        Y: 408518528
+      - X: -43677248
+        Y: 408042336
+      - X: -43359788
+        Y: 408042336
+      - X: -43042324
+        Y: 408253984
+      - X: -43042324
+        Y: 409709001
+      - X: -42936508
+        Y: 409735456
+      - X: -42248680
+        Y: 410211648
+      - X: -41984128
+        Y: 410423264
+      - X: -41825400
+        Y: 410687840
+      - X: -41768414
+        Y: 410695979
+      - X: -41825396
+        Y: 410582016
+      - X: -41795153
+        Y: 410521528
+      - X: -41825400
+        Y: 410529088
+      - X: -42089948
+        Y: 410317472
+      - X: -42142860
+        Y: 410052896
+      - X: -42089948
+        Y: 409682528
+      - X: -42037040
+        Y: 409470912
+      - X: -41931220
+        Y: 409206368
+      - X: -41190476
+        Y: 408412704
+      - X: -40820108
+        Y: 407989440
+      - X: -40502644
+        Y: 407830688
+      - X: -35000000
+        Y: 407830688
+      - X: -34894180
+        Y: 407989440
+      - X: -35493800
+        Y: 408289239
+      - X: -34788360
+        Y: 408148160
+      - X: -34047616
+        Y: 408518528
+      - X: -33677248
+        Y: 408042336
+      - X: -33359790
+        Y: 408042336
+      - X: -33042328
+        Y: 408253984
+      - X: -33042328
+        Y: 409709000
+      - X: -32936508
+        Y: 409735456
+      - X: -32248678
+        Y: 410211648
+      - X: -31984126
+        Y: 410423264
+      - X: -31825398
+        Y: 410687840
+      - X: -31455026
+        Y: 410740736
+      - X: -31455026
+        Y: 410370368
+      - X: -31349206
+        Y: 410211648
+      - X: -31349206
+        Y: 409947104
+      - X: -31137566
+        Y: 409735456
+      - X: -31402116
+        Y: 409788352
+      - X: -31402116
+        Y: 410211648
+      - X: -31613758
+        Y: 410476192
+      - X: -31825398
+        Y: 410529088
+      - X: -32089946
+        Y: 410317472
+      - X: -32142858
+        Y: 410052896
+      - X: -32089946
+        Y: 409682528
+      - X: -32037036
+        Y: 409470912
+      - X: -31931216
+        Y: 409206368
+      - X: -31190476
+        Y: 408412704
+      - X: -30820106
+        Y: 407989440
+      - X: -30502646
+        Y: 407830688
+      - X: -27063494
+        Y: 407830688
+      - X: -26587302
+        Y: 407989440
+      - X: -25952382
+        Y: 408412704
+      - X: -25582010
+        Y: 408306880
+      - X: -24788360
+        Y: 408148160
+      - X: -24047618
+        Y: 408518528
+      - X: -23677248
+        Y: 408042336
+      - X: -23359790
+        Y: 408042336
+      - X: -23042328
+        Y: 408253984
+      - X: -23042328
+        Y: 413862432
+      - X: -23253970
+        Y: 414074048
+      - X: -23624340
+        Y: 414179872
+      - X: -24259260
+        Y: 414285696
+      - X: -24629632
+        Y: 414021152
+      - X: -24894180
+        Y: 414444416
+      - X: -26111112
+        Y: 414444416
+      - X: -26587302
+        Y: 414761888
+      - X: -25846562
+        Y: 414603168
+      - X: -24735450
+        Y: 414708992
+      - X: -24417990
+        Y: 414603168
+      - X: -23465610
+        Y: 414814784
+      - X: -23042328
+        Y: 415079392
+      - X: -23042328
+        Y: 415555584
+      - X: -23306880
+        Y: 415820128
+      - X: -23148148
+        Y: 416190496
+      - X: -23624340
+        Y: 416613760
+      - X: -23888888
+        Y: 416825408
+      - X: -24576722
+        Y: 416984128
+      - X: -25000000
+        Y: 417248672
+      - X: -25476192
+        Y: 417407424
+      - X: -25952382
+        Y: 417195776
+      - X: -26375660
+        Y: 417513248
+      - X: -26798942
+        Y: 417671968
+      - X: -27116404
+        Y: 418148160
+      - X: -27910054
+        Y: 417566144
+      - X: -28227512
+        Y: 417777792
+      - X: -28386244
+        Y: 417777792
+      - X: -28968254
+        Y: 417301600
+      - X: -29285714
+        Y: 417301600
+      - X: -29603176
+        Y: 416825408
+      - X: -29603176
+        Y: 416402144
+      - X: -30396826
+        Y: 416455040
+      - X: -30820106
+        Y: 416455040
+      - X: -31243386
+        Y: 415820128
+      - X: -31296296
+        Y: 415502656
+      - X: -31031746
+        Y: 415185216
+      - X: -30978838
+        Y: 414603168
+      - X: -31349206
+        Y: 414814784
+      - X: -32671958
+        Y: 414814784
+      - X: -33306878
+        Y: 414550240
+      - X: -33571428
+        Y: 414391520
+      - X: -33691686
+        Y: 414191097
+      - X: -34259260
+        Y: 414285696
+      - X: -34390685
+        Y: 414191824
+      - X: -34629628
+        Y: 414550240
+      - X: -35317460
+        Y: 414497344
+      - X: -34989420
+        Y: 414684804
+      - X: -34735452
+        Y: 414708992
+      - X: -34417988
+        Y: 414603168
+      - X: -33465610
+        Y: 414814784
+      - X: -33042328
+        Y: 415079392
+      - X: -33042328
+        Y: 415555584
+      - X: -33262325
+        Y: 415775574
+      - X: -33095238
+        Y: 415925952
+      - X: -32777776
+        Y: 415873024
+      - X: -31931216
+        Y: 415820128
+      - X: -31402116
+        Y: 416084672
+      - X: -30820106
+        Y: 416613760
+      - X: -30873018
+        Y: 416878304
+      - X: -31031746
+        Y: 417354496
+      - X: -31613758
+        Y: 417354496
+      - X: -31666668
+        Y: 417619072
+      - X: -31931216
+        Y: 418042336
+      - X: -32671958
+        Y: 418253984
+      - X: -33518520
+        Y: 418624352
+      - X: -34153440
+        Y: 418677248
+      - X: -34947092
+        Y: 418677248
+      - X: -35476192
+        Y: 418783072
+      - X: -35687832
+        Y: 419470912
+      - X: -36428572
+        Y: 419312160
+      - X: -36269840
+        Y: 419576736
+      - X: -36164020
+        Y: 420052896
+      - X: -36587300
+        Y: 420582016
+      - X: -36904760
+        Y: 420476192
+      - X: -37010580
+        Y: 420476192
+      - X: -37222224
+        Y: 420899456
+      - X: -38015872
+        Y: 420952384
+      - X: -38386244
+        Y: 421269824
+      - X: -38968252
+        Y: 420740736
+      - X: -39708996
+        Y: 421164032
+      - X: -40291004
+        Y: 421164032
+      - X: -40661372
+        Y: 420952384
+      - X: -41031748
+        Y: 421111104
+      - X: -41243388
+        Y: 420952384
+      - X: -41666664
+        Y: 420370368
+      - X: -42089948
+        Y: 420264544
+      - X: -42513228
+        Y: 420370368
+      - X: -42619048
+        Y: 420793632
+      - X: -43253964
+        Y: 421375648
+      - X: -43941800
+        Y: 421375648
+      - X: -44629632
+        Y: 421746016
+      - X: -44682540
+        Y: 421746016
+      - X: -45105820
+        Y: 421428576
+      - X: -45264548
+        Y: 421640192
+      - X: -45529100
+        Y: 421746016
+      - X: -46164020
+        Y: 421746016
+      - X: -46693120
+        Y: 421375648
+      - X: -46957676
+        Y: 420582016
+      - X: -46957676
+        Y: 420476192
+      - X: -47010584
+        Y: 420476192
+      - X: -47222224
+        Y: 420899456
+      - X: -48015872
+        Y: 420952384
+      - X: -48386244
+        Y: 421269824
+      - X: -48968252
+        Y: 420740736
+      - X: -49708996
+        Y: 421164032
+      - X: -50291004
+        Y: 421164032
+      - X: -50661372
+        Y: 420952384
+      - X: -51031748
+        Y: 421111104
+      - X: -51243388
+        Y: 420952384
+      - X: -51666664
+        Y: 420370368
+      - X: -52089948
+        Y: 420264544
+      - X: -52513228
+        Y: 420370368
+      - X: -52619048
+        Y: 420793632
+      - X: -53253964
+        Y: 421375648
+      - X: -53941800
+        Y: 421375648
+      - X: -54629632
+        Y: 421746016
+      - X: -54682540
+        Y: 421746016
+      - X: -55105820
+        Y: 421428576
+      - X: -55264548
+        Y: 421640192
+      - X: -55529100
+        Y: 421746016
+      - X: -56164020
+        Y: 421746016
+      - X: -56693120
+        Y: 421375648
+      - X: -56957676
+        Y: 420582016
+      - X: -56957676
+        Y: 420476192
+      - X: -57010584
+        Y: 420476192
+      - X: -57222224
+        Y: 420899456
+      - X: -58015872
+        Y: 420952384
+      - X: -58386244
+        Y: 421269824
+      - X: -58968252
+        Y: 420740736
+      - X: -59708996
+        Y: 421164032
+      - X: -60291004
+        Y: 421164032
+      - X: -60661372
+        Y: 420952384
+      - X: -61031748
+        Y: 421111104
+      - X: -61243388
+        Y: 420952384
+      - X: -61666664
+        Y: 420370368
+      - X: -62089948
+        Y: 420264544
+      - X: -62513228
+        Y: 420370368
+      - X: -62619048
+        Y: 420793632
+      - X: -63253964
+        Y: 421375648
+      - X: -63941800
+        Y: 421375648
+      - X: -64629632
+        Y: 421746016
+      - X: -64682540
+        Y: 421746016
+      - X: -65105820
+        Y: 421428576
+      - X: -65264548
+        Y: 421640192
+      - X: -65529100
+        Y: 421746016
+      - X: -66164020
+        Y: 421746016
+      - X: -66693120
+        Y: 421375648
+      - X: -66957676
+        Y: 420582016
+      - X: -66957676
+        Y: 420476192
+      - X: -67010584
+        Y: 420476192
+      - X: -67222224
+        Y: 420899456
+      - X: -68015872
+        Y: 420952384
+      - X: -68386248
+        Y: 421269824
+      - X: -68968256
+        Y: 420740736
+      - X: -69708992
+        Y: 421164032
+      - X: -70291008
+        Y: 421164032
+      - X: -70661376
+        Y: 420952384
+      - X: -71031744
+        Y: 421111104
+      - X: -71243384
+        Y: 420952384
+      - X: -71666664
+        Y: 420370368
+      - X: -72089952
+        Y: 420264544
+      - X: -72513224
+        Y: 420370368
+      - X: -72619048
+        Y: 420793632
+      - X: -73253968
+        Y: 421375648
+      - X: -73941800
+        Y: 421375648
+      - X: -74629632
+        Y: 421746016
+      - X: -74682544
+        Y: 421746016
+      - X: -75105816
+        Y: 421428576
+      - X: -75264552
+        Y: 421640192
+      - X: -75529096
+        Y: 421746016
+      - X: -76164024
+        Y: 421746016
+      - X: -76693120
+        Y: 421375648
+      - X: -76957672
+        Y: 420582016
+      - X: -76957672
+        Y: 420476192
+      - X: -77010584
+        Y: 420476192
+      - X: -77222224
+        Y: 420899456
+      - X: -78015872
+        Y: 420952384
+      - X: -78386248
+        Y: 421269824
+      - X: -78968256
+        Y: 420740736
+      - X: -79708992
+        Y: 421164032
+      - X: -80291008
+        Y: 421164032
+      - X: -80661376
+        Y: 420952384
+      - X: -81031744
+        Y: 421111104
+      - X: -81243384
+        Y: 420952384
+      - X: -81666672
+        Y: 420370368
+      - X: -82089952
+        Y: 420264544
+      - X: -82513224
+        Y: 420370368
+      - X: -82619048
+        Y: 420793632
+      - X: -83253968
+        Y: 421375648
+      - X: -83941800
+        Y: 421375648
+      - X: -84629632
+        Y: 421746016
+      - X: -84682544
+        Y: 421746016
+      - X: -85105816
+        Y: 421428576
+      - X: -85264552
+        Y: 421640192
+      - X: -85529096
+        Y: 421746016
+      - X: -86164016
+        Y: 421746016
+      - X: -86693128
+        Y: 421375648
+      - X: -86957672
+        Y: 420582016
+      - X: -86957672
+        Y: 420476192
+      - X: -87010584
+        Y: 420476192
+      - X: -87222224
+        Y: 420899456
+      - X: -88015872
+        Y: 420952384
+      - X: -88386240
+        Y: 421269824
+      - X: -88968256
+        Y: 420740736
+      - X: -89708992
+        Y: 421164032
+      - X: -90291008
+        Y: 421164032
+      - X: -90661376
+        Y: 420952384
+      - X: -91031744
+        Y: 421111104
+      - X: -91243384
+        Y: 420952384
+      - X: -91666672
+        Y: 420370368
+      - X: -92089952
+        Y: 420264544
+      - X: -92513224
+        Y: 420370368
+      - X: -92619048
+        Y: 420793632
+      - X: -93253968
+        Y: 421375648
+      - X: -93941800
+        Y: 421375648
+      - X: -94629632
+        Y: 421746016
+      - X: -94682544
+        Y: 421746016
+      - X: -95105816
+        Y: 421428576
+      - X: -95264552
+        Y: 421640192
+      - X: -95529096
+        Y: 421746016
+      - X: -96164016
+        Y: 421746016
+      - X: -96693128
+        Y: 421375648
+      - X: -96957672
+        Y: 420582016
+      - X: -96957672
+        Y: 420476192
+      - X: -97010584
+        Y: 420476192
+      - X: -97222224
+        Y: 420899456
+      - X: -98015872
+        Y: 420952384
+      - X: -98386240
+        Y: 421269824
+      - X: -98968256
+        Y: 420740736
+      - X: -99708992
+        Y: 421164032
+      - X: -100291008
+        Y: 421164032
+      - X: -100661376
+        Y: 420952384
+      - X: -101031744
+        Y: 421111104
+      - X: -101243384
+        Y: 420952384
+      - X: -101666672
+        Y: 420370368
+      - X: -102089952
+        Y: 420264544
+      - X: -102513224
+        Y: 420370368
+      - X: -102619048
+        Y: 420793632
+      - X: -103253968
+        Y: 421375648
+      - X: -103941800
+        Y: 421375648
+      - X: -104629632
+        Y: 421746016
+      - X: -104682544
+        Y: 421746016
+      - X: -105105816
+        Y: 421428576
+      - X: -105264552
+        Y: 421640192
+      - X: -105529096
+        Y: 421746016
+      - X: -106164016
+        Y: 421746016
+      - X: -106693128
+        Y: 421375648
+      - X: -106957672
+        Y: 420582016
+      - X: -106957672
+        Y: 420476192
+      - X: -107010584
+        Y: 420476192
+      - X: -107222224
+        Y: 420899456
+      - X: -108015872
+        Y: 420952384
+      - X: -108386240
+        Y: 421269824
+      - X: -108968256
+        Y: 420740736
+      - X: -109708992
+        Y: 421164032
+      - X: -110291008
+        Y: 421164032
+      - X: -110661376
+        Y: 420952384
+      - X: -111031744
+        Y: 421111104
+      - X: -111243384
+        Y: 420952384
+      - X: -111666672
+        Y: 420370368
+      - X: -112089952
+        Y: 420264544
+      - X: -112513224
+        Y: 420370368
+      - X: -112619048
+        Y: 420793632
+      - X: -113253968
+        Y: 421375648
+      - X: -113941800
+        Y: 421375648
+      - X: -114629632
+        Y: 421746016
+      - X: -114682544
+        Y: 421746016
+      - X: -115105816
+        Y: 421428576
+      - X: -115264552
+        Y: 421640192
+      - X: -115529096
+        Y: 421746016
+      - X: -116164016
+        Y: 421746016
+      - X: -116693128
+        Y: 421375648
+      - X: -116957672
+        Y: 420582016
+      - X: -116957672
+        Y: 420476192
+      - X: -117010584
+        Y: 420476192
+      - X: -117222224
+        Y: 420899456
+      - X: -118015872
+        Y: 420952384
+      - X: -118386240
+        Y: 421269824
+      - X: -118968256
+        Y: 420740736
+      - X: -119708992
+        Y: 421164032
+      - X: -120291008
+        Y: 421164032
+      - X: -120661376
+        Y: 420952384
+      - X: -121031744
+        Y: 421111104
+      - X: -121243384
+        Y: 420952384
+      - X: -121666672
+        Y: 420370368
+      - X: -122089952
+        Y: 420264544
+      - X: -122513224
+        Y: 420370368
+      - X: -122619048
+        Y: 420793632
+      - X: -123253968
+        Y: 421375648
+      - X: -123941800
+        Y: 421375648
+      - X: -124629632
+        Y: 421746016
+      - X: -124682544
+        Y: 421746016
+      - X: -125105816
+        Y: 421428576
+      - X: -125264552
+        Y: 421640192
+      - X: -125529096
+        Y: 421746016
+      - X: -126164016
+        Y: 421746016
+      - X: -126693128
+        Y: 421375648
+      - X: -126957672
+        Y: 420582016
+      - X: -126957672
+        Y: 420476192
+      - X: -127010584
+        Y: 420476192
+      - X: -127222224
+        Y: 420899456
+      - X: -128015872
+        Y: 420952384
+      - X: -128386240
+        Y: 421269824
+      - X: -128968256
+        Y: 420740736
+      - X: -129708992
+        Y: 421164032
+      - X: -130291008
+        Y: 421164032
+      - X: -130661376
+        Y: 420952384
+      - X: -131031744
+        Y: 421111104
+      - X: -131243384
+        Y: 420952384
+      - X: -131666672
+        Y: 420370368
+      - X: -132089952
+        Y: 420264544
+      - X: -132513224
+        Y: 420370368
+      - X: -132619048
+        Y: 420793632
+      - X: -133253968
+        Y: 421375648
+      - X: -133941800
+        Y: 421375648
+      - X: -134629632
+        Y: 421746016
+      - X: -134682544
+        Y: 421746016
+      - X: -135105824
+        Y: 421428576
+      - X: -135264544
+        Y: 421640192
+      - X: -135529104
+        Y: 421746016
+      - X: -136164016
+        Y: 421746016
+      - X: -136693120
+        Y: 421375648
+      - X: -136957680
+        Y: 420582016
+      - X: -136957680
+        Y: 420476192
+      - X: -137010576
+        Y: 420476192
+      - X: -137222224
+        Y: 420899456
+      - X: -138015872
+        Y: 420952384
+      - X: -138386240
+        Y: 421269824
+      - X: -138968256
+        Y: 420740736
+      - X: -139708992
+        Y: 421164032
+      - X: -140291008
+        Y: 421164032
+      - X: -140661376
+        Y: 420952384
+      - X: -141031744
+        Y: 421111104
+      - X: -141243376
+        Y: 420952384
+      - X: -141666672
+        Y: 420370368
+      - X: -142089952
+        Y: 420264544
+      - X: -142513232
+        Y: 420370368
+      - X: -142619040
+        Y: 420793632
+      - X: -143253968
+        Y: 421375648
+      - X: -143941808
+        Y: 421375648
+      - X: -144629632
+        Y: 421746016
+      - X: -144682544
+        Y: 421746016
+      - X: -145105824
+        Y: 421428576
+      - X: -145264544
+        Y: 421640192
+      - X: -145529104
+        Y: 421746016
+      - X: -146164016
+        Y: 421746016
+      - X: -146693120
+        Y: 421375648
+      - X: -146957680
+        Y: 420582016
+      - X: -146957680
+        Y: 420476192
+      - X: -147010576
+        Y: 420476192
+      - X: -147222224
+        Y: 420899456
+      - X: -148015872
+        Y: 420952384
+      - X: -148386240
+        Y: 421269824
+      - X: -148968256
+        Y: 420740736
+      - X: -149708992
+        Y: 421164032
+      - X: -150291008
+        Y: 421164032
+      - X: -150661376
+        Y: 420952384
+      - X: -151031744
+        Y: 421111104
+      - X: -151243376
+        Y: 420952384
+      - X: -151666672
+        Y: 420370368
+      - X: -152089952
+        Y: 420264544
+      - X: -152513232
+        Y: 420370368
+      - X: -152619040
+        Y: 420793632
+      - X: -153253968
+        Y: 421375648
+      - X: -153941808
+        Y: 421375648
+      - X: -154629632
+        Y: 421746016
+      - X: -154682544
+        Y: 421746016
+      - X: -155105824
+        Y: 421428576
+      - X: -155264544
+        Y: 421640192
+      - X: -155529104
+        Y: 421746016
+      - X: -156164016
+        Y: 421746016
+      - X: -156693120
+        Y: 421375648
+      - X: -156957680
+        Y: 420582016
+      - X: -156957680
+        Y: 420476192
+      - X: -157010576
+        Y: 420476192
+      - X: -157222224
+        Y: 420899456
+      - X: -158015872
+        Y: 420952384
+      - X: -158386240
+        Y: 421269824
+      - X: -158968256
+        Y: 420740736
+      - X: -159708992
+        Y: 421164032
+      - X: -160291008
+        Y: 421164032
+      - X: -160661376
+        Y: 420952384
+      - X: -161031744
+        Y: 421111104
+      - X: -161243376
+        Y: 420952384
+      - X: -161666656
+        Y: 420370368
+      - X: -162089936
+        Y: 420264544
+      - X: -162513232
+        Y: 420370368
+      - X: -162619056
+        Y: 420793632
+      - X: -163253968
+        Y: 421375648
+      - X: -163941808
+        Y: 421375648
+      - X: -164629632
+        Y: 421746016
+      - X: -164682544
+        Y: 421746016
+      - X: -165105824
+        Y: 421428576
+      - X: -165264544
+        Y: 421640192
+      - X: -165529104
+        Y: 421746016
+      - X: -166164016
+        Y: 421746016
+      - X: -166693120
+        Y: 421375648
+      - X: -166957664
+        Y: 420582016
+      - X: -166957664
+        Y: 420476192
+      - X: -166746032
+        Y: 420370368
+      - X: -166428560
+        Y: 420317472
+      - X: -166798928
+        Y: 419894176
+      - X: -166904752
+        Y: 419735456
+      - X: -166534384
+        Y: 419735456
+      - X: -166957664
+        Y: 419417984
+      - X: -166957664
+        Y: 413439136
+      - X: -166798928
+        Y: 413121696
+      - X: -166957664
+        Y: 412910048
+      - X: -166957664
+        Y: 412063488
+      - X: -166851840
+        Y: 411640192
+      - X: -166322752
+        Y: 411216928
+      - X: -165423280
+        Y: 411481472
+      - X: -164894176
+        Y: 411587296
+      - X: -165052912
+        Y: 410952384
+      - X: -164523808
+        Y: 410740736
+      - X: -163888896
+        Y: 410634912
+      - X: -162989424
+        Y: 411375648
+      - X: -162936512
+        Y: 411640192
+      - X: -162724880
+        Y: 411640192
+      - X: -162460304
+        Y: 411851840
+      - X: -162089936
+        Y: 412275136
+      - X: -161878304
+        Y: 412804224
+      - X: -161560848
+        Y: 413121696
+      - X: -161666656
+        Y: 413439136
+      - X: -161296288
+        Y: 413809504
+      - X: -161243376
+        Y: 413121696
+      - X: -161084656
+        Y: 412857120
+      - X: -160714288
+        Y: 412962944
+      - X: -160449728
+        Y: 413386240
+      - X: -160343920
+        Y: 412804224
+      - X: -160132272
+        Y: 412645504
+      - X: -159973552
+        Y: 412645504
+      - X: -160185184
+        Y: 412486752
+      - X: -160343920
+        Y: 412222208
+      - X: -161243376
+        Y: 412222208
+      - X: -161560848
+        Y: 412063488
+      - X: -161878304
+        Y: 412380928
+      - X: -162142848
+        Y: 411798944
+      - X: -161878304
+        Y: 411375648
+      - X: -161507936
+        Y: 411216928
+      - X: -161825392
+        Y: 410582016
+      - X: -161613744
+        Y: 410158720
+      - X: -161560848
+        Y: 409312160
+      - X: -161402112
+        Y: 409100544
+      - X: -161190464
+        Y: 409100544
+      - X: -160502640
+        Y: 409312160
+      - X: -160291008
+        Y: 409576736
+      - X: -159867728
+        Y: 408994720
+      - X: -159444448
+        Y: 409047616
+      - X: -159179904
+        Y: 409259264
+      - X: -158862432
+        Y: 409047616
+      - X: -158809536
+        Y: 408730176
+      - X: -158280416
+        Y: 408148160
+      - X: -157645504
+        Y: 407936512
+      - X: -157380960
+        Y: 407830688
+      - X: -155000000
+        Y: 407830688
+    - - X: -110925920
+        Y: 421269824
+      - X: -110978832
+        Y: 421428576
+      - X: -111137560
+        Y: 421428576
+      - X: -111243384
+        Y: 421322752
+      - X: -111190472
+        Y: 421164032
+      - X: -111031744
+        Y: 421164032
+    - - X: -40925928
+        Y: 421269824
+      - X: -40978836
+        Y: 421428576
+      - X: -41137568
+        Y: 421428576
+      - X: -41243388
+        Y: 421322752
+      - X: -41190476
+        Y: 421164032
+      - X: -41031748
+        Y: 421164032
+    - - X: -70925928
+        Y: 421269824
+      - X: -70978840
+        Y: 421428576
+      - X: -71137568
+        Y: 421428576
+      - X: -71243384
+        Y: 421322752
+      - X: -71190480
+        Y: 421164032
+      - X: -71031744
+        Y: 421164032
+    - - X: -120925920
+        Y: 421269824
+      - X: -120978832
+        Y: 421428576
+      - X: -121137560
+        Y: 421428576
+      - X: -121243384
+        Y: 421322752
+      - X: -121190472
+        Y: 421164032
+      - X: -121031744
+        Y: 421164032
+    - - X: -80925920
+        Y: 421269824
+      - X: -80978832
+        Y: 421428576
+      - X: -81137560
+        Y: 421428576
+      - X: -81243384
+        Y: 421322752
+      - X: -81190472
+        Y: 421164032
+      - X: -81031744
+        Y: 421164032
+    - - X: -150925920
+        Y: 421269824
+      - X: -150978832
+        Y: 421428576
+      - X: -151137568
+        Y: 421428576
+      - X: -151243376
+        Y: 421322752
+      - X: -151190464
+        Y: 421164032
+      - X: -151031744
+        Y: 421164032
+    - - X: -60925928
+        Y: 421269824
+      - X: -60978836
+        Y: 421428576
+      - X: -61137568
+        Y: 421428576
+      - X: -61243388
+        Y: 421322752
+      - X: -61190476
+        Y: 421164032
+      - X: -61031748
+        Y: 421164032
+    - - X: -100925920
+        Y: 421269824
+      - X: -100978832
+        Y: 421428576
+      - X: -101137560
+        Y: 421428576
+      - X: -101243384
+        Y: 421322752
+      - X: -101190472
+        Y: 421164032
+      - X: -101031744
+        Y: 421164032
+    - - X: -130925920
+        Y: 421269824
+      - X: -130978832
+        Y: 421428576
+      - X: -131137560
+        Y: 421428576
+      - X: -131243384
+        Y: 421322752
+      - X: -131190472
+        Y: 421164032
+      - X: -131031744
+        Y: 421164032
+    - - X: -50925928
+        Y: 421269824
+      - X: -50978836
+        Y: 421428576
+      - X: -51137568
+        Y: 421428576
+      - X: -51243388
+        Y: 421322752
+      - X: -51190476
+        Y: 421164032
+      - X: -51031748
+        Y: 421164032
+    - - X: -140925920
+        Y: 421269824
+      - X: -140978832
+        Y: 421428576
+      - X: -141137568
+        Y: 421428576
+      - X: -141243376
+        Y: 421322752
+      - X: -141190464
+        Y: 421164032
+      - X: -141031744
+        Y: 421164032
+    - - X: -160925920
+        Y: 421269824
+      - X: -160978832
+        Y: 421428576
+      - X: -161137568
+        Y: 421428576
+      - X: -161243376
+        Y: 421322752
+      - X: -161190464
+        Y: 421164032
+      - X: -161031744
+        Y: 421164032
+    - - X: -90925920
+        Y: 421269824
+      - X: -90978832
+        Y: 421428576
+      - X: -91137560
+        Y: 421428576
+      - X: -91243384
+        Y: 421322752
+      - X: -91190472
+        Y: 421164032
+      - X: -91031744
+        Y: 421164032
+    - - X: -165740736
+        Y: 415238112
+      - X: -165687824
+        Y: 415291008
+      - X: -165740736
+        Y: 415185216
+    - - X: -160873008
+        Y: 414497344
+      - X: -160925920
+        Y: 414550240
+      - X: -160925920
+        Y: 414603168
+      - X: -160820096
+        Y: 414603168
+      - X: -160714288
+        Y: 414497344
+    - - X: -30396826
+        Y: 414126976
+      - X: -30291004
+        Y: 414232800
+      - X: -30343916
+        Y: 414126976
+    - - X: -27380952
+        Y: 412804224
+      - X: -27433862
+        Y: 412857120
+      - X: -27539682
+        Y: 412857120
+      - X: -27539682
+        Y: 412910048
+      - X: -27645502
+        Y: 413068768
+      - X: -27592592
+        Y: 413121696
+      - X: -27592592
+        Y: 413333312
+      - X: -27751322
+        Y: 413597856
+      - X: -28227512
+        Y: 413650784
+      - X: -28333334
+        Y: 413809504
+      - X: -28553778
+        Y: 413853608
+      - X: -28439154
+        Y: 413968224
+      - X: -28439154
+        Y: 414074048
+      - X: -28280422
+        Y: 414074048
+      - X: -28148147
+        Y: 414206343
+      - X: -27962964
+        Y: 414021152
+      - X: -27962964
+        Y: 413915328
+      - X: -27751322
+        Y: 413703680
+      - X: -27486772
+        Y: 413703680
+      - X: -27328042
+        Y: 413862432
+      - X: -27328042
+        Y: 414126976
+      - X: -27222224
+        Y: 414126976
+      - X: -27116404
+        Y: 414021152
+      - X: -26957672
+        Y: 414021152
+      - X: -26851852
+        Y: 414126976
+      - X: -26587302
+        Y: 414126976
+      - X: -26534390
+        Y: 414074048
+      - X: -26269842
+        Y: 414074048
+      - X: -26216932
+        Y: 414021152
+      - X: -26164022
+        Y: 414021152
+      - X: -26269842
+        Y: 413915328
+      - X: -26269842
+        Y: 413597856
+      - X: -26216932
+        Y: 413544960
+      - X: -26428570
+        Y: 413544960
+      - X: -26481480
+        Y: 413597856
+      - X: -26587302
+        Y: 413597856
+      - X: -26957672
+        Y: 413280416
+      - X: -26957672
+        Y: 413121696
+      - X: -27063494
+        Y: 413015872
+      - X: -27116404
+        Y: 413015872
+      - X: -27328042
+        Y: 412804224
+    - - X: -159920640
+        Y: 412645504
+      - X: -159814816
+        Y: 412751328
+      - X: -159814816
+        Y: 412645504
+    - - X: -164417984
+        Y: 412433856
+      - X: -164365088
+        Y: 412433856
+      - X: -164312176
+        Y: 412380928
+      - X: -164365088
+        Y: 412328032
+    - - X: -159761904
+        Y: 412116384
+      - X: -159814816
+        Y: 412169312
+      - X: -159708992
+        Y: 412063488
+      - X: -159761904
+        Y: 412010560
+    - - X: -159497360
+        Y: 411587296
+      - X: -159497371
+        Y: 411587296
+      - X: -159391536
+        Y: 411693120
+      - X: -159444448
+        Y: 411534400
+    - - X: -159179904
+        Y: 411005280
+      - X: -159126992
+        Y: 411005280
+      - X: -159126992
+        Y: 410952384
+    - - X: -153624336
+        Y: 410846560
+      - X: -153589011
+        Y: 410881874
+      - X: -153540700
+        Y: 410921660
+      - X: -153465600
+        Y: 410846560
+      - X: -153465600
+        Y: 410740736
+      - X: -153492053
+        Y: 410714291
+    - - X: -153518512
+        Y: 410634912
+      - X: -153500871
+        Y: 410652558
+      - X: -153465600
+        Y: 410582016
+  m_CompositePaths:
+    m_Paths:
+    - - {x: 131.01321, y: 48.98677}
+      - {x: 131.01321, y: 50.01323}
+      - {x: 129.98677, y: 50.0132}
+      - {x: 129.98679, y: 48.98677}
+    - - {x: -15.119046, y: 44.84127}
+      - {x: -15.082005, y: 44.798943}
+      - {x: -15.050258, y: 44.78307}
+      - {x: -14.499992, y: 44.78308}
+      - {x: -14.489449, y: 44.79896}
+      - {x: -14.549056, y: 44.828857}
+      - {x: -14.478829, y: 44.81482}
+      - {x: -14.404747, y: 44.851833}
+      - {x: -14.367712, y: 44.804234}
+      - {x: -14.335973, y: 44.804237}
+      - {x: -14.304233, y: 44.825413}
+      - {x: -14.304212, y: 44.970905}
+      - {x: -14.293648, y: 44.97355}
+      - {x: -14.224868, y: 45.021164}
+      - {x: -14.198411, y: 45.04233}
+      - {x: -14.182527, y: 45.068787}
+      - {x: -14.17687, y: 45.06954}
+      - {x: -14.182533, y: 45.05819}
+      - {x: -14.179589, y: 45.052174}
+      - {x: -14.1825485, y: 45.0529}
+      - {x: -14.208997, y: 45.03174}
+      - {x: -14.214287, y: 45.005287}
+      - {x: -14.208996, y: 44.968254}
+      - {x: -14.203704, y: 44.94709}
+      - {x: -14.193118, y: 44.920635}
+      - {x: -14.119045, y: 44.84127}
+      - {x: -14.082005, y: 44.798943}
+      - {x: -14.050258, y: 44.78307}
+      - {x: -13.499992, y: 44.78308}
+      - {x: -13.489449, y: 44.79896}
+      - {x: -13.549056, y: 44.828857}
+      - {x: -13.478829, y: 44.81482}
+      - {x: -13.404748, y: 44.851833}
+      - {x: -13.367713, y: 44.804234}
+      - {x: -13.335972, y: 44.804237}
+      - {x: -13.304233, y: 44.825413}
+      - {x: -13.304212, y: 44.970905}
+      - {x: -13.293647, y: 44.97355}
+      - {x: -13.224868, y: 45.021164}
+      - {x: -13.198411, y: 45.04233}
+      - {x: -13.1825285, y: 45.068787}
+      - {x: -13.176871, y: 45.06954}
+      - {x: -13.182534, y: 45.05819}
+      - {x: -13.17959, y: 45.052174}
+      - {x: -13.18255, y: 45.0529}
+      - {x: -13.208997, y: 45.03174}
+      - {x: -13.214285, y: 45.005287}
+      - {x: -13.208996, y: 44.968254}
+      - {x: -13.203703, y: 44.94709}
+      - {x: -13.193118, y: 44.920635}
+      - {x: -13.119046, y: 44.84127}
+      - {x: -13.0820055, y: 44.798943}
+      - {x: -13.050259, y: 44.78307}
+      - {x: -12.499992, y: 44.78308}
+      - {x: -12.489449, y: 44.79896}
+      - {x: -12.549057, y: 44.82886}
+      - {x: -12.478828, y: 44.81482}
+      - {x: -12.404748, y: 44.851833}
+      - {x: -12.367713, y: 44.804234}
+      - {x: -12.335972, y: 44.804237}
+      - {x: -12.304233, y: 44.825413}
+      - {x: -12.304212, y: 44.970905}
+      - {x: -12.293647, y: 44.97355}
+      - {x: -12.224867, y: 45.021164}
+      - {x: -12.198411, y: 45.04233}
+      - {x: -12.1825285, y: 45.068787}
+      - {x: -12.176871, y: 45.06954}
+      - {x: -12.182534, y: 45.05819}
+      - {x: -12.17959, y: 45.052174}
+      - {x: -12.18255, y: 45.0529}
+      - {x: -12.208997, y: 45.03174}
+      - {x: -12.214285, y: 45.005287}
+      - {x: -12.208996, y: 44.968254}
+      - {x: -12.203703, y: 44.94709}
+      - {x: -12.193118, y: 44.920635}
+      - {x: -12.119046, y: 44.84127}
+      - {x: -12.0820055, y: 44.798943}
+      - {x: -12.050259, y: 44.78307}
+      - {x: -11.499992, y: 44.78308}
+      - {x: -11.489449, y: 44.79896}
+      - {x: -11.549057, y: 44.82886}
+      - {x: -11.478828, y: 44.81482}
+      - {x: -11.404748, y: 44.851833}
+      - {x: -11.367713, y: 44.804234}
+      - {x: -11.335972, y: 44.804237}
+      - {x: -11.304233, y: 44.825413}
+      - {x: -11.304212, y: 44.970905}
+      - {x: -11.293647, y: 44.97355}
+      - {x: -11.224867, y: 45.021164}
+      - {x: -11.198411, y: 45.04233}
+      - {x: -11.1825285, y: 45.068787}
+      - {x: -11.176871, y: 45.06954}
+      - {x: -11.182534, y: 45.05819}
+      - {x: -11.17959, y: 45.052174}
+      - {x: -11.18255, y: 45.0529}
+      - {x: -11.208997, y: 45.03174}
+      - {x: -11.214285, y: 45.005287}
+      - {x: -11.208995, y: 44.968254}
+      - {x: -11.203703, y: 44.94709}
+      - {x: -11.193118, y: 44.920635}
+      - {x: -11.119046, y: 44.84127}
+      - {x: -11.0820055, y: 44.798943}
+      - {x: -11.050259, y: 44.78307}
+      - {x: -10.499992, y: 44.78308}
+      - {x: -10.489449, y: 44.79896}
+      - {x: -10.549057, y: 44.82886}
+      - {x: -10.478828, y: 44.81482}
+      - {x: -10.404748, y: 44.851833}
+      - {x: -10.367713, y: 44.804234}
+      - {x: -10.335972, y: 44.804237}
+      - {x: -10.304233, y: 44.825413}
+      - {x: -10.304212, y: 44.970905}
+      - {x: -10.293647, y: 44.97355}
+      - {x: -10.224867, y: 45.021164}
+      - {x: -10.198411, y: 45.04233}
+      - {x: -10.1825285, y: 45.068787}
+      - {x: -10.176871, y: 45.06954}
+      - {x: -10.182534, y: 45.05819}
+      - {x: -10.17959, y: 45.052174}
+      - {x: -10.18255, y: 45.0529}
+      - {x: -10.208997, y: 45.03174}
+      - {x: -10.214285, y: 45.005287}
+      - {x: -10.208995, y: 44.968254}
+      - {x: -10.203703, y: 44.94709}
+      - {x: -10.193118, y: 44.920635}
+      - {x: -10.119046, y: 44.84127}
+      - {x: -10.0820055, y: 44.798943}
+      - {x: -10.050259, y: 44.78307}
+      - {x: -9.499992, y: 44.78308}
+      - {x: -9.489449, y: 44.79896}
+      - {x: -9.549057, y: 44.82886}
+      - {x: -9.478828, y: 44.81482}
+      - {x: -9.404748, y: 44.851833}
+      - {x: -9.367713, y: 44.804234}
+      - {x: -9.335972, y: 44.804237}
+      - {x: -9.304233, y: 44.825413}
+      - {x: -9.304212, y: 44.970905}
+      - {x: -9.293647, y: 44.97355}
+      - {x: -9.224867, y: 45.021164}
+      - {x: -9.19841, y: 45.04233}
+      - {x: -9.1825285, y: 45.068787}
+      - {x: -9.176871, y: 45.06954}
+      - {x: -9.182534, y: 45.05819}
+      - {x: -9.17959, y: 45.052174}
+      - {x: -9.18255, y: 45.0529}
+      - {x: -9.208997, y: 45.03174}
+      - {x: -9.214285, y: 45.005287}
+      - {x: -9.208995, y: 44.968254}
+      - {x: -9.203703, y: 44.94709}
+      - {x: -9.193118, y: 44.920635}
+      - {x: -9.119046, y: 44.84127}
+      - {x: -9.0820055, y: 44.798943}
+      - {x: -9.050259, y: 44.78307}
+      - {x: -8.499992, y: 44.78308}
+      - {x: -8.489449, y: 44.79896}
+      - {x: -8.549057, y: 44.82886}
+      - {x: -8.478828, y: 44.81482}
+      - {x: -8.404748, y: 44.851833}
+      - {x: -8.367713, y: 44.804234}
+      - {x: -8.335972, y: 44.804237}
+      - {x: -8.304233, y: 44.825413}
+      - {x: -8.304212, y: 44.970905}
+      - {x: -8.293647, y: 44.97355}
+      - {x: -8.224867, y: 45.021164}
+      - {x: -8.19841, y: 45.04233}
+      - {x: -8.1825285, y: 45.068787}
+      - {x: -8.176871, y: 45.06954}
+      - {x: -8.182534, y: 45.05819}
+      - {x: -8.17959, y: 45.052174}
+      - {x: -8.18255, y: 45.0529}
+      - {x: -8.208997, y: 45.03174}
+      - {x: -8.214285, y: 45.005287}
+      - {x: -8.208995, y: 44.968254}
+      - {x: -8.203703, y: 44.94709}
+      - {x: -8.193118, y: 44.920635}
+      - {x: -8.119046, y: 44.84127}
+      - {x: -8.0820055, y: 44.798943}
+      - {x: -8.050259, y: 44.78307}
+      - {x: -7.499992, y: 44.78308}
+      - {x: -7.489449, y: 44.79896}
+      - {x: -7.5490575, y: 44.82886}
+      - {x: -7.478828, y: 44.81482}
+      - {x: -7.4047475, y: 44.851833}
+      - {x: -7.367712, y: 44.804234}
+      - {x: -7.335973, y: 44.804237}
+      - {x: -7.304233, y: 44.825413}
+      - {x: -7.304211, y: 44.970905}
+      - {x: -7.2936463, y: 44.97355}
+      - {x: -7.2248673, y: 45.021164}
+      - {x: -7.1984105, y: 45.04233}
+      - {x: -7.182528, y: 45.068787}
+      - {x: -7.1768703, y: 45.06954}
+      - {x: -7.1825337, y: 45.05819}
+      - {x: -7.1795897, y: 45.052174}
+      - {x: -7.1825504, y: 45.0529}
+      - {x: -7.208997, y: 45.03174}
+      - {x: -7.214285, y: 45.005287}
+      - {x: -7.2089953, y: 44.968254}
+      - {x: -7.2037034, y: 44.94709}
+      - {x: -7.1931186, y: 44.920635}
+      - {x: -7.119047, y: 44.84127}
+      - {x: -7.0820055, y: 44.798943}
+      - {x: -7.0502586, y: 44.78307}
+      - {x: -6.499992, y: 44.78308}
+      - {x: -6.4894485, y: 44.79896}
+      - {x: -6.5490575, y: 44.82886}
+      - {x: -6.478828, y: 44.81482}
+      - {x: -6.4047475, y: 44.851833}
+      - {x: -6.367712, y: 44.804234}
+      - {x: -6.3359723, y: 44.804237}
+      - {x: -6.3042326, y: 44.825413}
+      - {x: -6.304211, y: 44.970905}
+      - {x: -6.2936473, y: 44.97355}
+      - {x: -6.224868, y: 45.021164}
+      - {x: -6.1984105, y: 45.04233}
+      - {x: -6.1825275, y: 45.068787}
+      - {x: -6.1768703, y: 45.06954}
+      - {x: -6.1825337, y: 45.05819}
+      - {x: -6.1795897, y: 45.052174}
+      - {x: -6.1825504, y: 45.0529}
+      - {x: -6.208997, y: 45.03174}
+      - {x: -6.214286, y: 45.005287}
+      - {x: -6.2089944, y: 44.968254}
+      - {x: -6.2037034, y: 44.94709}
+      - {x: -6.193119, y: 44.920635}
+      - {x: -6.1190467, y: 44.84127}
+      - {x: -6.0820065, y: 44.798943}
+      - {x: -6.0502586, y: 44.78307}
+      - {x: -5.499992, y: 44.78308}
+      - {x: -5.4894485, y: 44.79896}
+      - {x: -5.5490575, y: 44.82886}
+      - {x: -5.478828, y: 44.81482}
+      - {x: -5.4047475, y: 44.851833}
+      - {x: -5.367712, y: 44.804234}
+      - {x: -5.3359723, y: 44.804237}
+      - {x: -5.3042326, y: 44.825413}
+      - {x: -5.304211, y: 44.970905}
+      - {x: -5.2936473, y: 44.97355}
+      - {x: -5.224868, y: 45.021164}
+      - {x: -5.1984105, y: 45.04233}
+      - {x: -5.1825275, y: 45.068787}
+      - {x: -5.1768703, y: 45.06954}
+      - {x: -5.1825337, y: 45.05819}
+      - {x: -5.1795897, y: 45.052174}
+      - {x: -5.1825504, y: 45.0529}
+      - {x: -5.208997, y: 45.03174}
+      - {x: -5.214286, y: 45.005287}
+      - {x: -5.2089944, y: 44.968254}
+      - {x: -5.2037034, y: 44.94709}
+      - {x: -5.193119, y: 44.920635}
+      - {x: -5.1190467, y: 44.84127}
+      - {x: -5.0820065, y: 44.798943}
+      - {x: -5.0502586, y: 44.78307}
+      - {x: -4.499992, y: 44.78308}
+      - {x: -4.4894485, y: 44.79896}
+      - {x: -4.5490575, y: 44.82886}
+      - {x: -4.478828, y: 44.81482}
+      - {x: -4.4047475, y: 44.851833}
+      - {x: -4.367712, y: 44.804234}
+      - {x: -4.3359723, y: 44.804237}
+      - {x: -4.3042326, y: 44.825413}
+      - {x: -4.304211, y: 44.970905}
+      - {x: -4.2936473, y: 44.97355}
+      - {x: -4.224868, y: 45.021164}
+      - {x: -4.1984105, y: 45.04233}
+      - {x: -4.1825275, y: 45.068787}
+      - {x: -4.1768703, y: 45.06954}
+      - {x: -4.1825337, y: 45.05819}
+      - {x: -4.1795897, y: 45.052174}
+      - {x: -4.1825504, y: 45.0529}
+      - {x: -4.208997, y: 45.03174}
+      - {x: -4.214286, y: 45.005287}
+      - {x: -4.2089944, y: 44.968254}
+      - {x: -4.2037034, y: 44.94709}
+      - {x: -4.193119, y: 44.920635}
+      - {x: -4.119046, y: 44.84127}
+      - {x: -4.0820065, y: 44.798943}
+      - {x: -4.0502586, y: 44.78307}
+      - {x: -3.4999921, y: 44.78308}
+      - {x: -3.4894485, y: 44.79896}
+      - {x: -3.5490568, y: 44.82886}
+      - {x: -3.478828, y: 44.81482}
+      - {x: -3.4047472, y: 44.851833}
+      - {x: -3.367712, y: 44.804234}
+      - {x: -3.3359725, y: 44.804237}
+      - {x: -3.3042328, y: 44.825413}
+      - {x: -3.3042116, y: 44.970905}
+      - {x: -3.293647, y: 44.97355}
+      - {x: -3.2248673, y: 45.021164}
+      - {x: -3.1984105, y: 45.04233}
+      - {x: -3.1825275, y: 45.068787}
+      - {x: -3.1455026, y: 45.07404}
+      - {x: -3.1454985, y: 45.03703}
+      - {x: -3.1349206, y: 45.02116}
+      - {x: -3.134913, y: 44.994705}
+      - {x: -3.1138823, y: 44.97357}
+      - {x: -3.1402116, y: 44.97886}
+      - {x: -3.1402173, y: 45.02117}
+      - {x: -3.1613843, y: 45.047623}
+      - {x: -3.18255, y: 45.0529}
+      - {x: -3.2089965, y: 45.03174}
+      - {x: -3.2142851, y: 45.005287}
+      - {x: -3.2089942, y: 44.968254}
+      - {x: -3.203703, y: 44.94709}
+      - {x: -3.1931183, y: 44.920635}
+      - {x: -3.1190464, y: 44.84127}
+      - {x: -3.082006, y: 44.798943}
+      - {x: -3.0502589, y: 44.78307}
+      - {x: -2.7063456, y: 44.78307}
+      - {x: -2.6587272, y: 44.798946}
+      - {x: -2.5952265, y: 44.841267}
+      - {x: -2.5582008, y: 44.83069}
+      - {x: -2.478828, y: 44.81482}
+      - {x: -2.4047477, y: 44.851833}
+      - {x: -2.367712, y: 44.804234}
+      - {x: -2.3359725, y: 44.804237}
+      - {x: -2.3042328, y: 44.825413}
+      - {x: -2.3042405, y: 45.38625}
+      - {x: -2.3254032, y: 45.40741}
+      - {x: -2.362436, y: 45.417988}
+      - {x: -2.4259348, y: 45.428562}
+      - {x: -2.46298, y: 45.40214}
+      - {x: -2.4894328, y: 45.444443}
+      - {x: -2.611118, y: 45.444447}
+      - {x: -2.6585145, y: 45.476143}
+      - {x: -2.5846522, y: 45.460316}
+      - {x: -2.4735396, y: 45.470898}
+      - {x: -2.441792, y: 45.460316}
+      - {x: -2.3465571, y: 45.481483}
+      - {x: -2.3042328, y: 45.507957}
+      - {x: -2.3042405, y: 45.555565}
+      - {x: -2.3306806, y: 45.582027}
+      - {x: -2.3148296, y: 45.619064}
+      - {x: -2.3624353, y: 45.661377}
+      - {x: -2.3888946, y: 45.68254}
+      - {x: -2.4576755, y: 45.698418}
+      - {x: -2.5000026, y: 45.72487}
+      - {x: -2.5476284, y: 45.740738}
+      - {x: -2.5952508, y: 45.71959}
+      - {x: -2.63757, y: 45.751324}
+      - {x: -2.6798987, y: 45.767204}
+      - {x: -2.7116654, y: 45.814796}
+      - {x: -2.7910216, y: 45.756626}
+      - {x: -2.8227592, y: 45.77778}
+      - {x: -2.8386316, y: 45.777775}
+      - {x: -2.8968349, y: 45.73016}
+      - {x: -2.9285793, y: 45.73015}
+      - {x: -2.9603176, y: 45.682533}
+      - {x: -2.9603493, y: 45.640217}
+      - {x: -3.0396845, y: 45.645504}
+      - {x: -3.0820184, y: 45.645493}
+      - {x: -3.1243396, y: 45.58201}
+      - {x: -3.129622, y: 45.550255}
+      - {x: -3.103174, y: 45.518517}
+      - {x: -3.097941, y: 45.46035}
+      - {x: -3.1349273, y: 45.48148}
+      - {x: -3.2672007, y: 45.481476}
+      - {x: -3.3306892, y: 45.455025}
+      - {x: -3.357146, y: 45.439148}
+      - {x: -3.3691874, y: 45.419113}
+      - {x: -3.4259348, y: 45.428562}
+      - {x: -3.4390857, y: 45.41921}
+      - {x: -3.4629784, y: 45.455025}
+      - {x: -3.5315876, y: 45.449825}
+      - {x: -3.498937, y: 45.46848}
+      - {x: -3.4735396, y: 45.470898}
+      - {x: -3.441792, y: 45.460316}
+      - {x: -3.3465571, y: 45.481483}
+      - {x: -3.3042328, y: 45.507957}
+      - {x: -3.3042405, y: 45.555565}
+      - {x: -3.3262093, y: 45.57758}
+      - {x: -3.3095112, y: 45.592594}
+      - {x: -3.277777, y: 45.587303}
+      - {x: -3.1931155, y: 45.582016}
+      - {x: -3.1402092, y: 45.60847}
+      - {x: -3.0820136, y: 45.661392}
+      - {x: -3.0873024, y: 45.68783}
+      - {x: -3.1031947, y: 45.73545}
+      - {x: -3.1613805, y: 45.735474}
+      - {x: -3.1666694, y: 45.76191}
+      - {x: -3.193131, y: 45.804237}
+      - {x: -3.267198, y: 45.825397}
+      - {x: -3.351856, y: 45.862434}
+      - {x: -3.4153457, y: 45.867725}
+      - {x: -3.4947116, y: 45.867725}
+      - {x: -3.547624, y: 45.878323}
+      - {x: -3.5688088, y: 45.947086}
+      - {x: -3.6428149, y: 45.931286}
+      - {x: -3.6269832, y: 45.957676}
+      - {x: -3.61641, y: 46.0053}
+      - {x: -3.6587481, y: 46.058197}
+      - {x: -3.6904798, y: 46.04762}
+      - {x: -3.7010655, y: 46.047634}
+      - {x: -3.7222376, y: 46.089947}
+      - {x: -3.8015935, y: 46.095245}
+      - {x: -3.8386428, y: 46.12697}
+      - {x: -3.8968425, y: 46.074085}
+      - {x: -3.9709065, y: 46.116405}
+      - {x: -4.029106, y: 46.1164}
+      - {x: -4.066149, y: 46.095245}
+      - {x: -4.103187, y: 46.111103}
+      - {x: -4.124341, y: 46.095234}
+      - {x: -4.1666756, y: 46.037033}
+      - {x: -4.209001, y: 46.026455}
+      - {x: -4.251327, y: 46.037052}
+      - {x: -4.2619104, y: 46.07937}
+      - {x: -4.3254066, y: 46.137566}
+      - {x: -4.394186, y: 46.13757}
+      - {x: -4.46297, y: 46.174603}
+      - {x: -4.468261, y: 46.174595}
+      - {x: -4.5105996, y: 46.14288}
+      - {x: -4.5264616, y: 46.164024}
+      - {x: -4.5529146, y: 46.174603}
+      - {x: -4.616409, y: 46.1746}
+      - {x: -4.6693144, y: 46.137554}
+      - {x: -4.695768, y: 46.0582}
+      - {x: -4.695797, y: 46.04762}
+      - {x: -4.7010655, y: 46.047634}
+      - {x: -4.7222376, y: 46.089947}
+      - {x: -4.801594, y: 46.095245}
+      - {x: -4.838643, y: 46.12697}
+      - {x: -4.8968425, y: 46.074085}
+      - {x: -4.9709063, y: 46.116405}
+      - {x: -5.029106, y: 46.1164}
+      - {x: -5.066149, y: 46.095245}
+      - {x: -5.103187, y: 46.111103}
+      - {x: -5.124341, y: 46.095234}
+      - {x: -5.1666756, y: 46.037033}
+      - {x: -5.209001, y: 46.026455}
+      - {x: -5.251327, y: 46.037052}
+      - {x: -5.2619104, y: 46.07937}
+      - {x: -5.3254066, y: 46.137566}
+      - {x: -5.394186, y: 46.13757}
+      - {x: -5.46297, y: 46.174603}
+      - {x: -5.468261, y: 46.174595}
+      - {x: -5.5105996, y: 46.14288}
+      - {x: -5.5264616, y: 46.164024}
+      - {x: -5.552915, y: 46.174603}
+      - {x: -5.616409, y: 46.1746}
+      - {x: -5.6693144, y: 46.137554}
+      - {x: -5.695768, y: 46.0582}
+      - {x: -5.695797, y: 46.04762}
+      - {x: -5.7010655, y: 46.047634}
+      - {x: -5.7222376, y: 46.089947}
+      - {x: -5.801594, y: 46.095245}
+      - {x: -5.838643, y: 46.12697}
+      - {x: -5.8968425, y: 46.074085}
+      - {x: -5.9709063, y: 46.116405}
+      - {x: -6.029106, y: 46.1164}
+      - {x: -6.066149, y: 46.095245}
+      - {x: -6.103187, y: 46.111103}
+      - {x: -6.124341, y: 46.095234}
+      - {x: -6.1666756, y: 46.037033}
+      - {x: -6.209001, y: 46.026455}
+      - {x: -6.251327, y: 46.037052}
+      - {x: -6.2619104, y: 46.07937}
+      - {x: -6.3254066, y: 46.137566}
+      - {x: -6.394186, y: 46.13757}
+      - {x: -6.46297, y: 46.174603}
+      - {x: -6.468261, y: 46.174595}
+      - {x: -6.5105996, y: 46.14288}
+      - {x: -6.5264616, y: 46.164024}
+      - {x: -6.552915, y: 46.174603}
+      - {x: -6.616409, y: 46.1746}
+      - {x: -6.6693144, y: 46.137554}
+      - {x: -6.695768, y: 46.0582}
+      - {x: -6.695797, y: 46.04762}
+      - {x: -6.7010655, y: 46.047634}
+      - {x: -6.7222376, y: 46.089947}
+      - {x: -6.801594, y: 46.095245}
+      - {x: -6.838643, y: 46.12697}
+      - {x: -6.8968434, y: 46.074085}
+      - {x: -6.9709063, y: 46.116405}
+      - {x: -7.0291066, y: 46.1164}
+      - {x: -7.0661497, y: 46.095245}
+      - {x: -7.103187, y: 46.111103}
+      - {x: -7.12434, y: 46.095234}
+      - {x: -7.166675, y: 46.037033}
+      - {x: -7.2090015, y: 46.026455}
+      - {x: -7.2513266, y: 46.037052}
+      - {x: -7.2619104, y: 46.07937}
+      - {x: -7.3254066, y: 46.137566}
+      - {x: -7.3941855, y: 46.13757}
+      - {x: -7.46297, y: 46.174603}
+      - {x: -7.4682617, y: 46.174595}
+      - {x: -7.510599, y: 46.14288}
+      - {x: -7.5264616, y: 46.164024}
+      - {x: -7.5529146, y: 46.174603}
+      - {x: -7.61641, y: 46.1746}
+      - {x: -7.6693144, y: 46.137554}
+      - {x: -7.6957674, y: 46.0582}
+      - {x: -7.695797, y: 46.04762}
+      - {x: -7.7010655, y: 46.047634}
+      - {x: -7.7222376, y: 46.089947}
+      - {x: -7.801594, y: 46.095245}
+      - {x: -7.838643, y: 46.12697}
+      - {x: -7.8968434, y: 46.074085}
+      - {x: -7.9709063, y: 46.116405}
+      - {x: -8.029106, y: 46.1164}
+      - {x: -8.06615, y: 46.095245}
+      - {x: -8.103188, y: 46.111103}
+      - {x: -8.12434, y: 46.095234}
+      - {x: -8.1666765, y: 46.037033}
+      - {x: -8.209002, y: 46.026455}
+      - {x: -8.251327, y: 46.037052}
+      - {x: -8.26191, y: 46.07937}
+      - {x: -8.325406, y: 46.137566}
+      - {x: -8.394186, y: 46.13757}
+      - {x: -8.46297, y: 46.174603}
+      - {x: -8.468262, y: 46.174595}
+      - {x: -8.510599, y: 46.14288}
+      - {x: -8.526462, y: 46.164024}
+      - {x: -8.552915, y: 46.174603}
+      - {x: -8.616408, y: 46.1746}
+      - {x: -8.669315, y: 46.137554}
+      - {x: -8.695767, y: 46.0582}
+      - {x: -8.695797, y: 46.04762}
+      - {x: -8.701066, y: 46.047634}
+      - {x: -8.722238, y: 46.089947}
+      - {x: -8.801594, y: 46.095245}
+      - {x: -8.838642, y: 46.12697}
+      - {x: -8.896843, y: 46.074085}
+      - {x: -8.970906, y: 46.116405}
+      - {x: -9.029106, y: 46.1164}
+      - {x: -9.06615, y: 46.095245}
+      - {x: -9.103188, y: 46.111103}
+      - {x: -9.12434, y: 46.095234}
+      - {x: -9.1666765, y: 46.037033}
+      - {x: -9.209002, y: 46.026455}
+      - {x: -9.251327, y: 46.037052}
+      - {x: -9.26191, y: 46.07937}
+      - {x: -9.325406, y: 46.137566}
+      - {x: -9.394186, y: 46.13757}
+      - {x: -9.46297, y: 46.174603}
+      - {x: -9.468262, y: 46.174595}
+      - {x: -9.510599, y: 46.14288}
+      - {x: -9.526462, y: 46.164024}
+      - {x: -9.552915, y: 46.174603}
+      - {x: -9.616408, y: 46.1746}
+      - {x: -9.669315, y: 46.137554}
+      - {x: -9.695767, y: 46.0582}
+      - {x: -9.695797, y: 46.04762}
+      - {x: -9.701066, y: 46.047634}
+      - {x: -9.722238, y: 46.089947}
+      - {x: -9.801594, y: 46.095245}
+      - {x: -9.838642, y: 46.12697}
+      - {x: -9.896843, y: 46.074085}
+      - {x: -9.970906, y: 46.116405}
+      - {x: -10.029106, y: 46.1164}
+      - {x: -10.06615, y: 46.095245}
+      - {x: -10.103188, y: 46.111103}
+      - {x: -10.12434, y: 46.095234}
+      - {x: -10.1666765, y: 46.037033}
+      - {x: -10.209002, y: 46.026455}
+      - {x: -10.251327, y: 46.037052}
+      - {x: -10.26191, y: 46.07937}
+      - {x: -10.325406, y: 46.137566}
+      - {x: -10.394186, y: 46.13757}
+      - {x: -10.46297, y: 46.174603}
+      - {x: -10.468262, y: 46.174595}
+      - {x: -10.510599, y: 46.14288}
+      - {x: -10.526462, y: 46.164024}
+      - {x: -10.552915, y: 46.174603}
+      - {x: -10.616408, y: 46.1746}
+      - {x: -10.669315, y: 46.137554}
+      - {x: -10.695767, y: 46.0582}
+      - {x: -10.695797, y: 46.04762}
+      - {x: -10.701066, y: 46.047634}
+      - {x: -10.722238, y: 46.089947}
+      - {x: -10.801594, y: 46.095245}
+      - {x: -10.838642, y: 46.12697}
+      - {x: -10.896843, y: 46.074085}
+      - {x: -10.970906, y: 46.116405}
+      - {x: -11.029106, y: 46.1164}
+      - {x: -11.06615, y: 46.095245}
+      - {x: -11.103188, y: 46.111103}
+      - {x: -11.12434, y: 46.095234}
+      - {x: -11.1666765, y: 46.037033}
+      - {x: -11.209002, y: 46.026455}
+      - {x: -11.251327, y: 46.037052}
+      - {x: -11.26191, y: 46.07937}
+      - {x: -11.325406, y: 46.137566}
+      - {x: -11.394186, y: 46.13757}
+      - {x: -11.46297, y: 46.174603}
+      - {x: -11.468262, y: 46.174595}
+      - {x: -11.510599, y: 46.14288}
+      - {x: -11.526462, y: 46.164024}
+      - {x: -11.552915, y: 46.174603}
+      - {x: -11.616408, y: 46.1746}
+      - {x: -11.669315, y: 46.137554}
+      - {x: -11.695767, y: 46.0582}
+      - {x: -11.695797, y: 46.04762}
+      - {x: -11.701066, y: 46.047634}
+      - {x: -11.722238, y: 46.089947}
+      - {x: -11.801594, y: 46.095245}
+      - {x: -11.838642, y: 46.12697}
+      - {x: -11.896843, y: 46.074085}
+      - {x: -11.970906, y: 46.116405}
+      - {x: -12.029106, y: 46.1164}
+      - {x: -12.06615, y: 46.095245}
+      - {x: -12.103188, y: 46.111103}
+      - {x: -12.12434, y: 46.095234}
+      - {x: -12.1666765, y: 46.037033}
+      - {x: -12.209002, y: 46.026455}
+      - {x: -12.251327, y: 46.037052}
+      - {x: -12.26191, y: 46.07937}
+      - {x: -12.325406, y: 46.137566}
+      - {x: -12.394186, y: 46.13757}
+      - {x: -12.46297, y: 46.174603}
+      - {x: -12.468262, y: 46.174595}
+      - {x: -12.510599, y: 46.14288}
+      - {x: -12.526462, y: 46.164024}
+      - {x: -12.552915, y: 46.174603}
+      - {x: -12.616408, y: 46.1746}
+      - {x: -12.669315, y: 46.137554}
+      - {x: -12.695767, y: 46.0582}
+      - {x: -12.695797, y: 46.04762}
+      - {x: -12.701066, y: 46.047634}
+      - {x: -12.722238, y: 46.089947}
+      - {x: -12.801594, y: 46.095245}
+      - {x: -12.838642, y: 46.12697}
+      - {x: -12.896843, y: 46.074085}
+      - {x: -12.970906, y: 46.116405}
+      - {x: -13.029106, y: 46.1164}
+      - {x: -13.06615, y: 46.095245}
+      - {x: -13.103188, y: 46.111103}
+      - {x: -13.12434, y: 46.095234}
+      - {x: -13.1666765, y: 46.037033}
+      - {x: -13.209002, y: 46.026455}
+      - {x: -13.251327, y: 46.037052}
+      - {x: -13.26191, y: 46.07937}
+      - {x: -13.325407, y: 46.137566}
+      - {x: -13.394186, y: 46.13757}
+      - {x: -13.46297, y: 46.174603}
+      - {x: -13.468261, y: 46.174595}
+      - {x: -13.5106, y: 46.14288}
+      - {x: -13.526461, y: 46.164024}
+      - {x: -13.552916, y: 46.174603}
+      - {x: -13.616408, y: 46.1746}
+      - {x: -13.669315, y: 46.137554}
+      - {x: -13.695768, y: 46.0582}
+      - {x: -13.695797, y: 46.04762}
+      - {x: -13.701066, y: 46.047634}
+      - {x: -13.722237, y: 46.089947}
+      - {x: -13.801594, y: 46.095245}
+      - {x: -13.838643, y: 46.12697}
+      - {x: -13.896843, y: 46.074085}
+      - {x: -13.970905, y: 46.116405}
+      - {x: -14.029107, y: 46.1164}
+      - {x: -14.066149, y: 46.095245}
+      - {x: -14.103188, y: 46.111103}
+      - {x: -14.124339, y: 46.095234}
+      - {x: -14.1666765, y: 46.037033}
+      - {x: -14.209002, y: 46.026455}
+      - {x: -14.251328, y: 46.037052}
+      - {x: -14.26191, y: 46.07937}
+      - {x: -14.325407, y: 46.137566}
+      - {x: -14.394187, y: 46.13757}
+      - {x: -14.46297, y: 46.174603}
+      - {x: -14.468261, y: 46.174595}
+      - {x: -14.5106, y: 46.14288}
+      - {x: -14.526461, y: 46.164024}
+      - {x: -14.552916, y: 46.174603}
+      - {x: -14.616408, y: 46.1746}
+      - {x: -14.669315, y: 46.137554}
+      - {x: -14.695768, y: 46.0582}
+      - {x: -14.695797, y: 46.04762}
+      - {x: -14.701066, y: 46.047634}
+      - {x: -14.722237, y: 46.089947}
+      - {x: -14.801594, y: 46.095245}
+      - {x: -14.838643, y: 46.12697}
+      - {x: -14.896843, y: 46.074085}
+      - {x: -14.970905, y: 46.116405}
+      - {x: -15.029107, y: 46.1164}
+      - {x: -15.066149, y: 46.095245}
+      - {x: -15.103188, y: 46.111103}
+      - {x: -15.124339, y: 46.095234}
+      - {x: -15.1666765, y: 46.037033}
+      - {x: -15.209002, y: 46.026455}
+      - {x: -15.251328, y: 46.037052}
+      - {x: -15.26191, y: 46.07937}
+      - {x: -15.325407, y: 46.137566}
+      - {x: -15.394187, y: 46.13757}
+      - {x: -15.46297, y: 46.174603}
+      - {x: -15.468261, y: 46.174595}
+      - {x: -15.5106, y: 46.14288}
+      - {x: -15.526461, y: 46.164024}
+      - {x: -15.552916, y: 46.174603}
+      - {x: -15.616408, y: 46.1746}
+      - {x: -15.669315, y: 46.137554}
+      - {x: -15.695768, y: 46.0582}
+      - {x: -15.695797, y: 46.04762}
+      - {x: -15.701066, y: 46.047634}
+      - {x: -15.722237, y: 46.089947}
+      - {x: -15.801594, y: 46.095245}
+      - {x: -15.838643, y: 46.12697}
+      - {x: -15.896843, y: 46.074085}
+      - {x: -15.970906, y: 46.116405}
+      - {x: -16.029108, y: 46.1164}
+      - {x: -16.066149, y: 46.095245}
+      - {x: -16.103188, y: 46.111103}
+      - {x: -16.12434, y: 46.095234}
+      - {x: -16.166676, y: 46.037033}
+      - {x: -16.209, y: 46.026455}
+      - {x: -16.251328, y: 46.037052}
+      - {x: -16.261911, y: 46.07937}
+      - {x: -16.325407, y: 46.137566}
+      - {x: -16.394188, y: 46.13757}
+      - {x: -16.46297, y: 46.174603}
+      - {x: -16.468262, y: 46.174595}
+      - {x: -16.510601, y: 46.14288}
+      - {x: -16.52646, y: 46.164024}
+      - {x: -16.552916, y: 46.174603}
+      - {x: -16.616407, y: 46.1746}
+      - {x: -16.669315, y: 46.137554}
+      - {x: -16.695766, y: 46.0582}
+      - {x: -16.695753, y: 46.047615}
+      - {x: -16.6746, y: 46.037037}
+      - {x: -16.642897, y: 46.031704}
+      - {x: -16.679895, y: 45.989418}
+      - {x: -16.69041, y: 45.973545}
+      - {x: -16.65353, y: 45.97348}
+      - {x: -16.695766, y: 45.941788}
+      - {x: -16.695763, y: 45.343906}
+      - {x: -16.679903, y: 45.312157}
+      - {x: -16.695766, y: 45.290997}
+      - {x: -16.695766, y: 45.206345}
+      - {x: -16.685177, y: 45.164013}
+      - {x: -16.632263, y: 45.121696}
+      - {x: -16.542326, y: 45.148148}
+      - {x: -16.489431, y: 45.15868}
+      - {x: -16.505268, y: 45.09523}
+      - {x: -16.452377, y: 45.074074}
+      - {x: -16.38888, y: 45.0635}
+      - {x: -16.29894, y: 45.137573}
+      - {x: -16.293629, y: 45.16402}
+      - {x: -16.272482, y: 45.164024}
+      - {x: -16.246029, y: 45.18519}
+      - {x: -16.208992, y: 45.227516}
+      - {x: -16.187828, y: 45.280426}
+      - {x: -16.15609, y: 45.312187}
+      - {x: -16.166655, y: 45.343925}
+      - {x: -16.129623, y: 45.380875}
+      - {x: -16.124334, y: 45.312164}
+      - {x: -16.108444, y: 45.28572}
+      - {x: -16.071424, y: 45.296303}
+      - {x: -16.044956, y: 45.33853}
+      - {x: -16.034384, y: 45.28042}
+      - {x: -16.01322, y: 45.26455}
+      - {x: -15.997447, y: 45.264484}
+      - {x: -16.018522, y: 45.248672}
+      - {x: -16.034407, y: 45.22222}
+      - {x: -16.124342, y: 45.222218}
+      - {x: -16.1561, y: 45.206364}
+      - {x: -16.187849, y: 45.238052}
+      - {x: -16.214277, y: 45.179882}
+      - {x: -16.187822, y: 45.13756}
+      - {x: -16.150808, y: 45.121666}
+      - {x: -16.182533, y: 45.05819}
+      - {x: -16.161375, y: 45.015865}
+      - {x: -16.15608, y: 44.93121}
+      - {x: -16.140198, y: 44.910053}
+      - {x: -16.119043, y: 44.910053}
+      - {x: -16.050259, y: 44.931225}
+      - {x: -16.029078, y: 44.95764}
+      - {x: -15.986757, y: 44.899475}
+      - {x: -15.94444, y: 44.904766}
+      - {x: -15.917973, y: 44.925915}
+      - {x: -15.886242, y: 44.90475}
+      - {x: -15.880949, y: 44.873013}
+      - {x: -15.828035, y: 44.81481}
+      - {x: -15.764549, y: 44.79365}
+      - {x: -15.738091, y: 44.78307}
+      - {x: -15.499992, y: 44.78308}
+      - {x: -15.489449, y: 44.79896}
+      - {x: -15.574076, y: 44.84127}
+      - {x: -15.611114, y: 44.851852}
+      - {x: -15.648093, y: 44.857193}
+      - {x: -15.600536, y: 44.89949}
+      - {x: -15.616389, y: 44.936523}
+      - {x: -15.579365, y: 44.973557}
+      - {x: -15.579348, y: 44.984135}
+      - {x: -15.537044, y: 44.999947}
+      - {x: -15.542318, y: 44.957664}
+      - {x: -15.521148, y: 44.936516}
+      - {x: -15.489413, y: 44.947098}
+      - {x: -15.478837, y: 44.96297}
+      - {x: -15.47876, y: 44.973392}
+      - {x: -15.473544, y: 44.96296}
+      - {x: -15.452373, y: 44.936504}
+      - {x: -15.431207, y: 44.931225}
+      - {x: -15.4100485, y: 44.952385}
+      - {x: -15.367719, y: 44.968254}
+      - {x: -15.335975, y: 44.962963}
+      - {x: -15.293648, y: 44.97355}
+      - {x: -15.224868, y: 45.021164}
+      - {x: -15.198411, y: 45.04233}
+      - {x: -15.182527, y: 45.068787}
+      - {x: -15.17687, y: 45.06954}
+      - {x: -15.182533, y: 45.05819}
+      - {x: -15.179589, y: 45.052174}
+      - {x: -15.1825485, y: 45.0529}
+      - {x: -15.208997, y: 45.03174}
+      - {x: -15.214287, y: 45.005287}
+      - {x: -15.208996, y: 44.968254}
+      - {x: -15.203704, y: 44.94709}
+      - {x: -15.193119, y: 44.920635}
+    - - {x: -4.1031857, y: 46.116405}
+      - {x: -4.0925984, y: 46.127}
+      - {x: -4.0979037, y: 46.142857}
+      - {x: -4.1137643, y: 46.142853}
+      - {x: -4.124334, y: 46.13226}
+      - {x: -4.1190276, y: 46.116405}
+    - - {x: -8.103186, y: 46.116405}
+      - {x: -8.092598, y: 46.127}
+      - {x: -8.097903, y: 46.142857}
+      - {x: -8.113763, y: 46.142853}
+      - {x: -8.124332, y: 46.13226}
+      - {x: -8.119027, y: 46.116405}
+    - - {x: -12.103186, y: 46.116405}
+      - {x: -12.092598, y: 46.127}
+      - {x: -12.097903, y: 46.142857}
+      - {x: -12.113764, y: 46.142853}
+      - {x: -12.124333, y: 46.13226}
+      - {x: -12.119027, y: 46.116405}
+    - - {x: -16.103186, y: 46.116405}
+      - {x: -16.092596, y: 46.127}
+      - {x: -16.097904, y: 46.142857}
+      - {x: -16.113766, y: 46.142853}
+      - {x: -16.124332, y: 46.13226}
+      - {x: -16.119028, y: 46.116405}
+    - - {x: -7.1031857, y: 46.116405}
+      - {x: -7.0925984, y: 46.127}
+      - {x: -7.097904, y: 46.142857}
+      - {x: -7.113765, y: 46.142853}
+      - {x: -7.124333, y: 46.13226}
+      - {x: -7.119028, y: 46.116405}
+    - - {x: -6.1031857, y: 46.116405}
+      - {x: -6.0925984, y: 46.127}
+      - {x: -6.0979037, y: 46.142857}
+      - {x: -6.1137643, y: 46.142853}
+      - {x: -6.124334, y: 46.13226}
+      - {x: -6.1190276, y: 46.116405}
+    - - {x: -9.103186, y: 46.116405}
+      - {x: -9.092598, y: 46.127}
+      - {x: -9.097903, y: 46.142857}
+      - {x: -9.113763, y: 46.142853}
+      - {x: -9.124333, y: 46.13226}
+      - {x: -9.119027, y: 46.116405}
+    - - {x: -10.103186, y: 46.116405}
+      - {x: -10.092598, y: 46.127}
+      - {x: -10.097903, y: 46.142857}
+      - {x: -10.113763, y: 46.142853}
+      - {x: -10.124333, y: 46.13226}
+      - {x: -10.119027, y: 46.116405}
+    - - {x: -5.1031857, y: 46.116405}
+      - {x: -5.0925984, y: 46.127}
+      - {x: -5.0979037, y: 46.142857}
+      - {x: -5.1137643, y: 46.142853}
+      - {x: -5.124334, y: 46.13226}
+      - {x: -5.1190276, y: 46.116405}
+    - - {x: -15.103186, y: 46.116405}
+      - {x: -15.092597, y: 46.127}
+      - {x: -15.097904, y: 46.142857}
+      - {x: -15.113765, y: 46.142853}
+      - {x: -15.124333, y: 46.13226}
+      - {x: -15.119027, y: 46.116405}
+    - - {x: -14.103186, y: 46.116405}
+      - {x: -14.092597, y: 46.127}
+      - {x: -14.097904, y: 46.142857}
+      - {x: -14.113765, y: 46.142853}
+      - {x: -14.124333, y: 46.13226}
+      - {x: -14.119027, y: 46.116405}
+    - - {x: -13.103186, y: 46.116405}
+      - {x: -13.092598, y: 46.127}
+      - {x: -13.097903, y: 46.142857}
+      - {x: -13.113764, y: 46.142853}
+      - {x: -13.124333, y: 46.13226}
+      - {x: -13.119027, y: 46.116405}
+    - - {x: -11.103186, y: 46.116405}
+      - {x: -11.092598, y: 46.127}
+      - {x: -11.097903, y: 46.142857}
+      - {x: -11.113763, y: 46.142853}
+      - {x: -11.124333, y: 46.13226}
+      - {x: -11.119027, y: 46.116405}
+    - - {x: -16.573997, y: 45.518677}
+      - {x: -16.574066, y: 45.52382}
+      - {x: -16.568901, y: 45.528866}
+    - - {x: -16.071491, y: 45.449795}
+      - {x: -16.087309, y: 45.44974}
+      - {x: -16.092592, y: 45.455032}
+      - {x: -16.092564, y: 45.460316}
+      - {x: -16.082003, y: 45.46031}
+    - - {x: -3.0343843, y: 45.412716}
+      - {x: -3.0396209, y: 45.412758}
+      - {x: -3.0292192, y: 45.423042}
+    - - {x: -2.732797, y: 45.28043}
+      - {x: -2.7381024, y: 45.28043}
+      - {x: -2.743397, y: 45.285713}
+      - {x: -2.7539682, y: 45.28574}
+      - {x: -2.7539725, y: 45.29101}
+      - {x: -2.7645338, y: 45.306892}
+      - {x: -2.7592592, y: 45.31218}
+      - {x: -2.7592628, y: 45.33334}
+      - {x: -2.775145, y: 45.359787}
+      - {x: -2.822758, y: 45.36509}
+      - {x: -2.833344, y: 45.380955}
+      - {x: -2.8553329, y: 45.385406}
+      - {x: -2.8439155, y: 45.39683}
+      - {x: -2.8438861, y: 45.407406}
+      - {x: -2.8280346, y: 45.407413}
+      - {x: -2.814794, y: 45.420616}
+      - {x: -2.7962964, y: 45.402107}
+      - {x: -2.7962887, y: 45.391525}
+      - {x: -2.7751215, y: 45.37037}
+      - {x: -2.7486696, y: 45.370377}
+      - {x: -2.7328043, y: 45.386253}
+      - {x: -2.7327747, y: 45.412697}
+      - {x: -2.7222152, y: 45.412693}
+      - {x: -2.7116296, y: 45.402115}
+      - {x: -2.6957595, y: 45.402122}
+      - {x: -2.6851745, y: 45.412697}
+      - {x: -2.6587224, y: 45.412693}
+      - {x: -2.6534283, y: 45.407406}
+      - {x: -2.6269767, y: 45.4074}
+      - {x: -2.6216824, y: 45.402115}
+      - {x: -2.6164641, y: 45.402054}
+      - {x: -2.6269841, y: 45.391525}
+      - {x: -2.6269767, y: 45.35978}
+      - {x: -2.6217806, y: 45.354496}
+      - {x: -2.6428645, y: 45.354504}
+      - {x: -2.6481588, y: 45.359787}
+      - {x: -2.6587374, y: 45.35978}
+      - {x: -2.6957672, y: 45.32803}
+      - {x: -2.6957748, y: 45.312164}
+      - {x: -2.7063603, y: 45.301586}
+      - {x: -2.711648, y: 45.301582}
+    - - {x: -15.981482, y: 45.26458}
+      - {x: -15.992002, y: 45.26461}
+      - {x: -15.981482, y: 45.275047}
+    - - {x: -16.436478, y: 45.232834}
+      - {x: -16.441746, y: 45.243385}
+      - {x: -16.4365, y: 45.24338}
+      - {x: -16.431238, y: 45.238075}
+    - - {x: -15.976129, y: 45.20112}
+      - {x: -15.976129, y: 45.21158}
+      - {x: -15.970921, y: 45.20633}
+    - - {x: -15.944429, y: 45.153492}
+      - {x: -15.949717, y: 45.15875}
+      - {x: -15.939208, y: 45.169147}
+    - - {x: -15.9127, y: 45.095325}
+      - {x: -15.917903, y: 45.10053}
+      - {x: -15.9127, y: 45.1005}
+    - - {x: -15.349184, y: 45.07145}
+      - {x: -15.36241, y: 45.08468}
+      - {x: -15.354052, y: 45.092148}
+      - {x: -15.3465605, y: 45.08465}
+      - {x: -15.346568, y: 45.074066}
+    - - {x: -15.346679, y: 45.058437}
+      - {x: -15.3518305, y: 45.06351}
+      - {x: -15.350067, y: 45.065216}
+    - - {x: -15.119046, y: 40.84127}
+      - {x: -15.082005, y: 40.798943}
+      - {x: -15.050258, y: 40.78307}
+      - {x: -14.499992, y: 40.78308}
+      - {x: -14.489449, y: 40.79896}
+      - {x: -14.549056, y: 40.828857}
+      - {x: -14.478829, y: 40.81482}
+      - {x: -14.404747, y: 40.851833}
+      - {x: -14.367712, y: 40.804234}
+      - {x: -14.335973, y: 40.804237}
+      - {x: -14.304233, y: 40.825413}
+      - {x: -14.304212, y: 40.970905}
+      - {x: -14.293648, y: 40.97355}
+      - {x: -14.224868, y: 41.021164}
+      - {x: -14.198411, y: 41.04233}
+      - {x: -14.182527, y: 41.068787}
+      - {x: -14.17687, y: 41.06954}
+      - {x: -14.182533, y: 41.05819}
+      - {x: -14.179589, y: 41.052174}
+      - {x: -14.1825485, y: 41.0529}
+      - {x: -14.208997, y: 41.03174}
+      - {x: -14.214287, y: 41.005287}
+      - {x: -14.208996, y: 40.968254}
+      - {x: -14.203704, y: 40.94709}
+      - {x: -14.193118, y: 40.920635}
+      - {x: -14.119045, y: 40.84127}
+      - {x: -14.082005, y: 40.798943}
+      - {x: -14.050258, y: 40.78307}
+      - {x: -13.499992, y: 40.78308}
+      - {x: -13.489449, y: 40.79896}
+      - {x: -13.549056, y: 40.828857}
+      - {x: -13.478829, y: 40.81482}
+      - {x: -13.404748, y: 40.851833}
+      - {x: -13.367713, y: 40.804234}
+      - {x: -13.335972, y: 40.804237}
+      - {x: -13.304233, y: 40.825413}
+      - {x: -13.304212, y: 40.970905}
+      - {x: -13.293647, y: 40.97355}
+      - {x: -13.224868, y: 41.021164}
+      - {x: -13.198411, y: 41.04233}
+      - {x: -13.1825285, y: 41.068787}
+      - {x: -13.176871, y: 41.06954}
+      - {x: -13.182534, y: 41.05819}
+      - {x: -13.17959, y: 41.052174}
+      - {x: -13.18255, y: 41.0529}
+      - {x: -13.208997, y: 41.03174}
+      - {x: -13.214285, y: 41.005287}
+      - {x: -13.208996, y: 40.968254}
+      - {x: -13.203703, y: 40.94709}
+      - {x: -13.193118, y: 40.920635}
+      - {x: -13.119046, y: 40.84127}
+      - {x: -13.0820055, y: 40.798943}
+      - {x: -13.050259, y: 40.78307}
+      - {x: -12.499992, y: 40.78308}
+      - {x: -12.489449, y: 40.79896}
+      - {x: -12.549057, y: 40.82886}
+      - {x: -12.478828, y: 40.81482}
+      - {x: -12.404748, y: 40.851833}
+      - {x: -12.367713, y: 40.804234}
+      - {x: -12.335972, y: 40.804237}
+      - {x: -12.304233, y: 40.825413}
+      - {x: -12.304212, y: 40.970905}
+      - {x: -12.293647, y: 40.97355}
+      - {x: -12.224867, y: 41.021164}
+      - {x: -12.198411, y: 41.04233}
+      - {x: -12.1825285, y: 41.068787}
+      - {x: -12.176871, y: 41.06954}
+      - {x: -12.182534, y: 41.05819}
+      - {x: -12.17959, y: 41.052174}
+      - {x: -12.18255, y: 41.0529}
+      - {x: -12.208997, y: 41.03174}
+      - {x: -12.214285, y: 41.005287}
+      - {x: -12.208996, y: 40.968254}
+      - {x: -12.203703, y: 40.94709}
+      - {x: -12.193118, y: 40.920635}
+      - {x: -12.119046, y: 40.84127}
+      - {x: -12.0820055, y: 40.798943}
+      - {x: -12.050259, y: 40.78307}
+      - {x: -11.499992, y: 40.78308}
+      - {x: -11.489449, y: 40.79896}
+      - {x: -11.549057, y: 40.82886}
+      - {x: -11.478828, y: 40.81482}
+      - {x: -11.404748, y: 40.851833}
+      - {x: -11.367713, y: 40.804234}
+      - {x: -11.335972, y: 40.804237}
+      - {x: -11.304233, y: 40.825413}
+      - {x: -11.304212, y: 40.970905}
+      - {x: -11.293647, y: 40.97355}
+      - {x: -11.224867, y: 41.021164}
+      - {x: -11.198411, y: 41.04233}
+      - {x: -11.1825285, y: 41.068787}
+      - {x: -11.176871, y: 41.06954}
+      - {x: -11.182534, y: 41.05819}
+      - {x: -11.17959, y: 41.052174}
+      - {x: -11.18255, y: 41.0529}
+      - {x: -11.208997, y: 41.03174}
+      - {x: -11.214285, y: 41.005287}
+      - {x: -11.208995, y: 40.968254}
+      - {x: -11.203703, y: 40.94709}
+      - {x: -11.193118, y: 40.920635}
+      - {x: -11.119046, y: 40.84127}
+      - {x: -11.0820055, y: 40.798943}
+      - {x: -11.050259, y: 40.78307}
+      - {x: -10.499992, y: 40.78308}
+      - {x: -10.489449, y: 40.79896}
+      - {x: -10.549057, y: 40.82886}
+      - {x: -10.478828, y: 40.81482}
+      - {x: -10.404748, y: 40.851833}
+      - {x: -10.367713, y: 40.804234}
+      - {x: -10.335972, y: 40.804237}
+      - {x: -10.304233, y: 40.825413}
+      - {x: -10.304212, y: 40.970905}
+      - {x: -10.293647, y: 40.97355}
+      - {x: -10.224867, y: 41.021164}
+      - {x: -10.198411, y: 41.04233}
+      - {x: -10.1825285, y: 41.068787}
+      - {x: -10.176871, y: 41.06954}
+      - {x: -10.182534, y: 41.05819}
+      - {x: -10.17959, y: 41.052174}
+      - {x: -10.18255, y: 41.0529}
+      - {x: -10.208997, y: 41.03174}
+      - {x: -10.214285, y: 41.005287}
+      - {x: -10.208995, y: 40.968254}
+      - {x: -10.203703, y: 40.94709}
+      - {x: -10.193118, y: 40.920635}
+      - {x: -10.119046, y: 40.84127}
+      - {x: -10.0820055, y: 40.798943}
+      - {x: -10.050259, y: 40.78307}
+      - {x: -9.499992, y: 40.78308}
+      - {x: -9.489449, y: 40.79896}
+      - {x: -9.549057, y: 40.82886}
+      - {x: -9.478828, y: 40.81482}
+      - {x: -9.404748, y: 40.851833}
+      - {x: -9.367713, y: 40.804234}
+      - {x: -9.335972, y: 40.804237}
+      - {x: -9.304233, y: 40.825413}
+      - {x: -9.304212, y: 40.970905}
+      - {x: -9.293647, y: 40.97355}
+      - {x: -9.224867, y: 41.021164}
+      - {x: -9.19841, y: 41.04233}
+      - {x: -9.1825285, y: 41.068787}
+      - {x: -9.176871, y: 41.06954}
+      - {x: -9.182534, y: 41.05819}
+      - {x: -9.17959, y: 41.052174}
+      - {x: -9.18255, y: 41.0529}
+      - {x: -9.208997, y: 41.03174}
+      - {x: -9.214285, y: 41.005287}
+      - {x: -9.208995, y: 40.968254}
+      - {x: -9.203703, y: 40.94709}
+      - {x: -9.193118, y: 40.920635}
+      - {x: -9.119046, y: 40.84127}
+      - {x: -9.0820055, y: 40.798943}
+      - {x: -9.050259, y: 40.78307}
+      - {x: -8.499992, y: 40.78308}
+      - {x: -8.489449, y: 40.79896}
+      - {x: -8.549057, y: 40.82886}
+      - {x: -8.478828, y: 40.81482}
+      - {x: -8.404748, y: 40.851833}
+      - {x: -8.367713, y: 40.804234}
+      - {x: -8.335972, y: 40.804237}
+      - {x: -8.304233, y: 40.825413}
+      - {x: -8.304212, y: 40.970905}
+      - {x: -8.293647, y: 40.97355}
+      - {x: -8.224867, y: 41.021164}
+      - {x: -8.19841, y: 41.04233}
+      - {x: -8.1825285, y: 41.068787}
+      - {x: -8.176871, y: 41.06954}
+      - {x: -8.182534, y: 41.05819}
+      - {x: -8.17959, y: 41.052174}
+      - {x: -8.18255, y: 41.0529}
+      - {x: -8.208997, y: 41.03174}
+      - {x: -8.214285, y: 41.005287}
+      - {x: -8.208995, y: 40.968254}
+      - {x: -8.203703, y: 40.94709}
+      - {x: -8.193118, y: 40.920635}
+      - {x: -8.119046, y: 40.84127}
+      - {x: -8.0820055, y: 40.798943}
+      - {x: -8.050259, y: 40.78307}
+      - {x: -7.499992, y: 40.78308}
+      - {x: -7.489449, y: 40.79896}
+      - {x: -7.5490575, y: 40.82886}
+      - {x: -7.478828, y: 40.81482}
+      - {x: -7.4047475, y: 40.851833}
+      - {x: -7.367712, y: 40.804234}
+      - {x: -7.335973, y: 40.804237}
+      - {x: -7.304233, y: 40.825413}
+      - {x: -7.304211, y: 40.970905}
+      - {x: -7.2936463, y: 40.97355}
+      - {x: -7.2248673, y: 41.021164}
+      - {x: -7.1984105, y: 41.04233}
+      - {x: -7.182528, y: 41.068787}
+      - {x: -7.1768703, y: 41.06954}
+      - {x: -7.1825337, y: 41.05819}
+      - {x: -7.1795897, y: 41.052174}
+      - {x: -7.1825504, y: 41.0529}
+      - {x: -7.208997, y: 41.03174}
+      - {x: -7.214285, y: 41.005287}
+      - {x: -7.2089953, y: 40.968254}
+      - {x: -7.2037034, y: 40.94709}
+      - {x: -7.1931186, y: 40.920635}
+      - {x: -7.119047, y: 40.84127}
+      - {x: -7.0820055, y: 40.798943}
+      - {x: -7.0502586, y: 40.78307}
+      - {x: -6.499992, y: 40.78308}
+      - {x: -6.4894485, y: 40.79896}
+      - {x: -6.5490575, y: 40.82886}
+      - {x: -6.478828, y: 40.81482}
+      - {x: -6.4047475, y: 40.851833}
+      - {x: -6.367712, y: 40.804234}
+      - {x: -6.3359723, y: 40.804237}
+      - {x: -6.3042326, y: 40.825413}
+      - {x: -6.304211, y: 40.970905}
+      - {x: -6.2936473, y: 40.97355}
+      - {x: -6.224868, y: 41.021164}
+      - {x: -6.1984105, y: 41.04233}
+      - {x: -6.1825275, y: 41.068787}
+      - {x: -6.1768703, y: 41.06954}
+      - {x: -6.1825337, y: 41.05819}
+      - {x: -6.1795897, y: 41.052174}
+      - {x: -6.1825504, y: 41.0529}
+      - {x: -6.208997, y: 41.03174}
+      - {x: -6.214286, y: 41.005287}
+      - {x: -6.2089944, y: 40.968254}
+      - {x: -6.2037034, y: 40.94709}
+      - {x: -6.193119, y: 40.920635}
+      - {x: -6.1190467, y: 40.84127}
+      - {x: -6.0820065, y: 40.798943}
+      - {x: -6.0502586, y: 40.78307}
+      - {x: -5.499992, y: 40.78308}
+      - {x: -5.4894485, y: 40.79896}
+      - {x: -5.5490575, y: 40.82886}
+      - {x: -5.478828, y: 40.81482}
+      - {x: -5.4047475, y: 40.851833}
+      - {x: -5.367712, y: 40.804234}
+      - {x: -5.3359723, y: 40.804237}
+      - {x: -5.3042326, y: 40.825413}
+      - {x: -5.304211, y: 40.970905}
+      - {x: -5.2936473, y: 40.97355}
+      - {x: -5.224868, y: 41.021164}
+      - {x: -5.1984105, y: 41.04233}
+      - {x: -5.1825275, y: 41.068787}
+      - {x: -5.1768703, y: 41.06954}
+      - {x: -5.1825337, y: 41.05819}
+      - {x: -5.1795897, y: 41.052174}
+      - {x: -5.1825504, y: 41.0529}
+      - {x: -5.208997, y: 41.03174}
+      - {x: -5.214286, y: 41.005287}
+      - {x: -5.2089944, y: 40.968254}
+      - {x: -5.2037034, y: 40.94709}
+      - {x: -5.193119, y: 40.920635}
+      - {x: -5.1190467, y: 40.84127}
+      - {x: -5.0820065, y: 40.798943}
+      - {x: -5.0502586, y: 40.78307}
+      - {x: -4.499992, y: 40.78308}
+      - {x: -4.4894485, y: 40.79896}
+      - {x: -4.5490575, y: 40.82886}
+      - {x: -4.478828, y: 40.81482}
+      - {x: -4.4047475, y: 40.851833}
+      - {x: -4.367712, y: 40.804234}
+      - {x: -4.3359723, y: 40.804237}
+      - {x: -4.3042326, y: 40.825413}
+      - {x: -4.304211, y: 40.970905}
+      - {x: -4.2936473, y: 40.97355}
+      - {x: -4.224868, y: 41.021164}
+      - {x: -4.1984105, y: 41.04233}
+      - {x: -4.1825275, y: 41.068787}
+      - {x: -4.1768703, y: 41.06954}
+      - {x: -4.1825337, y: 41.05819}
+      - {x: -4.1795897, y: 41.052174}
+      - {x: -4.1825504, y: 41.0529}
+      - {x: -4.208997, y: 41.03174}
+      - {x: -4.214286, y: 41.005287}
+      - {x: -4.2089944, y: 40.968254}
+      - {x: -4.2037034, y: 40.94709}
+      - {x: -4.193119, y: 40.920635}
+      - {x: -4.119046, y: 40.84127}
+      - {x: -4.0820065, y: 40.798943}
+      - {x: -4.0502586, y: 40.78307}
+      - {x: -3.4999921, y: 40.78308}
+      - {x: -3.4894485, y: 40.79896}
+      - {x: -3.5490568, y: 40.82886}
+      - {x: -3.478828, y: 40.81482}
+      - {x: -3.4047472, y: 40.851833}
+      - {x: -3.367712, y: 40.804234}
+      - {x: -3.3359725, y: 40.804237}
+      - {x: -3.3042328, y: 40.825413}
+      - {x: -3.3042116, y: 40.970905}
+      - {x: -3.293647, y: 40.97355}
+      - {x: -3.2248673, y: 41.021164}
+      - {x: -3.1984105, y: 41.04233}
+      - {x: -3.1825275, y: 41.068787}
+      - {x: -3.1455026, y: 41.07404}
+      - {x: -3.1454985, y: 41.03703}
+      - {x: -3.1349206, y: 41.02116}
+      - {x: -3.134913, y: 40.994705}
+      - {x: -3.1138823, y: 40.97357}
+      - {x: -3.1402116, y: 40.97886}
+      - {x: -3.1402173, y: 41.02117}
+      - {x: -3.1613843, y: 41.047623}
+      - {x: -3.18255, y: 41.0529}
+      - {x: -3.2089965, y: 41.03174}
+      - {x: -3.2142851, y: 41.005287}
+      - {x: -3.2089942, y: 40.968254}
+      - {x: -3.203703, y: 40.94709}
+      - {x: -3.1931183, y: 40.920635}
+      - {x: -3.1190464, y: 40.84127}
+      - {x: -3.082006, y: 40.798943}
+      - {x: -3.0502589, y: 40.78307}
+      - {x: -2.7063456, y: 40.78307}
+      - {x: -2.6587272, y: 40.798946}
+      - {x: -2.5952265, y: 40.841267}
+      - {x: -2.5582008, y: 40.83069}
+      - {x: -2.478828, y: 40.81482}
+      - {x: -2.4047477, y: 40.851833}
+      - {x: -2.367712, y: 40.804234}
+      - {x: -2.3359725, y: 40.804237}
+      - {x: -2.3042328, y: 40.825413}
+      - {x: -2.3042405, y: 41.38625}
+      - {x: -2.3254032, y: 41.40741}
+      - {x: -2.362436, y: 41.417988}
+      - {x: -2.4259348, y: 41.428562}
+      - {x: -2.46298, y: 41.40214}
+      - {x: -2.4894328, y: 41.444443}
+      - {x: -2.611118, y: 41.444447}
+      - {x: -2.6585145, y: 41.476143}
+      - {x: -2.5846522, y: 41.460316}
+      - {x: -2.4735396, y: 41.470898}
+      - {x: -2.441792, y: 41.460316}
+      - {x: -2.3465571, y: 41.481483}
+      - {x: -2.3042328, y: 41.507957}
+      - {x: -2.3042405, y: 41.555565}
+      - {x: -2.3306806, y: 41.582027}
+      - {x: -2.3148296, y: 41.619064}
+      - {x: -2.3624353, y: 41.661377}
+      - {x: -2.3888946, y: 41.68254}
+      - {x: -2.4576755, y: 41.698418}
+      - {x: -2.5000026, y: 41.72487}
+      - {x: -2.5476284, y: 41.740738}
+      - {x: -2.5952508, y: 41.71959}
+      - {x: -2.63757, y: 41.751324}
+      - {x: -2.6798987, y: 41.767204}
+      - {x: -2.7116654, y: 41.814796}
+      - {x: -2.7910216, y: 41.756626}
+      - {x: -2.8227592, y: 41.77778}
+      - {x: -2.8386316, y: 41.777775}
+      - {x: -2.8968349, y: 41.73016}
+      - {x: -2.9285793, y: 41.73015}
+      - {x: -2.9603176, y: 41.682533}
+      - {x: -2.9603493, y: 41.640217}
+      - {x: -3.0396845, y: 41.645504}
+      - {x: -3.0820184, y: 41.645493}
+      - {x: -3.1243396, y: 41.58201}
+      - {x: -3.129622, y: 41.550255}
+      - {x: -3.103174, y: 41.518517}
+      - {x: -3.097941, y: 41.46035}
+      - {x: -3.1349273, y: 41.48148}
+      - {x: -3.2672007, y: 41.481476}
+      - {x: -3.3306892, y: 41.455025}
+      - {x: -3.357146, y: 41.439148}
+      - {x: -3.3691874, y: 41.419113}
+      - {x: -3.4259348, y: 41.428562}
+      - {x: -3.4390857, y: 41.41921}
+      - {x: -3.4629784, y: 41.455025}
+      - {x: -3.5315876, y: 41.449825}
+      - {x: -3.498937, y: 41.46848}
+      - {x: -3.4735396, y: 41.470898}
+      - {x: -3.441792, y: 41.460316}
+      - {x: -3.3465571, y: 41.481483}
+      - {x: -3.3042328, y: 41.507957}
+      - {x: -3.3042405, y: 41.555565}
+      - {x: -3.3262093, y: 41.57758}
+      - {x: -3.3095112, y: 41.592594}
+      - {x: -3.277777, y: 41.587303}
+      - {x: -3.1931155, y: 41.582016}
+      - {x: -3.1402092, y: 41.60847}
+      - {x: -3.0820136, y: 41.661392}
+      - {x: -3.0873024, y: 41.68783}
+      - {x: -3.1031947, y: 41.73545}
+      - {x: -3.1613805, y: 41.735474}
+      - {x: -3.1666694, y: 41.76191}
+      - {x: -3.193131, y: 41.804237}
+      - {x: -3.267198, y: 41.825397}
+      - {x: -3.351856, y: 41.862434}
+      - {x: -3.4153457, y: 41.867725}
+      - {x: -3.4947116, y: 41.867725}
+      - {x: -3.547624, y: 41.878323}
+      - {x: -3.5688088, y: 41.947086}
+      - {x: -3.6428149, y: 41.931286}
+      - {x: -3.6269832, y: 41.957676}
+      - {x: -3.61641, y: 42.0053}
+      - {x: -3.6587481, y: 42.058197}
+      - {x: -3.6904798, y: 42.04762}
+      - {x: -3.7010655, y: 42.047634}
+      - {x: -3.7222376, y: 42.089947}
+      - {x: -3.8015935, y: 42.095245}
+      - {x: -3.8386428, y: 42.12697}
+      - {x: -3.8968425, y: 42.074085}
+      - {x: -3.9709065, y: 42.116405}
+      - {x: -4.029106, y: 42.1164}
+      - {x: -4.066149, y: 42.095245}
+      - {x: -4.103187, y: 42.111103}
+      - {x: -4.124341, y: 42.095234}
+      - {x: -4.1666756, y: 42.037033}
+      - {x: -4.209001, y: 42.026455}
+      - {x: -4.251327, y: 42.037052}
+      - {x: -4.2619104, y: 42.07937}
+      - {x: -4.3254066, y: 42.137566}
+      - {x: -4.394186, y: 42.13757}
+      - {x: -4.46297, y: 42.174603}
+      - {x: -4.468261, y: 42.174595}
+      - {x: -4.5105996, y: 42.14288}
+      - {x: -4.5264616, y: 42.164024}
+      - {x: -4.5529146, y: 42.174603}
+      - {x: -4.616409, y: 42.1746}
+      - {x: -4.6693144, y: 42.137554}
+      - {x: -4.695768, y: 42.058197}
+      - {x: -4.695797, y: 42.04762}
+      - {x: -4.7010655, y: 42.047634}
+      - {x: -4.7222376, y: 42.089947}
+      - {x: -4.801594, y: 42.095245}
+      - {x: -4.838643, y: 42.12697}
+      - {x: -4.8968425, y: 42.074085}
+      - {x: -4.9709063, y: 42.116405}
+      - {x: -5.029106, y: 42.1164}
+      - {x: -5.066149, y: 42.095245}
+      - {x: -5.103187, y: 42.111103}
+      - {x: -5.124341, y: 42.095234}
+      - {x: -5.1666756, y: 42.037033}
+      - {x: -5.209001, y: 42.026455}
+      - {x: -5.251327, y: 42.037052}
+      - {x: -5.2619104, y: 42.07937}
+      - {x: -5.3254066, y: 42.137566}
+      - {x: -5.394186, y: 42.13757}
+      - {x: -5.46297, y: 42.174603}
+      - {x: -5.468261, y: 42.174595}
+      - {x: -5.5105996, y: 42.14288}
+      - {x: -5.5264616, y: 42.164024}
+      - {x: -5.552915, y: 42.174603}
+      - {x: -5.616409, y: 42.1746}
+      - {x: -5.6693144, y: 42.137554}
+      - {x: -5.695768, y: 42.058197}
+      - {x: -5.695797, y: 42.04762}
+      - {x: -5.7010655, y: 42.047634}
+      - {x: -5.7222376, y: 42.089947}
+      - {x: -5.801594, y: 42.095245}
+      - {x: -5.838643, y: 42.12697}
+      - {x: -5.8968425, y: 42.074085}
+      - {x: -5.9709063, y: 42.116405}
+      - {x: -6.029106, y: 42.1164}
+      - {x: -6.066149, y: 42.095245}
+      - {x: -6.103187, y: 42.111103}
+      - {x: -6.124341, y: 42.095234}
+      - {x: -6.1666756, y: 42.037033}
+      - {x: -6.209001, y: 42.026455}
+      - {x: -6.251327, y: 42.037052}
+      - {x: -6.2619104, y: 42.07937}
+      - {x: -6.3254066, y: 42.137566}
+      - {x: -6.394186, y: 42.13757}
+      - {x: -6.46297, y: 42.174603}
+      - {x: -6.468261, y: 42.174595}
+      - {x: -6.5105996, y: 42.14288}
+      - {x: -6.5264616, y: 42.164024}
+      - {x: -6.552915, y: 42.174603}
+      - {x: -6.616409, y: 42.1746}
+      - {x: -6.6693144, y: 42.137554}
+      - {x: -6.695768, y: 42.058197}
+      - {x: -6.695797, y: 42.04762}
+      - {x: -6.7010655, y: 42.047634}
+      - {x: -6.7222376, y: 42.089947}
+      - {x: -6.801594, y: 42.095245}
+      - {x: -6.838643, y: 42.12697}
+      - {x: -6.8968434, y: 42.074085}
+      - {x: -6.9709063, y: 42.116405}
+      - {x: -7.0291066, y: 42.1164}
+      - {x: -7.0661497, y: 42.095245}
+      - {x: -7.103187, y: 42.111103}
+      - {x: -7.12434, y: 42.095234}
+      - {x: -7.166675, y: 42.037033}
+      - {x: -7.2090015, y: 42.026455}
+      - {x: -7.2513266, y: 42.037052}
+      - {x: -7.2619104, y: 42.07937}
+      - {x: -7.3254066, y: 42.137566}
+      - {x: -7.3941855, y: 42.13757}
+      - {x: -7.46297, y: 42.174603}
+      - {x: -7.4682617, y: 42.174595}
+      - {x: -7.510599, y: 42.14288}
+      - {x: -7.5264616, y: 42.164024}
+      - {x: -7.5529146, y: 42.174603}
+      - {x: -7.61641, y: 42.1746}
+      - {x: -7.6693144, y: 42.137554}
+      - {x: -7.6957674, y: 42.058197}
+      - {x: -7.695797, y: 42.04762}
+      - {x: -7.7010655, y: 42.047634}
+      - {x: -7.7222376, y: 42.089947}
+      - {x: -7.801594, y: 42.095245}
+      - {x: -7.838643, y: 42.12697}
+      - {x: -7.8968434, y: 42.074085}
+      - {x: -7.9709063, y: 42.116405}
+      - {x: -8.029106, y: 42.1164}
+      - {x: -8.06615, y: 42.095245}
+      - {x: -8.103188, y: 42.111103}
+      - {x: -8.12434, y: 42.095234}
+      - {x: -8.1666765, y: 42.037033}
+      - {x: -8.209002, y: 42.026455}
+      - {x: -8.251327, y: 42.037052}
+      - {x: -8.26191, y: 42.07937}
+      - {x: -8.325406, y: 42.137566}
+      - {x: -8.394186, y: 42.13757}
+      - {x: -8.46297, y: 42.174603}
+      - {x: -8.468262, y: 42.174595}
+      - {x: -8.510599, y: 42.14288}
+      - {x: -8.526462, y: 42.164024}
+      - {x: -8.552915, y: 42.174603}
+      - {x: -8.616408, y: 42.1746}
+      - {x: -8.669315, y: 42.137554}
+      - {x: -8.695767, y: 42.058197}
+      - {x: -8.695797, y: 42.04762}
+      - {x: -8.701066, y: 42.047634}
+      - {x: -8.722238, y: 42.089947}
+      - {x: -8.801594, y: 42.095245}
+      - {x: -8.838642, y: 42.12697}
+      - {x: -8.896843, y: 42.074085}
+      - {x: -8.970906, y: 42.116405}
+      - {x: -9.029106, y: 42.1164}
+      - {x: -9.06615, y: 42.095245}
+      - {x: -9.103188, y: 42.111103}
+      - {x: -9.12434, y: 42.095234}
+      - {x: -9.1666765, y: 42.037033}
+      - {x: -9.209002, y: 42.026455}
+      - {x: -9.251327, y: 42.037052}
+      - {x: -9.26191, y: 42.07937}
+      - {x: -9.325406, y: 42.137566}
+      - {x: -9.394186, y: 42.13757}
+      - {x: -9.46297, y: 42.174603}
+      - {x: -9.468262, y: 42.174595}
+      - {x: -9.510599, y: 42.14288}
+      - {x: -9.526462, y: 42.164024}
+      - {x: -9.552915, y: 42.174603}
+      - {x: -9.616408, y: 42.1746}
+      - {x: -9.669315, y: 42.137554}
+      - {x: -9.695767, y: 42.058197}
+      - {x: -9.695797, y: 42.04762}
+      - {x: -9.701066, y: 42.047634}
+      - {x: -9.722238, y: 42.089947}
+      - {x: -9.801594, y: 42.095245}
+      - {x: -9.838642, y: 42.12697}
+      - {x: -9.896843, y: 42.074085}
+      - {x: -9.970906, y: 42.116405}
+      - {x: -10.029106, y: 42.1164}
+      - {x: -10.06615, y: 42.095245}
+      - {x: -10.103188, y: 42.111103}
+      - {x: -10.12434, y: 42.095234}
+      - {x: -10.1666765, y: 42.037033}
+      - {x: -10.209002, y: 42.026455}
+      - {x: -10.251327, y: 42.037052}
+      - {x: -10.26191, y: 42.07937}
+      - {x: -10.325406, y: 42.137566}
+      - {x: -10.394186, y: 42.13757}
+      - {x: -10.46297, y: 42.174603}
+      - {x: -10.468262, y: 42.174595}
+      - {x: -10.510599, y: 42.14288}
+      - {x: -10.526462, y: 42.164024}
+      - {x: -10.552915, y: 42.174603}
+      - {x: -10.616408, y: 42.1746}
+      - {x: -10.669315, y: 42.137554}
+      - {x: -10.695767, y: 42.058197}
+      - {x: -10.695797, y: 42.04762}
+      - {x: -10.701066, y: 42.047634}
+      - {x: -10.722238, y: 42.089947}
+      - {x: -10.801594, y: 42.095245}
+      - {x: -10.838642, y: 42.12697}
+      - {x: -10.896843, y: 42.074085}
+      - {x: -10.970906, y: 42.116405}
+      - {x: -11.029106, y: 42.1164}
+      - {x: -11.06615, y: 42.095245}
+      - {x: -11.103188, y: 42.111103}
+      - {x: -11.12434, y: 42.095234}
+      - {x: -11.1666765, y: 42.037033}
+      - {x: -11.209002, y: 42.026455}
+      - {x: -11.251327, y: 42.037052}
+      - {x: -11.26191, y: 42.07937}
+      - {x: -11.325406, y: 42.137566}
+      - {x: -11.394186, y: 42.13757}
+      - {x: -11.46297, y: 42.174603}
+      - {x: -11.468262, y: 42.174595}
+      - {x: -11.510599, y: 42.14288}
+      - {x: -11.526462, y: 42.164024}
+      - {x: -11.552915, y: 42.174603}
+      - {x: -11.616408, y: 42.1746}
+      - {x: -11.669315, y: 42.137554}
+      - {x: -11.695767, y: 42.058197}
+      - {x: -11.695797, y: 42.04762}
+      - {x: -11.701066, y: 42.047634}
+      - {x: -11.722238, y: 42.089947}
+      - {x: -11.801594, y: 42.095245}
+      - {x: -11.838642, y: 42.12697}
+      - {x: -11.896843, y: 42.074085}
+      - {x: -11.970906, y: 42.116405}
+      - {x: -12.029106, y: 42.1164}
+      - {x: -12.06615, y: 42.095245}
+      - {x: -12.103188, y: 42.111103}
+      - {x: -12.12434, y: 42.095234}
+      - {x: -12.1666765, y: 42.037033}
+      - {x: -12.209002, y: 42.026455}
+      - {x: -12.251327, y: 42.037052}
+      - {x: -12.26191, y: 42.07937}
+      - {x: -12.325406, y: 42.137566}
+      - {x: -12.394186, y: 42.13757}
+      - {x: -12.46297, y: 42.174603}
+      - {x: -12.468262, y: 42.174595}
+      - {x: -12.510599, y: 42.14288}
+      - {x: -12.526462, y: 42.164024}
+      - {x: -12.552915, y: 42.174603}
+      - {x: -12.616408, y: 42.1746}
+      - {x: -12.669315, y: 42.137554}
+      - {x: -12.695767, y: 42.058197}
+      - {x: -12.695797, y: 42.04762}
+      - {x: -12.701066, y: 42.047634}
+      - {x: -12.722238, y: 42.089947}
+      - {x: -12.801594, y: 42.095245}
+      - {x: -12.838642, y: 42.12697}
+      - {x: -12.896843, y: 42.074085}
+      - {x: -12.970906, y: 42.116405}
+      - {x: -13.029106, y: 42.1164}
+      - {x: -13.06615, y: 42.095245}
+      - {x: -13.103188, y: 42.111103}
+      - {x: -13.12434, y: 42.095234}
+      - {x: -13.1666765, y: 42.037033}
+      - {x: -13.209002, y: 42.026455}
+      - {x: -13.251327, y: 42.037052}
+      - {x: -13.26191, y: 42.07937}
+      - {x: -13.325407, y: 42.137566}
+      - {x: -13.394186, y: 42.13757}
+      - {x: -13.46297, y: 42.174603}
+      - {x: -13.468261, y: 42.174595}
+      - {x: -13.5106, y: 42.14288}
+      - {x: -13.526461, y: 42.164024}
+      - {x: -13.552916, y: 42.174603}
+      - {x: -13.616408, y: 42.1746}
+      - {x: -13.669315, y: 42.137554}
+      - {x: -13.695768, y: 42.058197}
+      - {x: -13.695797, y: 42.04762}
+      - {x: -13.701066, y: 42.047634}
+      - {x: -13.722237, y: 42.089947}
+      - {x: -13.801594, y: 42.095245}
+      - {x: -13.838643, y: 42.12697}
+      - {x: -13.896843, y: 42.074085}
+      - {x: -13.970905, y: 42.116405}
+      - {x: -14.029107, y: 42.1164}
+      - {x: -14.066149, y: 42.095245}
+      - {x: -14.103188, y: 42.111103}
+      - {x: -14.124339, y: 42.095234}
+      - {x: -14.1666765, y: 42.037033}
+      - {x: -14.209002, y: 42.026455}
+      - {x: -14.251328, y: 42.037052}
+      - {x: -14.26191, y: 42.07937}
+      - {x: -14.325407, y: 42.137566}
+      - {x: -14.394187, y: 42.13757}
+      - {x: -14.46297, y: 42.174603}
+      - {x: -14.468261, y: 42.174595}
+      - {x: -14.5106, y: 42.14288}
+      - {x: -14.526461, y: 42.164024}
+      - {x: -14.552916, y: 42.174603}
+      - {x: -14.616408, y: 42.1746}
+      - {x: -14.669315, y: 42.137554}
+      - {x: -14.695768, y: 42.058197}
+      - {x: -14.695797, y: 42.04762}
+      - {x: -14.701066, y: 42.047634}
+      - {x: -14.722237, y: 42.089947}
+      - {x: -14.801594, y: 42.095245}
+      - {x: -14.838643, y: 42.12697}
+      - {x: -14.896843, y: 42.074085}
+      - {x: -14.970905, y: 42.116405}
+      - {x: -15.029107, y: 42.1164}
+      - {x: -15.066149, y: 42.095245}
+      - {x: -15.103188, y: 42.111103}
+      - {x: -15.124339, y: 42.095234}
+      - {x: -15.1666765, y: 42.037033}
+      - {x: -15.209002, y: 42.026455}
+      - {x: -15.251328, y: 42.037052}
+      - {x: -15.26191, y: 42.07937}
+      - {x: -15.325407, y: 42.137566}
+      - {x: -15.394187, y: 42.13757}
+      - {x: -15.46297, y: 42.174603}
+      - {x: -15.468261, y: 42.174595}
+      - {x: -15.5106, y: 42.14288}
+      - {x: -15.526461, y: 42.164024}
+      - {x: -15.552916, y: 42.174603}
+      - {x: -15.616408, y: 42.1746}
+      - {x: -15.669315, y: 42.137554}
+      - {x: -15.695768, y: 42.058197}
+      - {x: -15.695797, y: 42.04762}
+      - {x: -15.701066, y: 42.047634}
+      - {x: -15.722237, y: 42.089947}
+      - {x: -15.801594, y: 42.095245}
+      - {x: -15.838643, y: 42.12697}
+      - {x: -15.896843, y: 42.074085}
+      - {x: -15.970906, y: 42.116405}
+      - {x: -16.029108, y: 42.1164}
+      - {x: -16.066149, y: 42.095245}
+      - {x: -16.103188, y: 42.111103}
+      - {x: -16.12434, y: 42.095234}
+      - {x: -16.166676, y: 42.037033}
+      - {x: -16.209, y: 42.026455}
+      - {x: -16.251328, y: 42.037052}
+      - {x: -16.261911, y: 42.07937}
+      - {x: -16.325407, y: 42.137566}
+      - {x: -16.394188, y: 42.13757}
+      - {x: -16.46297, y: 42.174603}
+      - {x: -16.468262, y: 42.174595}
+      - {x: -16.510601, y: 42.14288}
+      - {x: -16.52646, y: 42.164024}
+      - {x: -16.552916, y: 42.174603}
+      - {x: -16.616407, y: 42.1746}
+      - {x: -16.669315, y: 42.137554}
+      - {x: -16.695766, y: 42.058197}
+      - {x: -16.695753, y: 42.047615}
+      - {x: -16.6746, y: 42.037037}
+      - {x: -16.642897, y: 42.031704}
+      - {x: -16.679895, y: 41.989418}
+      - {x: -16.69041, y: 41.973545}
+      - {x: -16.65353, y: 41.97348}
+      - {x: -16.695766, y: 41.941788}
+      - {x: -16.695763, y: 41.343906}
+      - {x: -16.679903, y: 41.312157}
+      - {x: -16.695766, y: 41.290997}
+      - {x: -16.695766, y: 41.206345}
+      - {x: -16.685177, y: 41.164013}
+      - {x: -16.632263, y: 41.121696}
+      - {x: -16.542326, y: 41.148148}
+      - {x: -16.489431, y: 41.15868}
+      - {x: -16.505268, y: 41.09523}
+      - {x: -16.452377, y: 41.074074}
+      - {x: -16.38888, y: 41.0635}
+      - {x: -16.29894, y: 41.137573}
+      - {x: -16.293629, y: 41.16402}
+      - {x: -16.272482, y: 41.164024}
+      - {x: -16.246029, y: 41.18519}
+      - {x: -16.208992, y: 41.227516}
+      - {x: -16.187828, y: 41.280426}
+      - {x: -16.15609, y: 41.312187}
+      - {x: -16.166655, y: 41.343925}
+      - {x: -16.129623, y: 41.380875}
+      - {x: -16.124334, y: 41.312164}
+      - {x: -16.108444, y: 41.285717}
+      - {x: -16.071424, y: 41.296303}
+      - {x: -16.044956, y: 41.33853}
+      - {x: -16.034384, y: 41.280415}
+      - {x: -16.01322, y: 41.26455}
+      - {x: -15.997447, y: 41.264484}
+      - {x: -16.018522, y: 41.248672}
+      - {x: -16.034407, y: 41.22222}
+      - {x: -16.124342, y: 41.222218}
+      - {x: -16.1561, y: 41.206364}
+      - {x: -16.187849, y: 41.238052}
+      - {x: -16.214277, y: 41.179882}
+      - {x: -16.187822, y: 41.13756}
+      - {x: -16.150808, y: 41.121666}
+      - {x: -16.182533, y: 41.05819}
+      - {x: -16.161375, y: 41.015865}
+      - {x: -16.15608, y: 40.93121}
+      - {x: -16.140198, y: 40.910053}
+      - {x: -16.119043, y: 40.910053}
+      - {x: -16.050259, y: 40.93122}
+      - {x: -16.029078, y: 40.95764}
+      - {x: -15.986757, y: 40.899475}
+      - {x: -15.94444, y: 40.904766}
+      - {x: -15.917973, y: 40.925915}
+      - {x: -15.886242, y: 40.90475}
+      - {x: -15.880949, y: 40.873013}
+      - {x: -15.828035, y: 40.81481}
+      - {x: -15.764549, y: 40.79365}
+      - {x: -15.738091, y: 40.78307}
+      - {x: -15.499992, y: 40.78308}
+      - {x: -15.489449, y: 40.79896}
+      - {x: -15.574076, y: 40.84127}
+      - {x: -15.611114, y: 40.851852}
+      - {x: -15.648093, y: 40.857193}
+      - {x: -15.600536, y: 40.89949}
+      - {x: -15.616389, y: 40.936523}
+      - {x: -15.579365, y: 40.973557}
+      - {x: -15.579348, y: 40.984135}
+      - {x: -15.537044, y: 40.999947}
+      - {x: -15.542318, y: 40.957664}
+      - {x: -15.521148, y: 40.936516}
+      - {x: -15.489413, y: 40.947098}
+      - {x: -15.478837, y: 40.96297}
+      - {x: -15.47876, y: 40.973392}
+      - {x: -15.473544, y: 40.96296}
+      - {x: -15.452373, y: 40.936504}
+      - {x: -15.431207, y: 40.931225}
+      - {x: -15.4100485, y: 40.952385}
+      - {x: -15.367719, y: 40.968254}
+      - {x: -15.335975, y: 40.962963}
+      - {x: -15.293648, y: 40.97355}
+      - {x: -15.224868, y: 41.021164}
+      - {x: -15.198411, y: 41.04233}
+      - {x: -15.182527, y: 41.068787}
+      - {x: -15.17687, y: 41.06954}
+      - {x: -15.182533, y: 41.05819}
+      - {x: -15.179589, y: 41.052174}
+      - {x: -15.1825485, y: 41.0529}
+      - {x: -15.208997, y: 41.03174}
+      - {x: -15.214287, y: 41.005287}
+      - {x: -15.208996, y: 40.968254}
+      - {x: -15.203704, y: 40.94709}
+      - {x: -15.193119, y: 40.920635}
+    - - {x: -15.103186, y: 42.116405}
+      - {x: -15.092597, y: 42.127}
+      - {x: -15.097904, y: 42.142857}
+      - {x: -15.113765, y: 42.142853}
+      - {x: -15.124333, y: 42.13226}
+      - {x: -15.119027, y: 42.116405}
+    - - {x: -14.103186, y: 42.116405}
+      - {x: -14.092597, y: 42.127}
+      - {x: -14.097904, y: 42.142857}
+      - {x: -14.113765, y: 42.142853}
+      - {x: -14.124333, y: 42.13226}
+      - {x: -14.119027, y: 42.116405}
+    - - {x: -13.103186, y: 42.116405}
+      - {x: -13.092598, y: 42.127}
+      - {x: -13.097903, y: 42.142857}
+      - {x: -13.113764, y: 42.142853}
+      - {x: -13.124333, y: 42.13226}
+      - {x: -13.119027, y: 42.116405}
+    - - {x: -12.103186, y: 42.116405}
+      - {x: -12.092598, y: 42.127}
+      - {x: -12.097903, y: 42.142857}
+      - {x: -12.113764, y: 42.142853}
+      - {x: -12.124333, y: 42.13226}
+      - {x: -12.119027, y: 42.116405}
+    - - {x: -11.103186, y: 42.116405}
+      - {x: -11.092598, y: 42.127}
+      - {x: -11.097903, y: 42.142857}
+      - {x: -11.113763, y: 42.142853}
+      - {x: -11.124333, y: 42.13226}
+      - {x: -11.119027, y: 42.116405}
+    - - {x: -10.103186, y: 42.116405}
+      - {x: -10.092598, y: 42.127}
+      - {x: -10.097903, y: 42.142857}
+      - {x: -10.113763, y: 42.142853}
+      - {x: -10.124333, y: 42.13226}
+      - {x: -10.119027, y: 42.116405}
+    - - {x: -9.103186, y: 42.116405}
+      - {x: -9.092598, y: 42.127}
+      - {x: -9.097903, y: 42.142857}
+      - {x: -9.113763, y: 42.142853}
+      - {x: -9.124333, y: 42.13226}
+      - {x: -9.119027, y: 42.116405}
+    - - {x: -8.103186, y: 42.116405}
+      - {x: -8.092598, y: 42.127}
+      - {x: -8.097903, y: 42.142857}
+      - {x: -8.113763, y: 42.142853}
+      - {x: -8.124332, y: 42.13226}
+      - {x: -8.119027, y: 42.116405}
+    - - {x: -7.1031857, y: 42.116405}
+      - {x: -7.0925984, y: 42.127}
+      - {x: -7.097904, y: 42.142857}
+      - {x: -7.113765, y: 42.142853}
+      - {x: -7.124333, y: 42.13226}
+      - {x: -7.119028, y: 42.116405}
+    - - {x: -6.1031857, y: 42.116405}
+      - {x: -6.0925984, y: 42.127}
+      - {x: -6.0979037, y: 42.142857}
+      - {x: -6.1137643, y: 42.142853}
+      - {x: -6.124334, y: 42.13226}
+      - {x: -6.1190276, y: 42.116405}
+    - - {x: -4.1031857, y: 42.116405}
+      - {x: -4.0925984, y: 42.127}
+      - {x: -4.0979037, y: 42.142857}
+      - {x: -4.1137643, y: 42.142853}
+      - {x: -4.124334, y: 42.13226}
+      - {x: -4.1190276, y: 42.116405}
+    - - {x: -5.1031857, y: 42.116405}
+      - {x: -5.0925984, y: 42.127}
+      - {x: -5.0979037, y: 42.142857}
+      - {x: -5.1137643, y: 42.142853}
+      - {x: -5.124334, y: 42.13226}
+      - {x: -5.1190276, y: 42.116405}
+    - - {x: -16.103186, y: 42.116405}
+      - {x: -16.092596, y: 42.127}
+      - {x: -16.097904, y: 42.142857}
+      - {x: -16.113766, y: 42.142853}
+      - {x: -16.124332, y: 42.13226}
+      - {x: -16.119028, y: 42.116405}
+    - - {x: -16.573997, y: 41.518677}
+      - {x: -16.574066, y: 41.52382}
+      - {x: -16.568901, y: 41.528866}
+    - - {x: -16.071491, y: 41.449795}
+      - {x: -16.087309, y: 41.44974}
+      - {x: -16.092592, y: 41.455032}
+      - {x: -16.092564, y: 41.460316}
+      - {x: -16.082003, y: 41.46031}
+    - - {x: -3.0343843, y: 41.412716}
+      - {x: -3.0396209, y: 41.412758}
+      - {x: -3.0292192, y: 41.423042}
+    - - {x: -2.732797, y: 41.28043}
+      - {x: -2.7381024, y: 41.28043}
+      - {x: -2.743397, y: 41.285713}
+      - {x: -2.7539682, y: 41.28574}
+      - {x: -2.7539725, y: 41.29101}
+      - {x: -2.7645338, y: 41.306892}
+      - {x: -2.7592592, y: 41.31218}
+      - {x: -2.7592628, y: 41.33334}
+      - {x: -2.775145, y: 41.359787}
+      - {x: -2.822758, y: 41.36509}
+      - {x: -2.833344, y: 41.380955}
+      - {x: -2.8553329, y: 41.385406}
+      - {x: -2.8439155, y: 41.39683}
+      - {x: -2.8438861, y: 41.407406}
+      - {x: -2.8280346, y: 41.407413}
+      - {x: -2.814794, y: 41.420616}
+      - {x: -2.7962964, y: 41.402107}
+      - {x: -2.7962887, y: 41.391525}
+      - {x: -2.7751215, y: 41.37037}
+      - {x: -2.7486696, y: 41.370377}
+      - {x: -2.7328043, y: 41.386253}
+      - {x: -2.7327747, y: 41.412697}
+      - {x: -2.7222152, y: 41.412693}
+      - {x: -2.7116296, y: 41.402115}
+      - {x: -2.6957595, y: 41.402122}
+      - {x: -2.6851745, y: 41.412697}
+      - {x: -2.6587224, y: 41.412693}
+      - {x: -2.6534283, y: 41.407406}
+      - {x: -2.6269767, y: 41.4074}
+      - {x: -2.6216824, y: 41.402115}
+      - {x: -2.6164641, y: 41.402054}
+      - {x: -2.6269841, y: 41.391525}
+      - {x: -2.6269767, y: 41.35978}
+      - {x: -2.6217806, y: 41.354496}
+      - {x: -2.6428645, y: 41.354504}
+      - {x: -2.6481588, y: 41.359787}
+      - {x: -2.6587374, y: 41.35978}
+      - {x: -2.6957672, y: 41.32803}
+      - {x: -2.6957748, y: 41.312164}
+      - {x: -2.7063603, y: 41.301586}
+      - {x: -2.711648, y: 41.301582}
+    - - {x: -15.981482, y: 41.26458}
+      - {x: -15.992002, y: 41.26461}
+      - {x: -15.981482, y: 41.275047}
+    - - {x: -16.436478, y: 41.232834}
+      - {x: -16.441746, y: 41.243385}
+      - {x: -16.4365, y: 41.24338}
+      - {x: -16.431238, y: 41.238075}
+    - - {x: -15.976129, y: 41.20112}
+      - {x: -15.976129, y: 41.21158}
+      - {x: -15.970921, y: 41.20633}
+    - - {x: -15.944429, y: 41.153492}
+      - {x: -15.949717, y: 41.15875}
+      - {x: -15.939208, y: 41.169147}
+    - - {x: -15.9127, y: 41.095325}
+      - {x: -15.917903, y: 41.10053}
+      - {x: -15.9127, y: 41.1005}
+    - - {x: -15.349184, y: 41.07145}
+      - {x: -15.36241, y: 41.08468}
+      - {x: -15.354052, y: 41.092148}
+      - {x: -15.3465605, y: 41.08465}
+      - {x: -15.346568, y: 41.074066}
+    - - {x: -15.346679, y: 41.058437}
+      - {x: -15.3518305, y: 41.06351}
+      - {x: -15.350067, y: 41.065216}
+  m_VertexDistance: 0.0005
+  m_OffsetDistance: 0.00005
+  m_UseDelaunayMesh: 0
+  m_CompositeGameObject: {fileID: 7300275383836383242}

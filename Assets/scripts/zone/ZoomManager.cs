@@ -20,7 +20,7 @@ public class ZoneManager : MonoBehaviour
     public List<GameObject> prePlaced;
     public List<GameObject> doors;
     public List<Vector3> startPoint;
-    public List<GameObject> chests;
+    public List<GameObject> unlockOnFinish;
     public BoxCollider2D box;
     public GameObject[] scales;
     Vector3Int minP, maxP;
@@ -219,7 +219,7 @@ public class ZoneManager : MonoBehaviour
             door.SetActive(false);
         }
 
-        foreach (var chest in chests)
+        foreach (var chest in unlockOnFinish)
         {
             chest.SetActive(true);
         }

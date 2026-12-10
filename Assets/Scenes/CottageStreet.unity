@@ -4741,70 +4741,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: teleportal
       objectReference: {fileID: 0}
+    - target: {fileID: 1257432151528602285, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
+      propertyPath: teleportal_point
+      value: p1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 382302209298681987, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1826555108}
-    - targetCorrespondingSourceObject: {fileID: 382302209298681987, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1826555107}
-    - targetCorrespondingSourceObject: {fileID: 382302209298681987, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1826555106}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
---- !u!1 &1826555105 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 382302209298681987, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
-  m_PrefabInstance: {fileID: 1826555104}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1826555106
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1826555105}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ded5a37d369dc824b89c85342c8a9428, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
-  from: 
-  to: 
-  teleportal_point: 
---- !u!114 &1826555107
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1826555105}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ded5a37d369dc824b89c85342c8a9428, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
-  from: 
-  to: 
-  teleportal_point: 
---- !u!114 &1826555108
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1826555105}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ded5a37d369dc824b89c85342c8a9428, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
-  from: 
-  to: 
-  teleportal_point: 
 --- !u!1 &2050523968
 GameObject:
   m_ObjectHideFlags: 0

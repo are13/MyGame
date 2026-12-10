@@ -23,7 +23,7 @@ public class LootData
 
 }
 
-[CreateAssetMenu(fileName = "NewLootTable",menuName = "Game/LootTable")]
+[CreateAssetMenu(fileName = "LootTable",menuName = "Game/LootTable")]
 public class LootTable : ScriptableObject
 {
     
