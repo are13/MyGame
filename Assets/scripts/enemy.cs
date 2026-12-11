@@ -22,12 +22,45 @@ public abstract class enemy : LivingEntity
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
-    protected static readonly int[] walkingDirs = { Animator.StringToHash("isWalkingB"), Animator.StringToHash("isWalkingR"), Animator.StringToHash("isWalkingF"), Animator.StringToHash("isWalkingL") };
-    protected static readonly int hasDie = Animator.StringToHash("hasDie");
+    // protected static readonly int[] walkingDirs = { Animator.StringToHash("isWalkingB"), Animator.StringToHash("isWalkingR"), Animator.StringToHash("isWalkingF"), Animator.StringToHash("isWalkingL") };
     protected static readonly int isAttacking = Animator.StringToHash("isAttacking");
 
+    //********changed********* ===== 动画播放：状态机直接 Play，控制器的 transition / 参数不再参与 =====
+    protected static readonly int animIdle = Animator.StringToHash("idle");
+    protected static readonly int animAttack = Animator.StringToHash("attack");
+    protected static readonly int animHurt = Animator.StringToHash("hurt");
+    protected static readonly int animDie = Animator.StringToHash("die");
 
-    //********changed********* 组件绑定挪到 Awake：Instantiate 时同步执行，池化对象第一次 onSpawn（早于 Start）也能拿到血条组件
+    public virtual int idleAnim => animIdle;
+    public virtual int attackAnim => animAttack;
+    public virtual int hurtAnim => animHurt;
+    public virtual int dieAnim => animDie;
+    public void playAnimation(int stateHash, float fade = 0.1f)
+    {
+        if (animator == null) return;
+
+        if (fade > 0f) animator.CrossFadeInFixedTime(stateHash, fade, 0);
+        else animator.Play(stateHash, 0, 0f);
+    }
+
+    /// <summary>当前速度方向，静止返回 STOP。TRACK 用它决定播哪个方向的行走动画。</summary>
+    public virtual WalkingDirState getWalkingDir()
+    {
+        if (selfRb == null) return WalkingDirState.STOP;
+
+        var velocity = selfRb.linearVelocity;
+
+        if (velocity.sqrMagnitude <= 1e-6f) return WalkingDirState.STOP;
+        if (velocity.x < -1E-3f) return WalkingDirState.LEFT;
+        if (velocity.x > 1E-3f) return WalkingDirState.RIGHT;
+        if (velocity.y < -1E-3f) return WalkingDirState.BACK;
+        if (velocity.y > 1E-3f) return WalkingDirState.FRONT;
+
+        return WalkingDirState.STOP;
+    }
+
+    public virtual int getMoveAnim(WalkingDirState dir) => idleAnim;
+
     protected override void Awake()
     {
         base.Awake();
@@ -60,9 +93,7 @@ public abstract class enemy : LivingEntity
     // Update is called once per frame
     protected override void Update()
     {
-        //********changed********* 表现层：状态机 onUpdate（每渲染帧）+ 行走动画（每帧都要调，用来清/切动画 bool）
         stateMachine.Update(Time.deltaTime);
-        updateWalkAnimation();
     }
 
     protected override void FixedUpdate()
@@ -112,6 +143,10 @@ public abstract class enemy : LivingEntity
     // animation use
     public virtual void setAttacking()
     {
+        //********changed********* 门控：CrossFade 期间上一段 clip 的事件还会继续触发，别让"迟到的 setAttacking"把怪从受击/死亡里拽出来
+        if (stateMachine.currentType != EnemyStateTypes.ATTACK_POINT &&
+            stateMachine.currentType != EnemyStateTypes.ATTACK) return;
+
         isAttackState = true;
         stateMachine.changeState(EnemyStateTypes.ATTACK);
     }
@@ -127,6 +162,9 @@ public abstract class enemy : LivingEntity
     // animation use
     public virtual void endAttack()
     {
+        if (stateMachine.currentType != EnemyStateTypes.ATTACK &&
+            stateMachine.currentType != EnemyStateTypes.ATTACK_POINT) return;
+
         stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
     }
 
@@ -134,8 +172,6 @@ public abstract class enemy : LivingEntity
 
     public virtual void onAttackFinished()
     {
-        if (hasAttackAnimation) animator.SetBool(isAttacking, false);
-
         isAttackState = false;
         attackTimer = attackCD;
     }
@@ -209,12 +245,13 @@ public abstract class enemy : LivingEntity
         releaseToPool();
     }
 
-    public override void endHurting()
+    //********changed********* 动画事件 endHurting：受击动画播完 → 回追击。
+    // 动画本身由状态机 Play 控制，这里只负责切状态（Player 也有一份同名方法，但它走控制器的 isHurting 过渡）
+    public void endHurting()
     {
-        base.endHurting();
+        if (stateMachine.currentType != EnemyStateTypes.HURT) return;
 
-        if (stateMachine.currentType == EnemyStateTypes.HURT)
-            stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
+        stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
     }
 
     public override void releaseToPool()
@@ -230,7 +267,7 @@ public abstract class enemy : LivingEntity
     public virtual float getSearchInterval() => 0.5f;
     public virtual void updatePath(float deltaTime) { }
     public virtual void moveToTarget(float deltaTime) { }
-    public virtual void updateWalkAnimation() { }
+
     public virtual void stopMove()
     {
         if (selfRb != null) selfRb.linearVelocity = Vector2.zero;
@@ -252,8 +289,6 @@ public abstract class enemy : LivingEntity
 
         stateMachine.changeState(EnemyStateTypes.IDLE, true);
         healthBarCs.init(maxHealth, currentHealth);
-        // animator.SetBool(isAttacking, false);
-        // animator.SetBool(hasDie, false);
         healthBarCs.onSpawn();
     }
 }

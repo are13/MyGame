@@ -17,7 +17,13 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     public float arriveDistance = 0.1f;
     public float slashPosition;
     float pathFindTimer;
-    WalkingDirState walkingDir;
+
+    //********changed********* 行走动画的 state 名（控制器里 state 还在，只是不再用 transition 过渡）
+    static readonly int animWalkBack = Animator.StringToHash("walk_back");
+    static readonly int animWalkRight = Animator.StringToHash("walk_right");
+    static readonly int animWalkFront = Animator.StringToHash("walk_front");
+    static readonly int animWalkLeft = Animator.StringToHash("walk_left");
+
     // IObjectPool<Goblin> ownPool;
     // public LivingEntity target;
 
@@ -40,40 +46,22 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         pathFindTimer = pathFindGap;
     }
 
-    //********changed********* 原来 Update 里的行走动画，挪成表现层动作（enemy.Update 每帧调）
-    public override void updateWalkAnimation()
+    //********changed********* 方向 → 行走动画（去重交给 EnemyTrack：方向没变不会重复 Play）
+    public override int getMoveAnim(WalkingDirState dir)
     {
-        updateWalkingState(false);
-        if (!isAttackState && selfRb.linearVelocity.magnitude > 1E-3)
+        switch (dir)
         {
-            // animator.SetBool(isWalking, true);
-            if (selfRb.linearVelocityX < -1E-3) walkingDir = WalkingDirState.LEFT;
-            else if (selfRb.linearVelocityX > 1E-3) walkingDir = WalkingDirState.RIGHT;
-            else if (selfRb.linearVelocityY < -1E-3) walkingDir = WalkingDirState.BACK;
-            else if (selfRb.linearVelocityY > 1E-3) walkingDir = WalkingDirState.FRONT;
-            updateWalkingState();
+            case WalkingDirState.LEFT: return animWalkLeft;
+            case WalkingDirState.RIGHT: return animWalkRight;
+            case WalkingDirState.BACK: return animWalkBack;
+            case WalkingDirState.FRONT: return animWalkFront;
+            default: return idleAnim;
         }
-        else walkingDir = WalkingDirState.STOP;
-    }
-
-
-    void updateWalkingState(bool b = true)
-    {
-
-        if (walkingDir == WalkingDirState.STOP) return;
-        animator.SetBool(walkingDirs[(int)walkingDir], b);
-    }
-
-    public override void beginAttack()
-    {
-        base.beginAttack();
-        animator.SetBool(isAttacking, true);
     }
 
     //********changed********* 攻击距离交给状态机判（原来写在 moveToTarget 里）
     public override float getAttackRange() => attackRange;
 
-    //********changed********* 动画事件 t=0：状态切换交给 base（进 ATTACK），这里只负责生成刀光
     public override void setAttacking()
     {
         base.setAttacking();
@@ -82,12 +70,11 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
         // var degAngle = Mathf.Atan2(relatedDir.y, relatedDir.x) * Mathf.Rad2Deg;
         var spawnPos = transform.position + relatedDir * slashPosition;
-        GameManager.manager.gameObjPoolManager.swordSlashPool.GetSlash(spawnPos, Quaternion.Euler(0, 0, Maths.getAngleRelated(relatedDir)), animator);
+        GameManager.manager.gameObjPoolManager.swordSlashPool.GetSlash(spawnPos, Quaternion.Euler(0, 0, Maths.getAngleRelated(relatedDir)));
 
         // animator.SetBool(attackPointAnime,false);
     }
 
-    //********changed********* 原来的 doDamage()，改成"伤害判定"动作：动画事件 doDamage 由 base 转发进来
     public override void dealDamage()
     {
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
@@ -120,9 +107,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
             selfRb.linearVelocity = Vector2.zero;
             return;
         }
-        //******changed******* CellToWorld 返回的是格子左下角（正好压在格子边界上，追击时会围着角点来回过冲）；改用格心（tileAnchor 为 0.5,0.5）
         var nPos = ground.GetCellCenterWorld(path[0]);
-        //******changed******* 固定 normalized*speed 在贴近目标时会一步迈过目标点（过冲），方向每帧反转；改成按距离限速 + 到达阈值
         var delta = new Vector2(nPos.x - transform.position.x, nPos.y - transform.position.y);
         if (delta.magnitude <= arriveDistance)
         {
@@ -130,9 +115,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
             path.RemoveAt(0);
             return;
         }
-        //******changed******* 远处仍以 speed 为上限，临近目标时按 dist/fixedDeltaTime 减速，一步正好落在目标上、不会迈过去
         selfRb.linearVelocity = delta.normalized * Mathf.Min(speed, delta.magnitude / Time.fixedDeltaTime);
-        //******changed******* 原来每帧无条件 RemoveAt(0)，还没走到路点就把整条路吃光；改为进入该路点所在格后才删
         var t = grid.WorldToCell(transform.position);
 
         if (t == path[0]) path.RemoveAt(0);
@@ -148,10 +131,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     public virtual Vector3Int getPos() => grid.WorldToCell(transform.position);
 
-    //********changed********* endAttack() 挪到 enemy 基类（动画事件仍然绑同一个名字），收尾工作统一在 ATTACK.onExit 里做
-
-
-
     // public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
 
     public override void onSpawn(Vector3 position, float hp=-1, float maxHp=-1)
@@ -159,8 +138,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
         base.onSpawn(position,hp,maxHp);
         isAttackState = false;
-        updateWalkingState(false);
-        walkingDir = WalkingDirState.STOP;
     }
 
     public override void hurt(float damage)

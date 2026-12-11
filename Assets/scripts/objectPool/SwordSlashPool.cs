@@ -43,10 +43,11 @@ public class SwordSlashPool : MonoBehaviour
         );
     }
 
-    public PooledSwordSlash GetSlash(Vector3 pos , Quaternion rotation, Animator animator)
+    //********changed********* 去掉 animator 参数：攻击动画改由状态机 Play，刀光不再回头改动画参数
+    public PooledSwordSlash GetSlash(Vector3 pos , Quaternion rotation)
     {
         var slash = pool.Get();
-        slash.OnSpawn(pos,rotation,animator);
+        slash.OnSpawn(pos,rotation);
         return slash;
     }
 }

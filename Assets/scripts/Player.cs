@@ -48,6 +48,8 @@ public class Player : LivingEntity, IAttackAble
     static readonly int isWalking = Animator.StringToHash("isWalking");
     static readonly int isAttacking = Animator.StringToHash("isAttacking");
     static readonly int isCharging = Animator.StringToHash("isCharging");
+    //********changed********* 从 LivingEntity 下放：Player 没有代码状态机，受击表现仍然由控制器的 isHurting 过渡驱动
+    static readonly int isHurting = Animator.StringToHash("isHurting");
     // Vector2 selecting = new Vector2();
 
     protected override void Awake()
@@ -367,7 +369,12 @@ public class Player : LivingEntity, IAttackAble
 
         // print(_damage);
         if (isImmune) return;
+
+        //********changed********* 只有真的掉血才播受击（无敌帧 / 已经死了的时候 base.hurt 会 early-return）
+        float before = currentHealth;
         base.hurt(_damage);
+
+        if (currentHealth < before) playerAnime.SetBool(isHurting, true);
 
         if (currentHealth <= 0)
         {
@@ -376,6 +383,12 @@ public class Player : LivingEntity, IAttackAble
             gameObject.SetActive(false);
             hasDie = true;
         }
+    }
+
+    //********changed********* 从 LivingEntity 下放：受击动画播完的事件（player 的 hurt 复用 fly/hurt.anim）
+    public void endHurting()
+    {
+        playerAnime.SetBool(isHurting, false);
     }
 
     public override void setSpeed(float speed)

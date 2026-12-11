@@ -8,7 +8,11 @@ public class EnemyAttackPoint : EnemyStateBase
     
     public override void onEnter()
     {
-        if (enemyController.hasAttackAnimation) enemyController.stopMove();
+        if (enemyController.hasAttackAnimation)
+        {
+            enemyController.stopMove();
+            enemyController.playAnimation(enemyController.attackAnim, 0f);
+        }
 
         enemyController.beginAttack();
 

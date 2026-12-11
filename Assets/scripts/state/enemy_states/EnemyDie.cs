@@ -1,10 +1,6 @@
 
-using UnityEngine;
-
 public class EnemyDie : EnemyStateBase
 {
-    
-    static readonly int hasDieHash = Animator.StringToHash("hasDie");
 
     float timer;
 
@@ -13,7 +9,7 @@ public class EnemyDie : EnemyStateBase
     public override void onEnter()
     {
         enemyController.stopMove();
-        enemyController.animator.SetBool(hasDieHash, true);
+        enemyController.playAnimation(enemyController.dieAnim, 0f);
 
         enemyController.dropLoot();
 
@@ -30,8 +26,6 @@ public class EnemyDie : EnemyStateBase
 
     public override void onExit()
     {
-        enemyController.animator.SetBool(hasDieHash, false);
-
         timer = 0f;
     }
 }

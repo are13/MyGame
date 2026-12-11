@@ -17,6 +17,10 @@ public class enemy_cirno : enemy, IAttackAble
     float walkTimer;
     // Rigidbody2D selfRb;
 
+    //********changed********* Cirno 还没迁到状态机，但控制器里没有 idle state；先映射成 move，避免 Play("idle") 刷警告
+    static readonly int animMove = Animator.StringToHash("move");
+    public override int idleAnim => animMove;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
     {

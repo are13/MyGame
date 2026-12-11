@@ -13,6 +13,10 @@ public class Fly : enemy, IAttackAble, INearAttackable
     //********changed********* searchTimer 挪到 enemy 基类了（IDLE 状态用），这里只保留自己的间隔
     public override float getSearchInterval() => searchGap;
 
+    //********changed********* Fly 控制器里没有 idle，待机/移动都播 fly
+    static readonly int animFly = Animator.StringToHash("fly");
+    public override int idleAnim => animFly;
+
     protected override void Start()
     {
         base.Start();
@@ -76,7 +80,6 @@ public class Fly : enemy, IAttackAble, INearAttackable
 
     public override void moveToTarget(float deltaTime)
     {
-        //********changed********* 冷却中保持直飞（和原来的手感一致：撞一下之后会径直飞出去再折回来）
         if (attackTimer > 0 || player == null) return;
 
         var related = player.transform.position - transform.position;

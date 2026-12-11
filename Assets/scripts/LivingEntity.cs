@@ -13,7 +13,6 @@ public class LivingEntity : MonoBehaviour
     public float maxHealth;
     public float hurtCD;
     public float attackCD;
-    public float dieAnimationTime = 1f;
     public string PreFab;
     public GameObject healthBar;
     public bool doesHealthBarFollow = false;
@@ -28,9 +27,9 @@ public class LivingEntity : MonoBehaviour
     protected float currentHealth;
     protected float HurtTimer;
     protected float attackTimer;
-    protected float dieAnimationTimer;
     protected bool isDie = false;
-    protected static readonly int isHurting = Animator.StringToHash("isHurting");
+    //********changed********* 动画相关的转换逻辑（isHurting / endHurting / 死亡计时）已经下放到 Player 和敌人的状态机，
+    // 基类只保留"数值 + 池 + 生死标记"这些和表现无关的东西
 
 
     public float getMaxHealth => maxHealth;
@@ -101,11 +100,9 @@ public class LivingEntity : MonoBehaviour
         if (currentHealth <= 0)
         {
             onEntityDie?.Invoke(this);
-            dieAnimationTimer = dieAnimationTime;
             isDie = true;
 
         }
-        // animator.SetBool(isHurting, true);
     }
 
     public virtual void setAttack(float attack)
@@ -134,11 +131,9 @@ public class LivingEntity : MonoBehaviour
         selfRb.linearVelocity = Vector2.zero;
 
         gameObject.SetActive(true);
-        // animator.ResetControllerState();
-        // animator.Play("idle");
+
         isDie = false;
 
-        // animator.SetBool(isHurting, false);
         transform.position = position;
         if (maxHp > 0) { maxHealth = maxHp; }
 
@@ -162,10 +157,5 @@ public class LivingEntity : MonoBehaviour
 
         // print("die");
         gameObject.SetActive(false);
-    }
-
-    public virtual void endHurting()
-    {
-        animator.SetBool(isHurting, false);
     }
 }
