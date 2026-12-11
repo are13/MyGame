@@ -94,16 +94,13 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     }
 
-    //********changed********* 原来是 trackTarget()（由 Goblin.FixedUpdate 每帧调），现在改成状态机调用的移动动作
     public override void moveToTarget(float deltaTime)
     {
         // print(path.Count);
-        //******changed******* 原来 null 时直接 return，上一帧残留的 linearVelocity 会让小怪一直滑行；这里把速度归零
         if (path == null) { selfRb.linearVelocity = Vector2.zero; return; }
         if(isAttackState) return;
         if (path.Count <= 0)
         {
-            //********changed********* 攻击决策挪到 EnemyTrack / canBeginAttack，这里只负责"到点了就停住"
             selfRb.linearVelocity = Vector2.zero;
             return;
         }

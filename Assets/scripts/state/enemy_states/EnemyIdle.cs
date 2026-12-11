@@ -1,8 +1,4 @@
 
-/// <summary>
-/// 待机：没人可追的时候停住，每隔 getSearchInterval() 秒找一次目标。
-/// 找到目标 → TRACK。动画由状态自己 Play（Goblin: idle，Fly: fly）。
-/// </summary>
 public class EnemyIdle : EnemyStateBase
 {
     
@@ -11,7 +7,6 @@ public class EnemyIdle : EnemyStateBase
     public override void onEnter()
     {
         enemyController.stopMove();
-        // enemyController.updateWalkAnimation();
     }
 
     public override void onFixedUpdate(float deltaTime)
@@ -27,7 +22,6 @@ public class EnemyIdle : EnemyStateBase
 
     public override void onUpdate(float deltaTime)
     {
-        // enemyController.updateWalkAnimation();
     }
 
     public override void onExit()

@@ -19,6 +19,9 @@ public abstract class enemy : LivingEntity
 
     //********changed********* 寻敌计时器：原来 Goblin.pathFindTimer / Fly.searchTimer 各存一份，现在统一交给 IDLE 状态用
     public float searchTimer;
+    public float wanderTimer;
+    public float wanderGap;
+    public float searchGap;
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
@@ -120,7 +123,7 @@ public abstract class enemy : LivingEntity
 
     }
 
-    //********changed********* ===== 攻击相关的状态机接口 =====
+    //attack
     public virtual bool hasAttackAnimation => true;
     public virtual float getAttackRange() => 0f;
 
@@ -244,9 +247,6 @@ public abstract class enemy : LivingEntity
         stateMachine.changeState(EnemyStateTypes.DIE, true);
         releaseToPool();
     }
-
-    //********changed********* 动画事件 endHurting：受击动画播完 → 回追击。
-    // 动画本身由状态机 Play 控制，这里只负责切状态（Player 也有一份同名方法，但它走控制器的 isHurting 过渡）
     public void endHurting()
     {
         if (stateMachine.currentType != EnemyStateTypes.HURT) return;
@@ -264,9 +264,10 @@ public abstract class enemy : LivingEntity
 
     public virtual void trackTarget() { }
     public virtual bool hasTarget => player != null;
-    public virtual float getSearchInterval() => 0.5f;
+    public virtual float getSearchInterval() => searchGap;
     public virtual void updatePath(float deltaTime) { }
     public virtual void moveToTarget(float deltaTime) { }
+    public virtual bool tryWander(float deltaTime) {return false;}
 
     public virtual void stopMove()
     {

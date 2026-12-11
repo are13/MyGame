@@ -14,14 +14,12 @@ public class EnemyTrack : EnemyStateBase
     
     public override void onEnter()
     {
-        //********changed********* 进入追击立刻按当前方向播一次
         hasDir = false;
         updateAnim();
     }
 
     public override void onFixedUpdate(float deltaTime)
     {
-        //********changed********* 原来 Goblin.FixedUpdate / Fly.Update 的主体，现在由状态机在 FixedUpdate 里驱动
         if (!enemyController.hasTarget)
         {
             stateMachine.changeState(EnemyStateTypes.IDLE);
@@ -31,7 +29,6 @@ public class EnemyTrack : EnemyStateBase
         enemyController.updatePath(deltaTime);
         enemyController.moveToTarget(deltaTime);
 
-        //********changed********* 攻击决策从 moveToTarget 里提出来（以前 Goblin 是"路径走完才开打"，现在按 attackRange 判）
         if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
     }
 
