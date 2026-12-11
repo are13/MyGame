@@ -17,11 +17,24 @@ public abstract class enemy : LivingEntity
 
     public EnemyStateMachine stateMachine;
 
-    //********changed********* 寻敌计时器：原来 Goblin.pathFindTimer / Fly.searchTimer 各存一份，现在统一交给 IDLE 状态用
+    //********changed********* 寻敌 / 游荡的计时器（IDLE 与 WANDER 状态用）
     public float searchTimer;
+    public float searchGap = 0.5f;        // IDLE 多久搜一次目标（Fly 的 prefab 里覆盖成 0.3）
+
+    //********changed********* 目标检测：发现距离 + 追丢距离（滞回，避免在边界反复切状态）
+    [Header("Detection")]
+    public float detectRange = 8f;
+    public float loseRange = 12f;
+
+    //********changed********* 游荡参数
+    [Header("Wander")]
+    public float wanderGap = 3f;          // IDLE 站多久开始游荡
+    public float wanderRadius = 6f;       // 游荡目标点的搜索半径（世界单位）
+    public float wanderDuration = 5f;     // 单次游荡最长持续多久
+    public float wanderSpeedScale = 0.6f; // 游荡时的速度倍率（比追人慢）
     public float wanderTimer;
-    public float wanderGap;
-    public float searchGap;
+
+    public bool isTargetDetected { get; private set; }
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
@@ -104,8 +117,26 @@ public abstract class enemy : LivingEntity
 
         base.FixedUpdate();
         //********changed********* 删掉了原来这里重复递减的 HurtTimer / attackTimer（base.FixedUpdate 已经各减过一次，之前是 2 倍速）
+        //********changed********* 每物理帧更新一次"是否看见玩家"，IDLE/TRACK/WANDER 都靠它决定去留
+        updateTargetDetection();
+
         // 逻辑层：用固定步长驱动状态机
         stateMachine.FixedUpdate(Time.fixedDeltaTime);
+    }
+
+    /// <summary>距离检测（带滞回）：没看见时用 detectRange，已经看见时用 loseRange，避免在边界来回抖。</summary>
+    void updateTargetDetection()
+    {
+        if (player == null)
+        {
+            isTargetDetected = false;
+            return;
+        }
+
+        float range = isTargetDetected ? loseRange : detectRange;
+        float sqrDistance = (player.transform.position - transform.position).sqrMagnitude;
+
+        isTargetDetected = sqrDistance <= range * range;
     }
 
     [Header("Attack Timing (fallback)")]
@@ -263,11 +294,13 @@ public abstract class enemy : LivingEntity
     }
 
     public virtual void trackTarget() { }
-    public virtual bool hasTarget => player != null;
+    public virtual bool hasTarget => player != null && isTargetDetected;
+
     public virtual float getSearchInterval() => searchGap;
     public virtual void updatePath(float deltaTime) { }
     public virtual void moveToTarget(float deltaTime) { }
-    public virtual bool tryWander(float deltaTime) {return false;}
+    public virtual bool beginWander() { return false; }
+    public virtual bool tryWander(float deltaTime) { return false; }
 
     public virtual void stopMove()
     {

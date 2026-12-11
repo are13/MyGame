@@ -7,6 +7,9 @@ public class EnemyIdle : EnemyStateBase
     public override void onEnter()
     {
         enemyController.stopMove();
+
+        //********changed********* 动画在 onEnter 播一次（否则从 TRACK 切回 IDLE 会冻在行走动画的最后一帧）
+        enemyController.playAnimation(enemyController.idleAnim);
     }
 
     public override void onFixedUpdate(float deltaTime)

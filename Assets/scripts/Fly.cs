@@ -7,11 +7,9 @@ public class Fly : enemy, IAttackAble, INearAttackable
 
     [field: SerializeField]
     public float attackRange { set; get; } = 1.5f;
-    public float searchGap = 0.3f;
     // public Rigidbody2D visionRb;
 
-    //********changed********* searchTimer 挪到 enemy 基类了（IDLE 状态用），这里只保留自己的间隔
-    public override float getSearchInterval() => searchGap;
+    //********changed********* searchGap / searchTimer 都在 enemy 基类了（prefab 里配的 searchGap: 0.3 会直接作用到基类字段）
 
     //********changed********* Fly 控制器里没有 idle，待机/移动都播 fly
     static readonly int animFly = Animator.StringToHash("fly");
