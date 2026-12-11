@@ -84,4 +84,50 @@ public class Fly : enemy, IAttackAble, INearAttackable
         selfRb.linearVelocity = related.normalized * speed;
         selfRb.SetRotation(Quaternion.Euler(0, 0, Maths.getAngleRelated(related)));
     }
+
+    //********changed********* ===== 游荡：没有路径，随机方向飞，隔一会儿换向 =====
+
+    public float wanderTurnGap = 1.5f;   // 多久换一次方向
+
+    Vector2 wanderDir;
+    float wanderTurnTimer;
+
+    public override bool beginWander()
+    {
+        wanderTimer = wanderDuration;
+        wanderTurnTimer = 0f;            // 进状态立刻选一个方向
+
+        return true;
+    }
+
+    public override bool tryWander(float deltaTime)
+    {
+        wanderTimer -= deltaTime;
+        if (wanderTimer <= 0f)
+        {
+            stopMove();
+            return false;
+        }
+
+        float targetSpeed = speed * wanderSpeedScale;
+
+        // 上一帧的实际速度远小于目标速度 → 说明被墙/别的怪挡住了，立刻换方向
+        bool stuck = selfRb.linearVelocity.magnitude < targetSpeed * 0.3f;
+
+        wanderTurnTimer -= deltaTime;
+
+        if (wanderTurnTimer <= 0f || stuck)
+        {
+            wanderTurnTimer = wanderTurnGap;
+
+            // Fly.cs 里有 using System，Random 会和 System.Random 撞名，这里显式用 UnityEngine.Random
+            wanderDir = UnityEngine.Random.insideUnitCircle.normalized;
+            if (wanderDir.sqrMagnitude < 1e-4f) wanderDir = Vector2.right;
+        }
+
+        selfRb.linearVelocity = wanderDir * targetSpeed;
+        selfRb.SetRotation(Quaternion.Euler(0, 0, Maths.getAngleRelated(wanderDir)));
+
+        return true;
+    }
 }

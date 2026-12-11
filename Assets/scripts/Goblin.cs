@@ -8,8 +8,8 @@ using UnityEngine.Tilemaps;
 public class Goblin : enemy, IAttackAble, INearAttackable
 {
 
-    [field : SerializeField]
-    public float attackRange {set;get;}
+    [field: SerializeField]
+    public float attackRange { set; get; }
 
     List<Vector3Int> path;
     public float pathFindGap = 0.5f;
@@ -23,6 +23,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     static readonly int animWalkRight = Animator.StringToHash("walk_right");
     static readonly int animWalkFront = Animator.StringToHash("walk_front");
     static readonly int animWalkLeft = Animator.StringToHash("walk_left");
+    const int wanderTries = 5;
 
     // IObjectPool<Goblin> ownPool;
     // public LivingEntity target;
@@ -94,29 +95,83 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     }
 
-    public override void moveToTarget(float deltaTime)
+    protected bool followPath(float deltaTime, float speedScale = 1f)
     {
-        // print(path.Count);
-        if (path == null) { selfRb.linearVelocity = Vector2.zero; return; }
-        if(isAttackState) return;
-        if (path.Count <= 0)
+        if (path == null || path.Count <= 0)
         {
-            selfRb.linearVelocity = Vector2.zero;
-            return;
+            stopMove();
+            return false;
         }
+
         var nPos = ground.GetCellCenterWorld(path[0]);
         var delta = new Vector2(nPos.x - transform.position.x, nPos.y - transform.position.y);
+
         if (delta.magnitude <= arriveDistance)
         {
-            selfRb.linearVelocity = Vector2.zero;
+            stopMove();
             path.RemoveAt(0);
-            return;
+            return path.Count > 0;
         }
-        selfRb.linearVelocity = delta.normalized * Mathf.Min(speed, delta.magnitude / Time.fixedDeltaTime);
-        var t = grid.WorldToCell(transform.position);
 
-        if (t == path[0]) path.RemoveAt(0);
-        // print(path.Count);
+        selfRb.linearVelocity = delta.normalized * Mathf.Min(speed * speedScale, delta.magnitude / Time.fixedDeltaTime);
+
+        if (grid.WorldToCell(transform.position) == path[0]) path.RemoveAt(0);
+
+        return true;
+    }
+
+    public override void moveToTarget(float deltaTime)
+    {
+        if (isAttackState) return;
+
+        followPath(deltaTime);
+    }
+
+    public override bool beginWander()
+    {
+        if (grid == null || ground == null || obstacles == null) return false;
+
+        var start = getPos();
+
+        // wanderRadius 是世界单位，换算成格子偏移
+        float cellSize = grid.cellSize.x > 0f ? grid.cellSize.x : 1f;
+        int cellRadius = Mathf.Max(1, Mathf.CeilToInt(wanderRadius / cellSize));
+
+        for (int i = 0; i < wanderTries; i++)
+        {
+            var target = new Vector3Int(
+                start.x + Random.Range(-cellRadius, cellRadius + 1),
+                start.y + Random.Range(-cellRadius, cellRadius + 1),
+                0);
+
+            if (target == start) continue;
+            if (!AStarPathFinder.isValidCell(target, ground, obstacles)) continue;
+
+            var newPath = AStarPathFinder.find(start, target, ground, obstacles);
+            if (newPath == null || newPath.Count <= 0) continue;
+
+            if (newPath[0] == start) newPath.RemoveAt(0);
+            if (newPath.Count <= 0) continue;
+
+            path = newPath;
+            wanderTimer = wanderDuration;
+            return true;
+        }
+        path = null;
+        return false;
+    }
+
+    public override bool tryWander(float deltaTime)
+    {
+        wanderTimer -= deltaTime;
+        if (wanderTimer <= 0f)
+        {
+            path = null;
+            stopMove();
+            return false;
+        }
+
+        return followPath(deltaTime, wanderSpeedScale);
     }
     public void attack(LivingEntity attacker, float damage)
     {
@@ -130,10 +185,10 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     // public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
 
-    public override void onSpawn(Vector3 position, float hp=-1, float maxHp=-1)
+    public override void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
 
-        base.onSpawn(position,hp,maxHp);
+        base.onSpawn(position, hp, maxHp);
         isAttackState = false;
     }
 
