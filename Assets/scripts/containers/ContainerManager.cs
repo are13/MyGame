@@ -20,14 +20,14 @@ public class ContainerManager : MonoBehaviour
         container = opens;
         opens.openContainer();
         GameManager.manager.player.setInteracting(state.CONTAINER);
-        GameManager.manager.shouldFrozen(false);
+        GameManager.manager.shouldFrozen();
     }
 
     public void close()
     {
         
         if(container == null) return;
-        print("ent");
+        // print("ent");
         container.closeContainer();
         GameManager.manager.shouldResume();
         GameManager.manager.player.setInteracting(state.NONE);

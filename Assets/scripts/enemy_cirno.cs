@@ -25,9 +25,8 @@ public class enemy_cirno : enemy, IAttackAble
     }
 
     // Update is called once per frame
-    protected override void Update()
+    protected override void updateLogic()
     {
-        base.Update();
 
         print(stateMachine.currentType);
     }

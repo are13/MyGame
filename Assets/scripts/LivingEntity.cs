@@ -35,6 +35,8 @@ public class LivingEntity : MonoBehaviour
     {
         if (selfRb == null) selfRb = GetComponent<Rigidbody2D>();
         if (animator == null) animator = GetComponent<Animator>();
+        // GameManager.manager.onGameFrozen.AddListener(onGamePause);
+        // GameManager.manager.onGameResume.AddListener(onGameResume);
     }
 
     protected virtual void Start()
@@ -42,28 +44,44 @@ public class LivingEntity : MonoBehaviour
         currentHealth = maxHealth;
         cameraCache = Camera.main;
         if (doesHealthBarFollow) healthBar.transform.position = new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z);
+
+        GameManager.manager.onGameFrozen.AddListener(onGamePause);
+        GameManager.manager.onGameResume.AddListener(onGameResume);
+    }
+    protected virtual void OnDestroy()
+    {
+        GameManager.manager.onGameFrozen.RemoveListener(onGamePause);
+        GameManager.manager.onGameResume.RemoveListener(onGameResume);
     }
 
-    protected virtual void Update()
+    protected void Update()
     {
+        updateForced();
+        if (GameManager.manager.isFrozen) return;
+        updateLogic();
     }
 
-    protected virtual void LateUpdate()
+    protected void LateUpdate()
     {
-
-        // if (doesHealthBarFollow && healthBar != null && Camera.main != null)
-        // {
-
-        //     var targetPos = cameraCache.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z));
-        //     healthBar.transform.position = Vector3.Lerp(healthBar.transform.position, targetPos, 0.5f);
-        // }
+        lateUpdateForced();
+        if (GameManager.manager.isFrozen) return;
+        lateUpdateLogic();
     }
 
+    protected void FixedUpdate()
+    {
+        updateFixedForced();
+        if (GameManager.manager.isFrozen) return;
+        updateFixedLogic();
+    }
 
-
-    protected virtual void FixedUpdate()
+    protected virtual void updateForced() { }
+    protected virtual void updateLogic() { }
+    protected virtual void updateFixedForced() { }
+    protected virtual void updateFixedLogic()
     {
 
+        if (GameManager.manager.isFrozen) return;
         if (!GameManager.manager.isFrozen)
         {
 
@@ -73,6 +91,8 @@ public class LivingEntity : MonoBehaviour
 
         // if(isDie) afterDie();
     }
+    protected virtual void lateUpdateForced() { }
+    protected virtual void lateUpdateLogic() { }
 
     public float getHealth()
     {
@@ -154,5 +174,16 @@ public class LivingEntity : MonoBehaviour
 
         // print("die");
         gameObject.SetActive(false);
+    }
+
+    public void onGamePause()
+    {
+
+        selfRb.constraints = RigidbodyConstraints2D.FreezeAll;
+    }
+
+    public void onGameResume()
+    {
+        selfRb.constraints = RigidbodyConstraints2D.FreezeRotation;
     }
 }

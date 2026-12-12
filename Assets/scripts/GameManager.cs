@@ -28,6 +28,7 @@ public class GameManager : MonoBehaviour
     public ItemEntityManager itemEntityManager;
     public GameSaveManager gameSaveManager;
     public GameObjPoolManager gameObjPoolManager;
+    public GameSettingsManager gameSettingsManager;
 
     public GameObject frozenUI;
 
@@ -58,11 +59,19 @@ public class GameManager : MonoBehaviour
         dialogManager.resetBgs();
     }
 
-    public void shouldFrozen(bool isShowFrozenUI)
+    public void shouldFrozen(bool isShowFrozenUI = false)
     {
         onGameFrozen?.Invoke();
         frozenUI.SetActive(isShowFrozenUI);
         isFrozen = true;
+        print($"is frozen : {isFrozen}");
+        StartCoroutine(Fade(0, 0.5f, true));
+
+        if (isShowFrozenUI)
+        {
+            // containerManager.close();
+            gameSettingsManager.showFrame();
+        }
     }
 
     public void shouldResume()
@@ -70,7 +79,9 @@ public class GameManager : MonoBehaviour
         onGameResume?.Invoke();
         frozenUI.SetActive(false);
         isFrozen = false;
-        print($"is frozen : {isFrozen}");
+        
+        StartCoroutine(Fade(0.5f, 0, true));
+        gameSettingsManager.closeFrame();
     }
 
     public void transformScene(String name, string point)
@@ -121,28 +132,31 @@ public class GameManager : MonoBehaviour
         isTranforming = false;
     }
 
-    private IEnumerator Fade(float from, float to)
+    private IEnumerator Fade(float from, float to, bool isForced = false)
     {
 
         float timer = 0f;
         var temp = fading.color;
-        while (timer < transitionTime)
+
+        if (!isForced)
         {
+            while (timer < transitionTime)
+            {
 
-            timer += Time.unscaledDeltaTime;
-            temp.a = Mathf.Lerp(from, to, timer / transitionTime);
-            fading.color = temp;
-            yield return null;
+                timer += Time.unscaledDeltaTime;
+                temp.a = Mathf.Lerp(from, to, timer / transitionTime);
+                fading.color = temp;
+                yield return null;
+            }
         }
-
         temp.a = to;
         fading.color = temp;
     }
 
-    public ItemStack spawnItem(LootData loot, Vector2 pos,bool isDrop = true)
+    public ItemStack spawnItem(LootData loot, Vector2 pos, bool isDrop = true)
     {
         // print($"passed {pos}");
-        if(loot == null || loot.item == null) return null;
+        if (loot == null || loot.item == null) return null;
         var chanceGet = UnityEngine.Random.Range(0, 1);
         print("to here");
         if (chanceGet <= loot.chance)
@@ -150,10 +164,10 @@ public class GameManager : MonoBehaviour
 
             var amount = UnityEngine.Random.Range(loot.minAmount, loot.maxAmount);
             GameObject temp = null;
-            
-            if(isDrop) temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
+
+            if (isDrop) temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
             var stack = new ItemStack(ItemDataInitializer.read[loot.item.id], amount);
-            
+
             temp?.GetComponent<ItemData>().create(stack);
             itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
             return stack;

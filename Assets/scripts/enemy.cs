@@ -107,18 +107,13 @@ public abstract class enemy : LivingEntity
     }
 
     // Update is called once per frame
-    protected override void Update()
+    protected override void updateLogic()
     {
         stateMachine.Update(Time.deltaTime);
     }
 
-    protected override void FixedUpdate()
+    protected override void updateFixedLogic()
     {
-
-        base.FixedUpdate();
-
-        //********changed********* 检测必须在"所有状态"下都跑：只放在 TRACK 里的话，isTargetDetected 初始为 false，
-        // 永远进不了 TRACK，就成了死锁（敌人再也不会追人）
         // updateTrackDetection();
 
         stateMachine.FixedUpdate(Time.fixedDeltaTime);

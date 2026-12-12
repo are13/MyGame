@@ -24,9 +24,8 @@ public class Fly : enemy, IAttackAble, INearAttackable
     //********changed********* 原来 Update 里的 searchTimer + trackTarget，现在由 IDLE / TRACK 状态驱动
     //********changed********* 原来 trackTarget()，现在改成状态机调用的移动动作（每物理帧一次，比原来 0.3s 一次更顺）
 
-    protected override void LateUpdate()
+    protected override void lateUpdateLogic()
     {
-        base.LateUpdate();
         if (doesHealthBarFollow)
         {
 

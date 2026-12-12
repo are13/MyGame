@@ -66,7 +66,6 @@ public class Player : LivingEntity, IAttackAble
         playerAnime = GetComponent<Animator>();
         nearBy = new List<IInteractable>();
         storer = new ItemStorer(inventorySize);
-        //********changed********* 初始化能量：满能量起步
         power.init(maxPower);
 
         //UI
@@ -79,9 +78,9 @@ public class Player : LivingEntity, IAttackAble
 
     }
 
-    // Update is called once per frame
-    protected override void Update()
+    protected override void updateForced()
     {
+        base.updateForced();
         if (Keyboard.current.bKey.wasPressedThisFrame)
         {
 
@@ -98,6 +97,7 @@ public class Player : LivingEntity, IAttackAble
                     case state.CONTAINER:
                         {
                             GameManager.manager.containerManager.close();
+                            interactingType = state.NONE;
                             break;
                         }
                 }
@@ -105,6 +105,7 @@ public class Player : LivingEntity, IAttackAble
             else
             {
 
+                if (GameManager.manager.isFrozen) return;
                 if (nearBy.Count > 0)
                 {
                     if (Keyboard.current.bKey.wasPressedThisFrame)
@@ -115,18 +116,30 @@ public class Player : LivingEntity, IAttackAble
             }
         }
 
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
 
+            if (interactingType == state.SETTINGS)
+            {
 
-        // if (GameManager.manager.isOpenAnyContainer)
-        // {
+                GameManager.manager.shouldResume();
+                interactingType = state.NONE;
+            }
+            else if(interactingType == state.NONE)
+            {
+                GameManager.manager.shouldFrozen();
+                interactingType = state.SETTINGS;
+            }else if(interactingType == state.CONTAINER)
+            {
+                GameManager.manager.containerManager.close();
+                interactingType = state.NONE;
+            }
+        }
+    }
 
-        //     if (Keyboard.current.bKey.wasPressedThisFrame)
-        //     {
-        //         print("close");
-        //         GameManager.manager.containerManager.close();
-        //     }
-        // }
-
+    // Update is called once per frame
+    protected override void updateLogic()
+    {
         if (Keyboard.current.eKey.wasReleasedThisFrame)
         {
             isOpeningInventory = !isOpeningInventory;
@@ -164,10 +177,6 @@ public class Player : LivingEntity, IAttackAble
                 }
             }
         }
-        else
-        {
-
-        }
 
         if (move.magnitude > 1e-3)
         {
@@ -193,15 +202,10 @@ public class Player : LivingEntity, IAttackAble
         if (Keyboard.current.rKey.wasPressedThisFrame) isLookingInfo = !isLookingInfo;
     }
 
-    protected override void FixedUpdate()
+    protected override void updateFixedLogic()
     {
 
-        if (GameManager.manager.isFrozen)
-        {
-            return;
-        }
-        base.FixedUpdate();
-        //********changed********* 能量回复：放在 base 之后；冻结时上面的 early return 已经拦掉了，所以冻结期间不回能量
+        base.updateFixedLogic();
         power.update(Time.fixedDeltaTime);
         // print(player.linearVelocity);
 
@@ -227,12 +231,10 @@ public class Player : LivingEntity, IAttackAble
             {
 
                 var temp = storer.getItem(idxSelected);
-                // print(temp);
-                //********changed********* 左键道具（符卡）不走右键分支：否则拿着符卡右键放不出冲刺，还会被下面那行扣掉一个
                 if (temp != null && temp.item is IUsable usable && temp.item is not ILeftClickUsable)
                 {
 
-                    print("usable");
+                    // print("usable");
                     usable.use(this, temp);
                     temp.amount--;
                     if (temp.amount < 0) storer.setItem(idxSelected, null);
@@ -253,7 +255,6 @@ public class Player : LivingEntity, IAttackAble
 
             attackTimer = attackCD;
 
-            //********changed********* 左键优先用"左键道具"（符卡），手上不是这类道具就还是普通近战
             var selected = storer.getItem(idxSelected);
             if (selected != null && selected.item is ILeftClickUsable leftClickUsable)
             {
@@ -264,9 +265,9 @@ public class Player : LivingEntity, IAttackAble
             else attack();
         }
 
-        if(grid != null && ground != null && obstacles != null)
+        if (grid != null && ground != null && obstacles != null)
         {
-            
+
             print($"isGround : {ground.HasTile(grid.WorldToCell(transform.position))}");
             print($"isObstacles : {obstacles.HasTile(grid.WorldToCell(transform.position))}");
         }
@@ -481,15 +482,16 @@ public class Player : LivingEntity, IAttackAble
         interactingType = s;
     }
 
-    public void setSelected(int idx) {
+    public void setSelected(int idx)
+    {
         idxSelected = idx;
-        GameManager.manager.dragManager.startDragging(storer,idx,storer.getItem(idx));
+        GameManager.manager.dragManager.startDragging(storer, idx, storer.getItem(idx));
     }
 
-    public void attack(LivingEntity attacker,float damage)
+    public void attack(LivingEntity attacker, float damage)
     {
         // print($"attacker:{attacker},damage:{damage}");
-        if(attacker == this) return;
+        if (attacker == this) return;
         hurt(damage);
     }
 
@@ -514,5 +516,5 @@ public class Player : LivingEntity, IAttackAble
 public enum state
 {
 
-    DIALOG, CONTAINER, NONE
+    DIALOG, CONTAINER, SETTINGS, NONE
 }

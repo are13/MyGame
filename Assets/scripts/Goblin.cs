@@ -25,15 +25,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     static readonly int animWalkLeft = Animator.StringToHash("walk_left");
     const int wanderTries = 5;
 
-    protected override void FixedUpdate()
-    {
-        base.FixedUpdate();
-
-        // print(stateMachine.currentType);
-        // print(path?.Count);
-        // print(isTargetDetected);
-    }
-
     public override void updatePath(float deltaTime)
     {
         if (pathFindTimer > 0f)
