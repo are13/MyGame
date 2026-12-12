@@ -38,8 +38,8 @@ public class enemy_cirno : enemy, IAttackAble
     {
 
         base.Update();
-        if (selfRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
-        else animator.SetBool(isWalking, true);
+        // if (selfRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
+        // else animator.SetBool(isWalking, true);
 
     }
 
@@ -47,46 +47,39 @@ public class enemy_cirno : enemy, IAttackAble
     {
 
         base.FixedUpdate();
-        if (playerObject != null && attackTimer <= 0)
-        {
-
-            // print("aaaaa");
-            animator.SetBool(isAttacking, true);
-            attackTimer = attackCD;
-            selfRb.linearVelocity = Vector2.zero;
-            // print(attackTimer);
-        }
-
-        if (isReleasingIce == null)
-        {
-            selfRb.constraints = RigidbodyConstraints2D.FreezeRotation;
-            if (walkTimer <= 0 && Random.Range(0, 100) <= 60)
-            {
-
-                searchTarget();
-                trackTarget();
-                // walk();
-                walkTimer = walkCD;
-            }
-            else walkTimer -= Time.deltaTime;
-        }
+        
+        print(stateMachine.currentType);
 
     }
 
     public override void trackTarget()
     {
-        base.trackTarget();
-        if (selfRb.linearVelocityX > 0) {transform.eulerAngles = new Vector3(0, 180, 0);}
-        else transform.eulerAngles = new Vector3(0, 0, 0);
+        // base.trackTarget();
+        print("here1");
+        walkTimer -= Time.deltaTime;
+        if (walkTimer <= 0 && Random.Range(0, 100) <= 60)
+        {
+            print("here2");
+            walkTimer = walkCD;
+            if (selfRb.linearVelocityX > 0) { transform.eulerAngles = new Vector3(0, 180, 0); }
+            else transform.eulerAngles = new Vector3(0, 0, 0);
 
-        walk();
+            walk();
+        }
+        else return;
     }
 
     public override void beginAttack()
     {
 
-        print(player == null);
-        print(currentHealth);
+        // print(player == null);
+        // print(currentHealth);
+        
+    }
+
+    public override void dealDamage()
+    {
+        // base.dealDamage();
         if (player != null && isReleasingIce == null && currentHealth > 0)
         {
 
@@ -114,8 +107,7 @@ public class enemy_cirno : enemy, IAttackAble
                 case 2:
                     {
                         Vector2 temp = transform.position - player.transform.position;
-                        // print(Mathf.Rad2Deg * Mathf.Atan2(temp.y, temp.x));
-                        isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler( 0,0, Maths.getAngleRelated(temp)));
+                        isReleasingIce = Instantiate(pillTypes[2], transform.position, Quaternion.Euler(0, 0, Maths.getAngleRelated(temp)));
                         cirnoBullet3 bullet = isReleasingIce.GetComponent<cirnoBullet3>();
                         bullet.spin(Random.Range(0f, 8196f));
                         selfRb.constraints = RigidbodyConstraints2D.FreezePosition;

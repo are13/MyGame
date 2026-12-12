@@ -407,7 +407,6 @@ MonoBehaviour:
   maxHealth: 25
   hurtCD: 0.3
   attackCD: 0.5
-  dieAnimationTime: 1
   PreFab: 
   healthBar: {fileID: 8599956927345277171}
   doesHealthBarFollow: 1
@@ -421,6 +420,19 @@ MonoBehaviour:
   ground: {fileID: 0}
   isAttackState: 0
   lootTable: {fileID: 11400000, guid: 569fd34ae23049644878b491be3a52e9, type: 2}
+  searchTimer: 0
+  searchGap: 0.5
+  detectRange: 8
+  loseRange: 12
+  wanderGap: 8
+  wanderRadius: 6
+  wanderDuration: 4
+  wanderSpeedScale: 0.6
+  wanderTimer: 0
+  attackWindup: 0.3
+  attackDuration: 0.6
+  hurtStateTime: 0.2
+  dieStateTime: 2
   <attackRange>k__BackingField: 1.5
   pathFindGap: 0.5
   arriveDistance: 0.1

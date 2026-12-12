@@ -716,7 +716,6 @@ MonoBehaviour:
   maxHealth: 100
   hurtCD: 1
   attackCD: 3
-  dieAnimationTime: 1
   PreFab: 
   healthBar: {fileID: 4670612106772593149}
   doesHealthBarFollow: 0
@@ -730,6 +729,19 @@ MonoBehaviour:
   ground: {fileID: 0}
   isAttackState: 0
   lootTable: {fileID: 0}
+  searchTimer: 0
+  searchGap: 0.5
+  detectRange: 8
+  loseRange: 100
+  wanderGap: 3
+  wanderRadius: 6
+  wanderDuration: 5
+  wanderSpeedScale: 0.6
+  wanderTimer: 0
+  attackWindup: 0.3
+  attackDuration: 0.6
+  hurtStateTime: 0.2
+  dieStateTime: 2
   pillTypes:
   - {fileID: 3436513528841924088, guid: 0e86226ae6562554e8f5f1edc843c085, type: 3}
   - {fileID: 3151735409394067264, guid: 05acdbda55a4fb94281abf8b42be60e3, type: 3}

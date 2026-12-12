@@ -36,6 +36,7 @@ public class GameManager : MonoBehaviour
 
     public bool isFrozen;
     public bool isTranforming = false;
+    // public Dictionary<GameObject,IAttackAble>
 
     void Awake()
     {

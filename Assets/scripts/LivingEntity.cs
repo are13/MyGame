@@ -28,9 +28,6 @@ public class LivingEntity : MonoBehaviour
     protected float HurtTimer;
     protected float attackTimer;
     protected bool isDie = false;
-    //********changed********* 动画相关的转换逻辑（isHurting / endHurting / 死亡计时）已经下放到 Player 和敌人的状态机，
-    // 基类只保留"数值 + 池 + 生死标记"这些和表现无关的东西
-
 
     public float getMaxHealth => maxHealth;
 

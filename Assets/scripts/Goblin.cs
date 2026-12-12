@@ -13,22 +13,27 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     List<Vector3Int> path;
     public float pathFindGap = 0.5f;
-    //******changed******* 到达路点的距离阈值：小于它就算到点，直接切下一个路点，避免在目标点附近来回过冲
     public float arriveDistance = 0.1f;
     public float slashPosition;
+    public override bool hasAttackAnimation => false;
     float pathFindTimer;
 
-    //********changed********* 行走动画的 state 名（控制器里 state 还在，只是不再用 transition 过渡）
+    //walk directions
     static readonly int animWalkBack = Animator.StringToHash("walk_back");
     static readonly int animWalkRight = Animator.StringToHash("walk_right");
     static readonly int animWalkFront = Animator.StringToHash("walk_front");
     static readonly int animWalkLeft = Animator.StringToHash("walk_left");
     const int wanderTries = 5;
 
-    // IObjectPool<Goblin> ownPool;
-    // public LivingEntity target;
+    protected override void FixedUpdate()
+    {
+        base.FixedUpdate();
 
-    //********changed********* 原来 FixedUpdate 里的寻路逻辑，挪成 TRACK 状态调用的动作
+        // print(stateMachine.currentType);
+        // print(path?.Count);
+        // print(isTargetDetected);
+    }
+
     public override void updatePath(float deltaTime)
     {
         if (pathFindTimer > 0f)
@@ -36,18 +41,15 @@ public class Goblin : enemy, IAttackAble, INearAttackable
             pathFindTimer -= deltaTime;
             return;
         }
-
-        searchTarget();
+        // searchTarget();
         if (player != null)
         {
             path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
-            //******changed******* find 返回的路径首元素是小怪自己所在的格，先剔掉，否则第一帧会朝自己脚下走一步
             if (path != null && path.Count > 0 && path[0] == grid.WorldToCell(transform.position)) path.RemoveAt(0);
         }
         pathFindTimer = pathFindGap;
     }
 
-    //********changed********* 方向 → 行走动画（去重交给 EnemyTrack：方向没变不会重复 Play）
     public override int getMoveAnim(WalkingDirState dir)
     {
         switch (dir)
@@ -60,7 +62,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         }
     }
 
-    //********changed********* 攻击距离交给状态机判（原来写在 moveToTarget 里）
     public override float getAttackRange() => attackRange;
 
     public override void setAttacking()
@@ -78,6 +79,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     public override void dealDamage()
     {
+        print("ff");
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
         foreach (var e in livingEnetities)
         {
@@ -133,7 +135,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
         var start = getPos();
 
-        // wanderRadius 是世界单位，换算成格子偏移
         float cellSize = grid.cellSize.x > 0f ? grid.cellSize.x : 1f;
         int cellRadius = Mathf.Max(1, Mathf.CeilToInt(wanderRadius / cellSize));
 
@@ -167,12 +168,21 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         if (wanderTimer <= 0f)
         {
             path = null;
+            pathFindTimer = 0f;
+            wanderTimer = wanderGap;
             stopMove();
             return false;
         }
 
         return followPath(deltaTime, wanderSpeedScale);
     }
+    public override void onWanderExit()
+    {
+        path = null;
+        pathFindTimer = 0f;
+        wanderTimer = wanderGap;
+    }
+
     public void attack(LivingEntity attacker, float damage)
     {
 
@@ -182,8 +192,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     }
 
     public virtual Vector3Int getPos() => grid.WorldToCell(transform.position);
-
-    // public void setPool(IObjectPool<Goblin> pool) => ownPool = pool;
 
     public override void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
@@ -195,10 +203,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     public override void hurt(float damage)
     {
         base.hurt(damage);
-        // if (isDie)
-        // {
-        //     ownPool?.Release(this);
-        // }
     }
 
 }

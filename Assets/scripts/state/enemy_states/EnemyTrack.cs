@@ -7,8 +7,8 @@
 public class EnemyTrack : EnemyMoveState
 {
 
-    public EnemyTrack(enemy enemy) : base(enemy){}
-    
+    public EnemyTrack(enemy enemy) : base(enemy) { }
+
     public override void onEnter()
     {
         resetDir();
@@ -23,8 +23,10 @@ public class EnemyTrack : EnemyMoveState
             return;
         }
 
-        // 决策：往玩家那边重算路径；执行：沿路径走一步
+
+        enemyController.updateTrackDetection();
         enemyController.updatePath(deltaTime);
+
         enemyController.moveToTarget(deltaTime);
 
         if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
