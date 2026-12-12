@@ -35,8 +35,6 @@ public class LivingEntity : MonoBehaviour
     {
         if (selfRb == null) selfRb = GetComponent<Rigidbody2D>();
         if (animator == null) animator = GetComponent<Animator>();
-        // GameManager.manager.onGameFrozen.AddListener(onGamePause);
-        // GameManager.manager.onGameResume.AddListener(onGameResume);
     }
 
     protected virtual void Start()

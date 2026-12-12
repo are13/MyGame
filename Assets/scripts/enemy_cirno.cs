@@ -28,6 +28,7 @@ public class enemy_cirno : enemy, IAttackAble
     protected override void updateLogic()
     {
 
+        base.updateLogic();
         print(stateMachine.currentType);
     }
 

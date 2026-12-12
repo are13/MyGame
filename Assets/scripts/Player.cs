@@ -127,7 +127,7 @@ public class Player : LivingEntity, IAttackAble
             }
             else if(interactingType == state.NONE)
             {
-                GameManager.manager.shouldFrozen();
+                GameManager.manager.shouldFrozen(true);
                 interactingType = state.SETTINGS;
             }else if(interactingType == state.CONTAINER)
             {

@@ -115,7 +115,7 @@ public abstract class enemy : LivingEntity
     protected override void updateFixedLogic()
     {
         // updateTrackDetection();
-
+        base.updateFixedLogic();
         stateMachine.FixedUpdate(Time.fixedDeltaTime);
     }
 
