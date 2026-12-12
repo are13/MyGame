@@ -715,7 +715,7 @@ MonoBehaviour:
   damage: 1.5
   maxHealth: 100
   hurtCD: 1
-  attackCD: 3
+  attackCD: 6
   PreFab: 
   healthBar: {fileID: 4670612106772593149}
   doesHealthBarFollow: 0
@@ -748,7 +748,8 @@ MonoBehaviour:
   - {fileID: 1726668876956620418, guid: 6b023899bacdd0b46aebf535eab2be69, type: 3}
   spawnHeight: 1.5
   walkCD: 2
-  dirGap: 10
+  dirGap: 4
+  attackRange: 30
   walkTimer: 0
 --- !u!61 &7218220228661159990
 BoxCollider2D:

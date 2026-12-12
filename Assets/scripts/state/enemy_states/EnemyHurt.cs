@@ -19,6 +19,7 @@ public class EnemyHurt : EnemyStateBase
         timer = enemyController.hurtStateTime;
     }
 
+    //hurt -> idle/track
     public override void onFixedUpdate(float deltaTime)
     {
         timer -= deltaTime;

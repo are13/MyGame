@@ -1,6 +1,3 @@
-using System.Collections.Generic;
-using NUnit.Framework;
-using UnityEditor.Rendering;
 using UnityEngine;
 
 public class enemy_cirno : enemy, IAttackAble
@@ -9,17 +6,15 @@ public class enemy_cirno : enemy, IAttackAble
     public GameObject[] pillTypes;
     public float spawnHeight = 1.5f;
     public float walkCD = 2f;
-    // public float searchGap = 0.5f;
     public float dirGap = 10;
+
+    public float attackRange = 30f;
+
     GameObject isReleasingIce;
     [SerializeField]
-    // public List<LootData> LootList = new List<LootData>();
     float walkTimer;
-    // Rigidbody2D selfRb;
-
-    //********changed********* Cirno 还没迁到状态机，但控制器里没有 idle state；先映射成 move，避免 Play("idle") 刷警告
-    static readonly int animMove = Animator.StringToHash("move");
-    public override int idleAnim => animMove;
+    public override int idleAnim => Animator.StringToHash("idle");
+    public override float getAttackRange() => attackRange;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
@@ -27,59 +22,51 @@ public class enemy_cirno : enemy, IAttackAble
         base.Start();
         attackTimer = attackCD;
         selfRb = GetComponent<Rigidbody2D>();
-        // print(selfRb == null);
-
-        // LootList.Add(new LootData(Items.ICED_FROG, 1, 1, 3));
-        // LootList.Add(new LootData(Items.SCROLL_SPEED, 1, 1, 1));
     }
 
     // Update is called once per frame
     protected override void Update()
     {
-
         base.Update();
-        // if (selfRb.linearVelocity.magnitude < 1e-3) animator.SetBool(isWalking, false);
-        // else animator.SetBool(isWalking, true);
 
-    }
-
-    protected override void FixedUpdate()
-    {
-
-        base.FixedUpdate();
-        
         print(stateMachine.currentType);
-
     }
 
-    public override void trackTarget()
+    public override void onAttackFinished()
     {
-        // base.trackTarget();
-        print("here1");
-        walkTimer -= Time.deltaTime;
-        if (walkTimer <= 0 && Random.Range(0, 100) <= 60)
-        {
-            print("here2");
-            walkTimer = walkCD;
-            if (selfRb.linearVelocityX > 0) { transform.eulerAngles = new Vector3(0, 180, 0); }
-            else transform.eulerAngles = new Vector3(0, 0, 0);
-
-            walk();
-        }
-        else return;
+        base.onAttackFinished();
+        selfRb.constraints = RigidbodyConstraints2D.FreezeRotation;
     }
 
-    public override void beginAttack()
+    public override void trackTarget(float deltaTime)
     {
+        if (isReleasingIce != null) return;
 
-        // print(player == null);
-        // print(currentHealth);
-        
+        walkTimer -= deltaTime;
+        if (walkTimer > 0f) return;
+
+        walkTimer = walkCD;
+        if (Random.Range(0, 100) > 60) return;
+
+        walk();
+    }
+
+    public void walk()
+    {
+        if (player == null) return;
+
+        var related = player.transform.position - transform.position;
+
+        float sign = related.magnitude <= dirGap ? -1f : 1f;
+
+        selfRb.linearVelocity = related.normalized * speed * sign;
+
+        if (selfRb.linearVelocityX > 0) transform.eulerAngles = new Vector3(0, 180, 0);
+        else transform.eulerAngles = new Vector3(0, 0, 0);
     }
 
     public override void dealDamage()
     {
-        // base.dealDamage();
         if (player != null && isReleasingIce == null && currentHealth > 0)
         {
 
@@ -115,20 +102,6 @@ public class enemy_cirno : enemy, IAttackAble
                         break;
                     }
             }
-            print(type);
-            animator.SetBool(isAttacking, false);
-        }
-    }
-
-    public void walk()
-    {
-
-        if (player != null)
-        {
-            float distance = (player.transform.position - transform.position).magnitude;
-            Vector3 dir = (player.transform.position - transform.position).normalized;
-
-            selfRb.linearVelocity += (Vector2)dir * speed * ((distance <= dirGap) ? 1f : -1f);
         }
     }
 

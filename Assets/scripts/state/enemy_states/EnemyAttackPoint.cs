@@ -6,6 +6,7 @@ public class EnemyAttackPoint : EnemyStateBase
 
     public EnemyAttackPoint(enemy enemy) : base(enemy){}
     
+    //attackPoint -> attack
     public override void onEnter()
     {
         if (enemyController.hasAttackAnimation)

@@ -76,7 +76,8 @@ public class Fly : enemy, IAttackAble, INearAttackable
         }
     }
 
-    public override void moveToTarget(float deltaTime)
+    //********changed********* 移动动作沿用老名字 trackTarget（TRACK 状态每物理帧调）
+    public override void trackTarget(float deltaTime)
     {
         if (attackTimer > 0 || player == null) return;
 

@@ -16,6 +16,7 @@ public class EnemyDie : EnemyStateBase
         timer = enemyController.dieStateTime;
     }
 
+    //die -> animationTimer -> release
     public override void onFixedUpdate(float deltaTime)
     {
         timer -= deltaTime;

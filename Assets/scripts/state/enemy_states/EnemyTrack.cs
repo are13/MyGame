@@ -27,7 +27,7 @@ public class EnemyTrack : EnemyMoveState
         enemyController.updateTrackDetection();
         enemyController.updatePath(deltaTime);
 
-        enemyController.moveToTarget(deltaTime);
+        enemyController.trackTarget(deltaTime);
 
         if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
     }

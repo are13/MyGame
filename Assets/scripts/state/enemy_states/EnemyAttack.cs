@@ -19,11 +19,13 @@ public class EnemyAttack : EnemyStateBase
         timer = enemyController.attackDuration;
     }
 
+    //attack -> track/idle
     public override void onFixedUpdate(float deltaTime)
     {
         timer -= deltaTime;
         if (timer > 0f) return;
 
+        enemyController.updateTrackDetection();
         stateMachine.changeState(enemyController.hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
     }
 

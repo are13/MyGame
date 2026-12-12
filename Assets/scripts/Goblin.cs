@@ -122,7 +122,8 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         return true;
     }
 
-    public override void moveToTarget(float deltaTime)
+    //********changed********* 移动动作沿用老名字 trackTarget（TRACK 状态每物理帧调），deltaTime 由状态机传进来
+    public override void trackTarget(float deltaTime)
     {
         if (isAttackState) return;
 

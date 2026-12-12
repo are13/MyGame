@@ -116,7 +116,10 @@ public abstract class enemy : LivingEntity
     {
 
         base.FixedUpdate();
-        // updateTargetDetection();
+
+        //********changed********* 检测必须在"所有状态"下都跑：只放在 TRACK 里的话，isTargetDetected 初始为 false，
+        // 永远进不了 TRACK，就成了死锁（敌人再也不会追人）
+        // updateTrackDetection();
 
         stateMachine.FixedUpdate(Time.fixedDeltaTime);
     }
@@ -234,7 +237,7 @@ public abstract class enemy : LivingEntity
         Player found = FindFirstObjectByType<Player>();
         float sqrDistance = (found.transform.position - transform.position).sqrMagnitude;
 
-        print("f");
+        // print("f");
         isTargetDetected = sqrDistance <= detectRange * detectRange;
         if (isTargetDetected) this.player = found;
         return;
@@ -292,12 +295,12 @@ public abstract class enemy : LivingEntity
         base.releaseToPool();
     }
 
-    public virtual void trackTarget() { }
     public virtual bool hasTarget => player != null && isTargetDetected;
 
     public virtual float getSearchInterval() => searchGap;
     public virtual void updatePath(float deltaTime) { }
-    public virtual void moveToTarget(float deltaTime) { }
+
+    public virtual void trackTarget(float deltaTime) { }
     public virtual bool beginWander() { return false; }
     public virtual bool tryWander(float deltaTime) { return false; }
     public virtual void onWanderExit() { }

@@ -6,8 +6,8 @@ public class EnemyIdle : EnemyStateBase
 
     float idleTimer;
 
-    public EnemyIdle(enemy enemy) : base(enemy){}
-    
+    public EnemyIdle(enemy enemy) : base(enemy) { }
+
     public override void onEnter()
     {
         enemyController.stopMove();
@@ -17,6 +17,7 @@ public class EnemyIdle : EnemyStateBase
         // idleTimer = Mathf.Max(0.1f, enemyController.wanderGap);
     }
 
+    //idle -> track/wander
     public override void onFixedUpdate(float deltaTime)
     {
 
@@ -45,6 +46,6 @@ public class EnemyIdle : EnemyStateBase
 
     public override void onExit()
     {
-        
+
     }
 }
