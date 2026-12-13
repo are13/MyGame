@@ -29,6 +29,7 @@ public class GameManager : MonoBehaviour
     public GameSaveManager gameSaveManager;
     public GameObjPoolManager gameObjPoolManager;
     public GameSettingsManager gameSettingsManager;
+    public MusicManager musicManager;
 
     public GameObject frozenUI;
 
@@ -62,6 +63,7 @@ public class GameManager : MonoBehaviour
     public void shouldFrozen(bool isShowFrozenUI = false)
     {
         onGameFrozen?.Invoke();
+        musicManager.duck(0.5f); 
         frozenUI.SetActive(isShowFrozenUI);
         isFrozen = true;
         print($"is frozen : {isFrozen}");
@@ -77,6 +79,7 @@ public class GameManager : MonoBehaviour
     public void shouldResume()
     {
         onGameResume?.Invoke();
+        musicManager.unduck();
         frozenUI.SetActive(false);
         isFrozen = false;
 

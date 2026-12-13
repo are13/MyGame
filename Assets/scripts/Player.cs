@@ -48,7 +48,6 @@ public class Player : LivingEntity, IAttackAble
     static readonly int isWalking = Animator.StringToHash("isWalking");
     static readonly int isAttacking = Animator.StringToHash("isAttacking");
     static readonly int isCharging = Animator.StringToHash("isCharging");
-    //********changed********* 从 LivingEntity 下放：Player 没有代码状态机，受击表现仍然由控制器的 isHurting 过渡驱动
     static readonly int isHurting = Animator.StringToHash("isHurting");
     // Vector2 selecting = new Vector2();
 
@@ -386,7 +385,6 @@ public class Player : LivingEntity, IAttackAble
         }
     }
 
-    //********changed********* 从 LivingEntity 下放：受击动画播完的事件（player 的 hurt 复用 fly/hurt.anim）
     public void endHurting()
     {
         playerAnime.SetBool(isHurting, false);
@@ -427,7 +425,6 @@ public class Player : LivingEntity, IAttackAble
         hasDie = false;
         currentHealth = maxHealth;
         setHealth(maxHealth);
-        //********changed********* 复活时能量回满
         power.refill();
         transform.position = Vector2.zero;
     }
@@ -496,10 +493,7 @@ public class Player : LivingEntity, IAttackAble
     }
 
     public ItemStorer getIventory() => storer;
-    //********changed********* 转发到 PowerSystem，外部接口保持原样
     public float getCurrentPower => power.current;
-
-    //********changed********* 鼠标瞄准方向（世界空间、已归一化）：符卡这类需要方向的左键道具用它
     public Vector2 getAimDirection()
     {
         var cam = Camera.main;
@@ -508,7 +502,6 @@ public class Player : LivingEntity, IAttackAble
         var mouseWorld = (Vector2)cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         var dir = mouseWorld - (Vector2)transform.position;
 
-        // 鼠标正好压在角色身上时给个兜底方向，避免 0 向量
         return dir.sqrMagnitude < 1e-4f ? (Vector2)transform.right : dir.normalized;
     }
 }

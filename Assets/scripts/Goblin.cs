@@ -70,7 +70,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     public override void dealDamage()
     {
-        print("ff");
+        // print("ff");
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
         foreach (var e in livingEnetities)
         {

@@ -21,7 +21,6 @@ public class AudioDataInitializer : MonoBehaviour
         read.Clear();
 
         AudioLoadData[] datas = Resources.LoadAll<AudioLoadData>(resourcePath);
-        Debug.Log($"{datas.Length} audios loaded");
 
         if (datas.Length == 0)
         {
@@ -49,6 +48,7 @@ public class AudioDataInitializer : MonoBehaviour
 
             read.Add(data.id, data);
         }
+        Debug.Log($"{read.Count} audios loaded");
     }
 
     public static AudioLoadData get(string id)
