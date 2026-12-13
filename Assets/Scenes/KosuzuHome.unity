@@ -2386,6 +2386,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 532419523}
   m_CullTransparentMesh: 1
+--- !u!1 &541607262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 541607264}
+  - component: {fileID: 541607263}
+  m_Layer: 0
+  m_Name: gameSettingsManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &541607263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 541607262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b82eaa71dab81344c96a4dbaf77622d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameSettingsManager
+  settingFrame: {fileID: 1336172388}
+  resume: {fileID: 1877551183}
+  quit: {fileID: 1422845985}
+--- !u!4 &541607264
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 541607262}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1287587938}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &700132989
 GameObject:
   m_ObjectHideFlags: 0
@@ -2522,11 +2569,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &746591713 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5515787225678914645, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
-  m_PrefabInstance: {fileID: 263263000}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &782776292
 GameObject:
   m_ObjectHideFlags: 0
@@ -3214,7 +3256,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
   m_PrefabInstance: {fileID: 263263000}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 746591713}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a2945d777a5e13043942e79c7dbd3e50, type: 3}
@@ -3761,19 +3803,7 @@ MonoBehaviour:
   CELL_SIZE: 3
   onGameFrozen:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 746591713}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   onGameResume:
     m_PersistentCalls:
       m_Calls: []
@@ -3786,6 +3816,7 @@ MonoBehaviour:
   itemEntityManager: {fileID: 820561079}
   gameSaveManager: {fileID: 1413324373}
   gameObjPoolManager: {fileID: 1617595872}
+  gameSettingsManager: {fileID: 541607263}
   frozenUI: {fileID: 1786130812}
   player: {fileID: 1034067867}
   isFrozen: 0
@@ -3810,6 +3841,7 @@ Transform:
   - {fileID: 1129247026}
   - {fileID: 1413324374}
   - {fileID: 1617595873}
+  - {fileID: 541607264}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1299157709
@@ -3985,7 +4017,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1336172389
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4326,7 +4358,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1422845986}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 541607263}
+        m_TargetAssemblyTypeName: GameSettingsManager, Assembly-CSharp
+        m_MethodName: onQuit
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1422845986
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5230,7 +5274,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Game Stopped
+  m_text: Game Paused
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5488,7 +5532,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1877551184}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 541607263}
+        m_TargetAssemblyTypeName: GameSettingsManager, Assembly-CSharp
+        m_MethodName: onResume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1877551184
 MonoBehaviour:
   m_ObjectHideFlags: 0
