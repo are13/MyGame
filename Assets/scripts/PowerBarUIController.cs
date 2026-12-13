@@ -2,14 +2,8 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>
-/// 能量条 UI：监听 PowerSystem.onPowerChanged，驱动 Image.fillAmount 和文字。
-/// 用法：把这个脚本挂到一个 UI 物体上（自带一个 "powerFill" 的 Image 子物体 + 一个 "powerText" 的 TMP 子物体），
-/// fill / text 留空会在子物体里按名字自动找；player 留空会自动找场景里的 Player。
-/// </summary>
 public class PowerBarUIController : MonoBehaviour
 {
-    [Header("引用（留空会在子物体里自动找）")]
     public Image fill;
     public TextMeshProUGUI text;
     public Player player;
@@ -39,7 +33,6 @@ public class PowerBarUIController : MonoBehaviour
         refresh();
     }
 
-    //********changed********* 解绑时要记住绑的是哪个 PowerSystem，否则 player 被销毁后拿不回引用来 RemoveListener
     void OnDisable() => unbind();
 
     public void bind()
@@ -77,7 +70,6 @@ public class PowerBarUIController : MonoBehaviour
         }
     }
 
-    /// <summary>手动同步一次当前数值。用于"事件已经发过、但本组件还没绑上"的时机（例如 Player.Start 里的 power.init）。</summary>
     public void refresh()
     {
         var p = power;

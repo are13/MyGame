@@ -11,17 +11,4 @@ public class ItemData : MonoBehaviour
         
         this.s = s;
     }
-
-    
-
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

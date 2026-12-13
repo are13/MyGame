@@ -24,6 +24,11 @@ public class ZoneManager : MonoBehaviour
     public BoxCollider2D box;
     public GameObject[] scales;
     public float offset = 2.5f;
+
+    [Header("Music")]
+    public AudioLoadData battleMusic;
+    bool isBattleMusicPlaying; 
+
     Vector3Int minP, maxP;
     // public int total;
     WaveSpawnData currentWave;
@@ -47,7 +52,6 @@ public class ZoneManager : MonoBehaviour
         // left = total;
         minP = ground.WorldToCell(box.bounds.min);
         maxP = ground.WorldToCell(box.bounds.max);
-        var cell = new Vector3Int(10, 10, 0);
         startPoint = new List<Vector3> { new Vector2(0, -offset), new Vector2(offset, 0), new Vector2(0, offset), new Vector2(-offset, 0) };
 
         waveController = new WaveController(new List<WaveSpawnData>(waveDatas));
@@ -113,8 +117,26 @@ public class ZoneManager : MonoBehaviour
                 door.SetActive(true);
             }
 
+            beginBattleMusic();                       
+
             moveNextWave();
         }
+    }
+
+    void beginBattleMusic()
+    {
+        if (isBattleMusicPlaying || battleMusic == null) return;
+
+        isBattleMusicPlaying = true;
+        GameManager.manager.musicManager.request(this, battleMusic);
+    }
+
+    void endBattleMusic()
+    {
+        if (!isBattleMusicPlaying) return;
+
+        isBattleMusicPlaying = false;
+        GameManager.manager.musicManager.release(this);
     }
 
     void spawnWave()
@@ -212,6 +234,8 @@ public class ZoneManager : MonoBehaviour
     public void onFinishedZone()
     {
 
+        endBattleMusic();                               //********changed********* 清完怪 → 回落场景曲
+
         isFinished = true;
 
         foreach (GameObject door in doors)
@@ -228,6 +252,8 @@ public class ZoneManager : MonoBehaviour
 
     public void onPlayerDie()
     {
+
+        endBattleMusic();                               //********changed********* 玩家死了别一直放战斗曲
 
         foreach (GameObject door in doors)
         {

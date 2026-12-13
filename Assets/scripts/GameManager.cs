@@ -29,6 +29,7 @@ public class GameManager : MonoBehaviour
     public GameSaveManager gameSaveManager;
     public GameObjPoolManager gameObjPoolManager;
     public GameSettingsManager gameSettingsManager;
+    public MusicManager musicManager;
 
     public GameObject frozenUI;
 
@@ -62,6 +63,7 @@ public class GameManager : MonoBehaviour
     public void shouldFrozen(bool isShowFrozenUI = false)
     {
         onGameFrozen?.Invoke();
+        musicManager.duck(0.5f); 
         frozenUI.SetActive(isShowFrozenUI);
         isFrozen = true;
         print($"is frozen : {isFrozen}");
@@ -77,9 +79,10 @@ public class GameManager : MonoBehaviour
     public void shouldResume()
     {
         onGameResume?.Invoke();
+        musicManager.unduck();
         frozenUI.SetActive(false);
         isFrozen = false;
-        
+
         StartCoroutine(Fade(0.5f, 0, true));
         gameSettingsManager.closeFrame();
     }
@@ -153,6 +156,7 @@ public class GameManager : MonoBehaviour
         fading.color = temp;
     }
 
+    //the prefab is used for creating itemEntity and storing stack info.
     public ItemStack spawnItem(LootData loot, Vector2 pos, bool isDrop = true)
     {
         // print($"passed {pos}");
@@ -168,8 +172,11 @@ public class GameManager : MonoBehaviour
             if (isDrop) temp = Instantiate<GameObject>(loot.item.preFab, pos, Quaternion.identity);
             var stack = new ItemStack(ItemDataInitializer.read[loot.item.id], amount);
 
-            temp?.GetComponent<ItemData>().create(stack);
-            itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
+            if (temp != null)
+            {
+                temp?.GetComponent<ItemData>().create(stack);
+                itemEntityManager.addNewItemEntity(new ItemEntity(temp, pos));
+            }
             return stack;
         }
 
