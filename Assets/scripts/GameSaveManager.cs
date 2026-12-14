@@ -35,7 +35,7 @@ public class GameSaveManager : MonoBehaviour
     public bool saving()
     {
 
-        if (GameManager.manager.player == null || isSaving) return false;
+        if (GameManager.manager.player == null || isSaving || SceneManager.GetActiveScene().name == "MainMenu") return false;
         GameManager.manager.dragManager.ReturnHeld();
 
         writeSave(constructSave());
@@ -64,7 +64,13 @@ public class GameSaveManager : MonoBehaviour
     public PlayingState loadingState()
     {
         if (GameManager.manager.player == null || isSaving) return null;
-        return loadSave(new PlayingState());
+
+        Player player = GameManager.manager.player;
+        var data = loadSave(new PlayingState());
+
+        player.setMaxHealth(data.player.maxHealth);
+
+        return data;
     }
 
     public PlayingState constructCurrentState()
@@ -77,6 +83,9 @@ public class GameSaveManager : MonoBehaviour
         var p = new PlayerSavingData();
         p.currenHp = player.getHealth();
         p.maxHealth = player.getMaxHealth;
+        p.power = player.getCurrentPower;
+        p.maxPower = player.maxPower;
+        p.position = player.transform.position;
         var st = player.storer;
         ItemStack iStack;
         for (int i = 0; i < st.maxCount; i++)
@@ -273,7 +282,9 @@ public class PlayerSavingData
 
     public float maxHealth;
     public float currenHp;
-    public int selected;
+    public float power;
+    public float maxPower;
+    public Vector3 position;
     public List<containerSlotData> items = new List<containerSlotData>();
 
 }

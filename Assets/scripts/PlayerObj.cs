@@ -8,6 +8,7 @@ public class PlayerObj : MonoBehaviour
     
     public static PlayerObj Instance;
     public Player player;
+    public Camera playerCam;
 
     void Awake()
     {
@@ -16,6 +17,7 @@ public class PlayerObj : MonoBehaviour
         {
             
             Instance = this;
+            DontDestroyOnLoad(gameObject);
         }else if(Instance != this)
         {
             
@@ -23,7 +25,7 @@ public class PlayerObj : MonoBehaviour
             return;
         }
 
-        
+        gameObject.SetActive(false);
     }
 
     void Update()
@@ -36,5 +38,12 @@ public class PlayerObj : MonoBehaviour
             player.titleInfo.endShow();
             player.restart();
         }
+    }
+
+    public void starts(bool b)
+    {
+        
+        player.gameObject.SetActive(b);
+        playerCam.transform.parent.gameObject.SetActive(b);
     }
 }

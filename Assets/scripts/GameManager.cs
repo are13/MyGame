@@ -34,6 +34,7 @@ public class GameManager : MonoBehaviour
     public GameObject frozenUI;
 
     [Header("Player Instance")]
+    public PlayerObj playerObj;
     public Player player;
 
     public bool isFrozen;
@@ -46,6 +47,7 @@ public class GameManager : MonoBehaviour
         if (manager == null)
         {
             manager = this;
+            // Debug.Log($"[GM] name={name}, scene={gameObject.scene.name}, parent={(transform.parent != null ? transform.parent.name : "NULL")}, activeScene={SceneManager.GetActiveScene().name}");
             DontDestroyOnLoad(gameObject);
         }
         else if (manager != this)
@@ -54,16 +56,20 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
 
-        var temp = fading.color;
-        temp.a = 0;
-        fading.color = temp;
-        dialogManager.resetBgs();
+        if (fading != null)
+        {
+            var temp = fading.color;
+            temp.a = 0;
+            fading.color = temp;
+        }
+
+        dialogManager?.resetBgs();
     }
 
     public void shouldFrozen(bool isShowFrozenUI = false)
     {
         onGameFrozen?.Invoke();
-        musicManager.duck(0.5f); 
+        musicManager.duck(0.5f);
         frozenUI.SetActive(isShowFrozenUI);
         isFrozen = true;
         print($"is frozen : {isFrozen}");
@@ -87,19 +93,20 @@ public class GameManager : MonoBehaviour
         gameSettingsManager.closeFrame();
     }
 
-    public void transformScene(String name, string point)
+    public void transformScene(String name, string point, bool isFirstIn = false)
     {
 
         if (isTranforming)
         {
             return;
         }
-        StartCoroutine(FadeAndLoad(name, point));
+        isTranforming = true;
+        StartCoroutine(FadeAndLoad(name, point, isFirstIn));
 
         // saveCurrentScene()
     }
 
-    private IEnumerator FadeAndLoad(string name, string point)
+    private IEnumerator FadeAndLoad(string name, string point, bool isFirstIn)
     {
 
         yield return StartCoroutine(Fade(0f, 1f));
@@ -116,7 +123,16 @@ public class GameManager : MonoBehaviour
 
         yield return null;
 
-        gameSaveManager.loadingScene(name);
+        while (!loading.isDone)
+        {
+
+            yield return null;
+        }
+
+        yield return null;
+        var state = gameSaveManager.loadingState();
+        name = state?.sceneName;
+
 
         foreach (var obj in SceneManager.GetActiveScene().GetRootGameObjects())
         {
@@ -126,12 +142,18 @@ public class GameManager : MonoBehaviour
             {
 
                 // print("found");
-                GameManager.manager.player.transform.position = obj.transform.position;
+                player.transform.position = obj.transform.position;
                 break;
             }
         }
+        gameSaveManager.loadingScene(name);
 
         yield return StartCoroutine(Fade(1f, 0f));
+        if(isFirstIn)
+        {
+            playerObj.gameObject.SetActive(true);
+            playerObj.starts(true);
+        }
         isTranforming = false;
     }
 
@@ -161,7 +183,7 @@ public class GameManager : MonoBehaviour
     {
         // print($"passed {pos}");
         if (loot == null || loot.item == null) return null;
-        var chanceGet = UnityEngine.Random.Range(0, 1);
+        var chanceGet = UnityEngine.Random.Range(0f, 1f);
         print("to here");
         if (chanceGet <= loot.chance)
         {
@@ -195,10 +217,21 @@ public class GameManager : MonoBehaviour
         return gameObjPoolManager.spellCardBulletPool.get(prefab, position, angle, owner, speed, damage, lifeTime);
     }
 
-    public void startGame()
+    public void onGamePlay()
     {
 
-        SceneManager.LoadScene("KosuzuHome");
+        transformScene("KosuzuHome", "p1", true);
+    }
 
+    public void onSettings()
+    {
+
+        gameSettingsManager.showFrame();
+    }
+
+    public void onGameInQuit()
+    {
+        playerObj.starts(false);
+        playerObj.gameObject.SetActive(false);
     }
 }

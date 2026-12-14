@@ -55,6 +55,7 @@ public class Player : LivingEntity, IAttackAble
     {
         base.Awake();
         DontDestroyOnLoad(transform.parent.gameObject);
+        // gameObject.SetActive(false);
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
