@@ -64,7 +64,7 @@ public class SpellCardItem : Item, ILeftClickUsable
             var direction = Maths.getDirection(angles[i]);
             var spawnPos = player.transform.position + (Vector3)(direction * muzzleOffset);
 
-            GameManager.manager.spawnSpellCardBullet(cardPrefab, spawnPos, angles[i], player, bulletSpeed, bulletDamage, bulletLifeTime);
+            GameManager.manager.spawnBullet(cardPrefab, spawnPos, angles[i], player, bulletSpeed, bulletDamage, bulletLifeTime);
         }
     }
 
@@ -77,7 +77,7 @@ public class SpellCardItem : Item, ILeftClickUsable
         prefabChecked = true;
         cardPrefab = Resources.Load<GameObject>(CARD_PREFAB_PATH);
 
-        if (cardPrefab == null) Debug.LogError($"SpellCard: 找不到弹体 prefab（Resources/{CARD_PREFAB_PATH}）");
+        if (cardPrefab == null) Debug.LogError($"SpellCard: no bullet prefab（Resources/{CARD_PREFAB_PATH}）");
 
         return cardPrefab != null;
     }

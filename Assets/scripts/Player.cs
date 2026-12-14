@@ -31,8 +31,8 @@ public class Player : LivingEntity, IAttackAble
     public Tilemap ground;
     public Tilemap obstacles;
     public float maxPower = 200;
-    //********changed********* 能量系统接入：当前值/消耗/回复都在 PowerSystem 里，Player 只负责驱动和转发
     public PowerSystem power = new PowerSystem();
+    public PlayerObj playerObj;
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;
@@ -497,7 +497,8 @@ public class Player : LivingEntity, IAttackAble
     public float getCurrentPower => power.current;
     public Vector2 getAimDirection()
     {
-        var cam = Camera.main;
+        
+        var cam = playerObj.playerCam;
         if (cam == null || Mouse.current == null) return transform.right;
 
         var mouseWorld = (Vector2)cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());

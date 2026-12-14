@@ -149,7 +149,7 @@ public class GameManager : MonoBehaviour
         gameSaveManager.loadingScene(name);
 
         yield return StartCoroutine(Fade(1f, 0f));
-        if(isFirstIn)
+        if (isFirstIn)
         {
             playerObj.gameObject.SetActive(true);
             playerObj.starts(true);
@@ -211,10 +211,11 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public SpellCardBullet spawnSpellCardBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed, float damage, float lifeTime = -1f)
+    public Bullet spawnBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed = -1, float damage = -1, float lifeTime = -1f)
     {
 
-        return gameObjPoolManager.spellCardBulletPool.get(prefab, position, angle, owner, speed, damage, lifeTime);
+
+        return gameObjPoolManager.spawnBullet(prefab, position, angle, owner, speed, damage, lifeTime);
     }
 
     public void onGamePlay()
