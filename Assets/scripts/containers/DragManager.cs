@@ -8,7 +8,7 @@ public class DragManager : MonoBehaviour
 {
 
     public Image ghost;
-    public TextMeshProUGUI ghostAmount;   // 可选：幽灵数量文字
+    public TextMeshProUGUI ghostAmount;
 
     DragData dragging;
 
@@ -51,7 +51,6 @@ public class DragManager : MonoBehaviour
     {
         var target = store.getItem(idx);
 
-        // 1) 目标空格：放下手上的整堆
         if (target == null)
         {
             store.setItem(idx, dragging.itemStack);  
@@ -59,7 +58,6 @@ public class DragManager : MonoBehaviour
             return;
         }
 
-        // 2) 同种物品：合并，装不下的继续拿在手上
         if (target.item.Equals(dragging.itemStack.item))
         {
             int space = target.item.maxStackNum - target.amount;
@@ -165,8 +163,4 @@ public class DragData
         homeIdx = idx;
         this.itemStack = itemStack;
     }
-
-    // 兼容旧字段名
-    public ItemStorer source => homeStore;
-    public int idx => homeIdx;
 }

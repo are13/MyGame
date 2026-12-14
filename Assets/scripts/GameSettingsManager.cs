@@ -24,7 +24,8 @@ public class GameSettingsManager : MonoBehaviour
     public void onQuit()
     {
         
-
+        //save
+        GameManager.manager.onGameInQuit();
     }
 
     void onVolumnChanged(float current)

@@ -139,6 +139,12 @@ public class LivingEntity : MonoBehaviour
         currentHealth = newHealth;
     }
 
+    public virtual void setMaxHealth(float maxHealth)
+    {
+        
+        this.maxHealth = maxHealth;
+    }
+
     public void setPool(IObjectPool<LivingEntity> pool) => ownPool = pool;
 
     public virtual void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
