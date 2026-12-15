@@ -83,6 +83,7 @@ public class LivingEntity : MonoBehaviour
         if (!GameManager.manager.isFrozen)
         {
 
+            // print(HurtTimer);
             HurtTimer -= Time.deltaTime;
             attackTimer -= Time.deltaTime;
         }

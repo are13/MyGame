@@ -7,7 +7,6 @@ public class cirnoBullet3 : Bullet
 
     public float scale;
     public static float dt = 25 * Mathf.Deg2Rad;
-    public Rigidbody2D rb;
 
     protected override void Start()
     {
@@ -16,7 +15,7 @@ public class cirnoBullet3 : Bullet
         lifeTime = 3000;
     }
 
-    void FixedUpdate()
+    protected override void FixedUpdateLogic()
     {
         if (scale == 0) return;
 

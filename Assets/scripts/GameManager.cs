@@ -148,12 +148,12 @@ public class GameManager : MonoBehaviour
         }
         gameSaveManager.loadingScene(name);
 
-        yield return StartCoroutine(Fade(1f, 0f));
         if (isFirstIn)
         {
             playerObj.gameObject.SetActive(true);
             playerObj.starts(true);
         }
+        yield return StartCoroutine(Fade(1f, 0f));
         isTranforming = false;
     }
 

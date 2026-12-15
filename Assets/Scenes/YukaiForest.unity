@@ -2290,6 +2290,8 @@ MonoBehaviour:
   scales:
   - {fileID: 1071108674}
   - {fileID: 293489119}
+  offset: 2.5
+  battleMusic: {fileID: 0}
 --- !u!4 &74103011
 Transform:
   m_ObjectHideFlags: 0
@@ -83789,7 +83791,7 @@ PrefabInstance:
     - target: {fileID: 3870970449535393167, guid: c698dae975ff8274b88b46477028434b, type: 3}
       propertyPath: 'unlockOnFinish.Array.data[0]'
       value: 
-      objectReference: {fileID: 1848361184}
+      objectReference: {fileID: 5616148323644267229}
     - target: {fileID: 4387927306744131283, guid: c698dae975ff8274b88b46477028434b, type: 3}
       propertyPath: m_Name
       value: commonRoom1
@@ -83863,6 +83865,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c698dae975ff8274b88b46477028434b, type: 3}
+--- !u!1 &5616148323644267229 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4999005273066124472, guid: c698dae975ff8274b88b46477028434b, type: 3}
+  m_PrefabInstance: {fileID: 5616148323644267228}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8790671975976036802
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -61,47 +61,128 @@ public class GameObjPoolManager : MonoBehaviour
 
     public Bullet spawnBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed = -1, float baseDamage = -1, float lifeTime = -1)
     {
+        // if (prefab == null)
+        // {
+        //     Debug.LogError("prefab is null");
+        //     return null;
+        // }
+
+        // if (!Bullets.TryGetValue(prefab, out var pool))
+        // {
+
+        //     pool = createBulletPool(prefab);
+        //     Bullets[prefab] = pool;
+        // }
+
+        // var t = pool.Get();
+        // t.setOwner(owner);
+        // t.onSpawn(position, angle);
+        // t.gameObject.SetActive(true);
+        // return t;
+
         if (prefab == null)
         {
-            Debug.LogError("prefab is null");
+            Debug.LogError("BulletPool: prefab is null");
             return null;
         }
 
-        if (!Bullets.TryGetValue(prefab, out var pool))
-        {
+        var bullet = getPool(prefab).Get();
+        if (bullet == null) return null;
 
-            pool = createBulletPool(prefab);
-            Bullets[prefab] = pool;
-        }
+        bullet.onSpawn(owner, position, angle, speed, baseDamage, lifeTime);
 
-        var t = pool.Get();
-        t.onSpawn(position, angle);
-        t.gameObject.SetActive(true);
-        return t;
+        return bullet;
 
     }
 
     IObjectPool<Bullet> createBulletPool(GameObject prefab)
     {
 
+        // IObjectPool<Bullet> pool = null;
+        // pool = new ObjectPool<Bullet>(
+        //     () =>
+        //     {
+        //         var go = Instantiate(prefab, entityContainer != null ? entityContainer.transform : transform);
+        //         var e = go.GetComponent<Bullet>();
+        //         if (e == null) { Debug.LogError($"{prefab.name} is not extended from LivingEntity"); Destroy(go); return null; }
+        //         e.setPool(pool);
+        //         go.SetActive(false);
+        //         return e;
+        //     },
+        //     null,
+        //     e => e.onDespawn(),
+        //     e => { if (e != null) Destroy(e.gameObject); },
+        //     true,
+        //     80
+        //     );
+        // return pool;
+
         IObjectPool<Bullet> pool = null;
+
         pool = new ObjectPool<Bullet>(
+            //create
             () =>
             {
-                var go = Instantiate(prefab, entityContainer != null ? entityContainer.transform : transform);
-                var e = go.GetComponent<Bullet>();
-                if (e == null) { Debug.LogError($"{prefab.name} is not extended from LivingEntity"); Destroy(go); return null; }
-                e.setPool(pool);
+                var go = UnityEngine.Object.Instantiate(prefab, getContainer());
+                var bullet = go.GetComponent<Bullet>();
+
+                if (bullet == null)
+                {
+                    Debug.LogError($"{prefab.name} no Bullet Component.");
+                    UnityEngine.Object.Destroy(go);
+                    return null;
+                }
+
+                bullet.setPool(pool);
                 go.SetActive(false);
-                return e;
+
+                return bullet;
             },
-            null,
-            e => e.onDespawn(),
-            e => { if (e != null) Destroy(e.gameObject); },
+            bullet =>
+            {
+                if (bullet != null) bullet.gameObject.SetActive(true);
+            },
+            bullet =>
+            {
+                if (bullet == null) return;
+
+                bullet.onDespawn();
+                bullet.gameObject.SetActive(false);
+            },
+            //destroy
+            bullet =>
+            {
+                if (bullet != null) UnityEngine.Object.Destroy(bullet.gameObject);
+            },
             true,
-            80
-            );
+            10,
+            200);
+
         return pool;
+    }
+
+    readonly Transform parent;
+    Transform container;
+
+    IObjectPool<Bullet> getPool(GameObject prefab)
+    {
+        if (Bullets.TryGetValue(prefab, out var pool)) return pool;
+
+        pool = createBulletPool(prefab);
+        Bullets[prefab] = pool;
+
+        return pool;
+    }
+
+    Transform getContainer()
+    {
+        if (container != null) return container;
+
+        var go = new GameObject("SpellCardBullets");
+        go.transform.SetParent(parent, false);
+        container = go.transform;
+
+        return container;
     }
 
 }

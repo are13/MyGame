@@ -13,6 +13,6 @@ public class SpellCardBullet : Bullet
 
         base.OnTriggerEnter2D(other);
 
-        if (other.TryGetComponent<TilemapCollider2D>(out _)) despawn();
+        if (other.TryGetComponent<TilemapCollider2D>(out _)) pool?.Release(this);
     }
 }

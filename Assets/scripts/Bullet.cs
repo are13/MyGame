@@ -6,7 +6,6 @@ using UnityEngine.Pool;
 public abstract class Bullet : MonoBehaviour
 {
     public GameObject pillPrefab;
-    public GameObject ownerObj;
     public LivingEntity owner;
     public float speed = 5f;
     public float baseDamage = 20;
@@ -21,11 +20,7 @@ public abstract class Bullet : MonoBehaviour
     protected virtual void Start()
     {
 
-        owner = ownerObj.GetComponent<LivingEntity>();
-        if (owner is Player)
-        {
-            tagToCmp = "Enemy";
-        }
+
     }
 
     protected virtual void FixedUpdate()
@@ -40,13 +35,15 @@ public abstract class Bullet : MonoBehaviour
         if (isDead) return;
 
         timer -= Time.fixedDeltaTime;
+        // print(timer);
         if (timer <= 0f)
         {
-            despawn();
+            // despawn();
+            pool?.Release(this);
             return;
         }
 
-        if (rb == null) transform.position += (Vector3)(velocity * Time.fixedDeltaTime);
+        // if (rb == null) transform.position += (Vector3)(velocity * Time.fixedDeltaTime);
     }
 
     public void setPool(IObjectPool<Bullet> pool) => this.pool = pool;
@@ -55,51 +52,71 @@ public abstract class Bullet : MonoBehaviour
         if (rb != null) rb.linearVelocity = Vector2.zero;
 
         owner = null;
-        baseDamage = 0f;
+        // baseDamage = 0f;
         timer = 0f;
     }
 
     protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
-        // print(collision.gameObject.GetComponent<Player>());
         if (collision.gameObject.CompareTag(tagToCmp))
         {
             if (collision.gameObject.TryGetComponent<IAttackAble>(out var attackAble))
             {
-                if (collision.gameObject == gameObject || attackAble is enemy) return;
+                // if (collision.gameObject == gameObject) return;
+                // print("aaasss");
                 attackAble.attack(owner, baseDamage * owner.getDamage());
-                despawn();
+                pool?.Release(this);
             }
         }
     }
 
-    public virtual void init(LivingEntity owner, Vector2 direction, float speed, float damage, float lifeTime = -1f)
-    {
-        this.owner = owner;
-        baseDamage = damage;
+    // public virtual void init(LivingEntity owner, Vector2 direction, float speed, float damage, float lifeTime = -1f)
+    // {
+    //     setOwner(owner);
+    //     baseDamage = damage;
 
+    //     if (lifeTime > 0f) this.lifeTime = lifeTime;
+
+    //     timer = this.lifeTime;
+    //     isDead = false;
+
+    //     velocity = direction.normalized * speed;
+
+    //     if (rb != null) rb.linearVelocity = velocity;
+    //     else Debug.LogWarning($"{name} no rb");
+    // }
+
+    public virtual void onSpawn(LivingEntity owner, Vector3 position, float angle, float speed, float baseDamage, float lifeTime = -1f)
+    {
+
+        setOwner(owner);
+        transform.SetPositionAndRotation(position, Quaternion.Euler(0, 0, angle));
+        if (speed > 0) this.speed = speed;
+        if (rb != null) rb.linearVelocity = Maths.getDirection(angle).normalized * speed;
+        else Debug.LogWarning($"{name} no rb");
+
+        if (baseDamage > 0) this.baseDamage = baseDamage;
         if (lifeTime > 0f) this.lifeTime = lifeTime;
 
         timer = this.lifeTime;
         isDead = false;
-
-        velocity = direction.normalized * speed;
-
-        if (rb != null) rb.linearVelocity = velocity;
-        else Debug.LogWarning($"{name} no rb");
-    }
-
-    public virtual void onSpawn(Vector3 position, float angle, float lifeTime = -1, float speed = -1, float baseDamage = -1)
-    {
-
-        transform.SetPositionAndRotation(transform.position, Quaternion.Euler(0, 0, angle));
-        rb.linearVelocity = Maths.getDirection(angle).normalized * speed;
-        if (baseDamage != -1) this.baseDamage = baseDamage;
-        if (lifeTime != -1) this.lifeTime = lifeTime;
     }
 
     protected virtual void despawn()
     {
 
+        isDead = true;
+        onDespawn();
+    }
+
+
+    public void setOwner(LivingEntity owner)
+    {
+
+        this.owner = owner;
+        if (owner is Player)
+        {
+            tagToCmp = "enemy";
+        }
     }
 }

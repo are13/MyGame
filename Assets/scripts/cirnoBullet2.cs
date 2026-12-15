@@ -23,10 +23,4 @@ public class cirnoBullet2 : Bullet
 
     // Update is called once per frame
 
-
-    void Update()
-    {
-
-
-    }
 }

@@ -179,6 +179,7 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     {
 
         if (attacker == this) return;
+        print($"owner : {attacker} , damage: {damage}");
         hurt(damage);
         // if (currentHealth <= 0) Destroy(gameObject, 0.4f);
     }
