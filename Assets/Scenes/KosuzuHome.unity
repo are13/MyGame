@@ -2179,7 +2179,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1257432151528602285, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: to
-      value: YukaiForest
+      value: AncientHell
       objectReference: {fileID: 0}
     - target: {fileID: 1257432151528602285, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: from
@@ -4592,6 +4592,7 @@ MonoBehaviour:
   gameSettingsManager: {fileID: 541607263}
   musicManager: {fileID: 1414314357}
   frozenUI: {fileID: 1786130812}
+  playerObj: {fileID: 0}
   player: {fileID: 1034067867}
   isFrozen: 0
   isTranforming: 0

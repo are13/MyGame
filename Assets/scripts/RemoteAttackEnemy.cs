@@ -15,6 +15,7 @@ public class RemoteAttackEnemy : enemy
     public override int idleAnim => Animator.StringToHash("idle");
     public override float getAttackRange() => attackRange;
 
+    [SerializeField]
     int shouldShoot = 0;
     bool isShooting = false;
 
@@ -41,7 +42,7 @@ public class RemoteAttackEnemy : enemy
         isShooting = false;
     }
 
-        public override void trackTarget(float deltaTime)
+    public override void trackTarget(float deltaTime)
     {
         if (isShooting) return;
 
@@ -71,12 +72,16 @@ public class RemoteAttackEnemy : enemy
     public override void dealDamage()
     {
         base.dealDamage();
-        if (player != null  && currentHealth > 0)
+        if (player != null && currentHealth > 0)
         {
-            
-            var angle = Maths.getAngleFromTo(transform.position,player.transform.position);
-            GameManager.manager.spawnBullet(bullet,transform.position,angle,this);
-            shouldShoot --;
+
+            var angle = Maths.getAngleFromTo(transform.position, player.transform.position);
+            GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
+            shouldShoot--;
+            if (shouldShoot <= 0)
+            {
+                onAttackFinished();
+            }
         }
     }
 }

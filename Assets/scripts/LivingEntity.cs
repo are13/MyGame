@@ -26,6 +26,7 @@ public class LivingEntity : MonoBehaviour
     protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
     protected float HurtTimer;
+    [SerializeField]
     protected float attackTimer;
     protected bool isDie = false;
 

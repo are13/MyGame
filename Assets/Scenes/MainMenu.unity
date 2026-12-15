@@ -540,6 +540,10 @@ PrefabInstance:
       value: 600
       objectReference: {fileID: 0}
     - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
+      propertyPath: playerObj
+      value: 
+      objectReference: {fileID: 145217213}
+    - target: {fileID: 3161900385744228789, guid: 615e8f3314744c64781c56db5e4e0126, type: 3}
       propertyPath: chargeSpeed
       value: 12
       objectReference: {fileID: 0}

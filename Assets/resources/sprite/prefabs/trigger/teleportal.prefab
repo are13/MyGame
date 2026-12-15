@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6458233909120900730}
   - component: {fileID: 7458416826795564140}
   - component: {fileID: 1257432151528602285}
+  - component: {fileID: 7745955544586872063}
   m_Layer: 11
   m_Name: teleportal
   m_TagString: ground
@@ -153,3 +154,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BiDirSceneTeleportal
   from: CottageStreet
   to: Level_1
+  teleportal_point: 
+--- !u!95 &7745955544586872063
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 382302209298681987}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 6e1622eef7a1e4046821cbf6b38e038f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

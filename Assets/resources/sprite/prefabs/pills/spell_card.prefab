@@ -13,9 +13,9 @@ GameObject:
   - component: {fileID: 3211460659454680702}
   - component: {fileID: 7469194348764520877}
   - component: {fileID: -1997589649982009566}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: spell_card
-  m_TagString: item
+  m_TagString: pill
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

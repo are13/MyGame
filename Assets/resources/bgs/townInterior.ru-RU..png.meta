@@ -133,7 +133,7 @@ TextureImporter:
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -142,6 +142,50 @@ TextureImporter:
       bones: []
       spriteID: 8d3a9f413cb366cf0800000000000000
       internalID: -259454219470658600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._2
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 310
+        width: 7
+        height: 26
+      alignment: 9
+      pivot: {x: 0.03451538, y: 0.49678862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e76eeb7816f6b4aae4c2dfe555168f
+      internalID: -2096811508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 310
+        width: 7
+        height: 26
+      alignment: 9
+      pivot: {x: 0.9654912, y: 0.49678862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2bc7c1e00c1a58449f6fd7104077d03
+      internalID: -2110649834
       vertices: []
       indices: 
       edges: []
@@ -162,6 +206,8 @@ TextureImporter:
     nameFileIdTable:
       townInterior.ru-RU._0: -2702545328006996366
       townInterior.ru-RU._1: -259454219470658600
+      townInterior.ru-RU._2: -2096811508
+      townInterior.ru-RU._3: -2110649834
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

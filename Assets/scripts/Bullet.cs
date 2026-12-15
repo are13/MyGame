@@ -92,7 +92,7 @@ public abstract class Bullet : MonoBehaviour
         setOwner(owner);
         transform.SetPositionAndRotation(position, Quaternion.Euler(0, 0, angle));
         if (speed > 0) this.speed = speed;
-        if (rb != null) rb.linearVelocity = Maths.getDirection(angle).normalized * speed;
+        if (rb != null) rb.linearVelocity = Maths.getDirection(angle).normalized * this.speed;
         else Debug.LogWarning($"{name} no rb");
 
         if (baseDamage > 0) this.baseDamage = baseDamage;

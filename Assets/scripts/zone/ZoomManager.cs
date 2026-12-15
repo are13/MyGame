@@ -234,7 +234,7 @@ public class ZoneManager : MonoBehaviour
     public void onFinishedZone()
     {
 
-        endBattleMusic();                               //********changed********* 清完怪 → 回落场景曲
+        endBattleMusic(); 
 
         isFinished = true;
 
@@ -253,7 +253,7 @@ public class ZoneManager : MonoBehaviour
     public void onPlayerDie()
     {
 
-        endBattleMusic();                               //********changed********* 玩家死了别一直放战斗曲
+        endBattleMusic();    
 
         foreach (GameObject door in doors)
         {

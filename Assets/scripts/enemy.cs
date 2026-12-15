@@ -230,6 +230,7 @@ public abstract class enemy : LivingEntity
     {
 
         Player found = FindFirstObjectByType<Player>();
+        if(found == null) return;
         float sqrDistance = (found.transform.position - transform.position).sqrMagnitude;
 
         // print("f");

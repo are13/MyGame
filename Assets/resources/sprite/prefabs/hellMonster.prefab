@@ -36,7 +36,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 160.9646, y: 96.846344}
+  m_AnchoredPosition: {x: 1.7, y: 7.4}
   m_SizeDelta: {x: 1.5, y: 0.25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &8257381522437224800
@@ -60,7 +60,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 99
   m_TargetDisplay: 0
 --- !u!114 &1286600285663581866
 MonoBehaviour:
@@ -192,8 +192,8 @@ GameObject:
   - component: {fileID: 4237328687282074933}
   - component: {fileID: 1036054038930022699}
   - component: {fileID: 3051542383206418358}
-  - component: {fileID: 5642256005992447181}
   - component: {fileID: 4878391824530184338}
+  - component: {fileID: 2223717489303237583}
   m_Layer: 7
   m_Name: hellMonster
   m_TagString: enemy
@@ -210,7 +210,7 @@ Transform:
   m_GameObject: {fileID: 6460865706559072892}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.09, y: 0.012899965, z: 0}
+  m_LocalPosition: {x: 98, y: 42, z: 0}
   m_LocalScale: {x: 2.9307156, y: 2.9307156, z: 0.36633945}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -350,59 +350,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
---- !u!114 &5642256005992447181
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6460865706559072892}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8855be434341a9c43b2dca6615557503, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Goblin
-  onEntityHealthChanged:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 590944495058932789}
-        m_TargetAssemblyTypeName: HealthBarUIController, Assembly-CSharp
-        m_MethodName: updateBar
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  onEntityDie:
-    m_PersistentCalls:
-      m_Calls: []
-  speed: 5
-  damage: 5
-  maxHealth: 25
-  hurtCD: 0.3
-  attackCD: 0.5
-  dieAnimationTime: 1
-  PreFab: 
-  healthBar: {fileID: 8599956927345277171}
-  doesHealthBarFollow: 1
-  HEALTH_BAR_OFFSET: 1.5
-  cameraCache: {fileID: 0}
-  selfRb: {fileID: 0}
-  animator: {fileID: 0}
-  playerObject: {fileID: 0}
-  grid: {fileID: 0}
-  obstacles: {fileID: 0}
-  ground: {fileID: 0}
-  isAttackState: 0
-  lootTable: {fileID: 11400000, guid: 569fd34ae23049644878b491be3a52e9, type: 2}
-  <attackRange>k__BackingField: 1.5
-  pathFindGap: 0.5
-  arriveDistance: 0.1
-  slashPosition: 1.19
 --- !u!95 &4878391824530184338
 Animator:
   serializedVersion: 7
@@ -425,6 +372,75 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2223717489303237583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6460865706559072892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ef7eb28ee398774abf187d60c44e12a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HellMonster
+  onEntityHealthChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 590944495058932789}
+        m_TargetAssemblyTypeName: HealthBarUIController, Assembly-CSharp
+        m_MethodName: updateBar
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onEntityDie:
+    m_PersistentCalls:
+      m_Calls: []
+  speed: 3
+  damage: 20
+  maxHealth: 80
+  hurtCD: 0.5
+  attackCD: 8
+  PreFab: 
+  healthBar: {fileID: 8599956927345277171}
+  doesHealthBarFollow: 0
+  HEALTH_BAR_OFFSET: 5
+  cameraCache: {fileID: 0}
+  selfRb: {fileID: 3051542383206418358}
+  animator: {fileID: 4878391824530184338}
+  attackTimer: 0
+  playerObject: {fileID: 0}
+  grid: {fileID: 0}
+  obstacles: {fileID: 0}
+  ground: {fileID: 0}
+  isAttackState: 0
+  lootTable: {fileID: 0}
+  searchTimer: 0
+  searchGap: 0.5
+  detectRange: 8
+  loseRange: 12
+  wanderGap: 3
+  wanderRadius: 6
+  wanderDuration: 5
+  wanderSpeedScale: 0.6
+  wanderTimer: 0
+  attackWindup: 0.3
+  attackDuration: 0.6
+  hurtStateTime: 0.2
+  dieStateTime: 2
+  bullet: {fileID: 5367658136443244001, guid: 917aee985758bf341980b2cff5421159, type: 3}
+  spawnHeight: 1.5
+  walkCD: 2
+  dirGap: 10
+  attackRange: 30
+  walkTimer: 0
+  shouldShoot: 0
 --- !u!1001 &3841959442599927845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -484,7 +500,7 @@ PrefabInstance:
     - target: {fileID: 4423121023232488464, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: entity
       value: 
-      objectReference: {fileID: 5642256005992447181}
+      objectReference: {fileID: 2223717489303237583}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -511,11 +527,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 65.7824
+      value: 8.0857
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 10.3651
+      value: 1.274
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_LocalPosition.x
@@ -547,11 +563,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: -4.99
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -20.61
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

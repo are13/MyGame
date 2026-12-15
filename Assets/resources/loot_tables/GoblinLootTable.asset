@@ -12,4 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 0}
   m_Name: GoblinLootTable
   m_EditorClassIdentifier: Assembly-CSharp::LootTable
-  loots: []
+  loots:
+  - item: {fileID: 11400000, guid: 5567ef6e27e85b04fb94149a828d7d3b, type: 2}
+    maxAmount: 2
+    minAmount: 6
+    chance: 0.854

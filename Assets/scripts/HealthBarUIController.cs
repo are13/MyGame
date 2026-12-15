@@ -29,7 +29,7 @@ public class HealthBarUIController : MonoBehaviour
 
     void Start()
     {
-        entity.onEntityHealthChanged.AddListener(updateBar);
+        entity?.onEntityHealthChanged.AddListener(updateBar);
         entity.onEntityDie.AddListener(removeObj);
         gameObject.SetActive(true);
         shownRatio = 1;
