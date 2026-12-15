@@ -36,7 +36,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 1.7, y: 7.4}
+  m_AnchoredPosition: {x: 0.02, y: 0.46}
   m_SizeDelta: {x: 1.5, y: 0.25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &8257381522437224800
@@ -307,7 +307,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -437,10 +437,12 @@ MonoBehaviour:
   bullet: {fileID: 5367658136443244001, guid: 917aee985758bf341980b2cff5421159, type: 3}
   spawnHeight: 1.5
   walkCD: 2
-  dirGap: 10
+  dirGap: 5
+  shouldShoot: 3
+  singleShootGap: 0.3
   attackRange: 30
   walkTimer: 0
-  shouldShoot: 0
+  shoot: 0
 --- !u!1001 &3841959442599927845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -563,11 +565,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -4.99
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -20.61
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

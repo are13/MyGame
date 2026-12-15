@@ -132,7 +132,7 @@ MonoBehaviour:
   pillPrefab: {fileID: 5367658136443244001}
   owner: {fileID: 0}
   speed: 5
-  baseDamage: 20
+  baseDamage: 2
   lifeTime: 2
   rb: {fileID: 1172292467574970648}
   animator: {fileID: 9178668665411010166}

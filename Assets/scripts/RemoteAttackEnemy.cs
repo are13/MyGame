@@ -1,12 +1,15 @@
 
+using System;
 using UnityEngine;
 
-public class RemoteAttackEnemy : enemy
+public class RemoteAttackEnemy : enemy, IAttackAble
 {
     public GameObject bullet;
     public float spawnHeight = 1.5f;
     public float walkCD = 2f;
     public float dirGap = 10;
+    public int shouldShoot = 3;
+    public float singleShootGap = 0.3f;
 
     public float attackRange = 30f;
 
@@ -14,10 +17,55 @@ public class RemoteAttackEnemy : enemy
     float walkTimer;
     public override int idleAnim => Animator.StringToHash("idle");
     public override float getAttackRange() => attackRange;
+    static readonly int animWalkBack = Animator.StringToHash("walk_back");
+    static readonly int animWalkRight = Animator.StringToHash("walk_right");
+    static readonly int animWalkFront = Animator.StringToHash("walk_front");
+    static readonly int animWalkLeft = Animator.StringToHash("walk_left");
 
-    [SerializeField]
-    int shouldShoot = 0;
+    public override int getMoveAnim(WalkingDirState dir)
+    {
+        switch (dir)
+        {
+            case WalkingDirState.LEFT: return animWalkLeft;
+            case WalkingDirState.RIGHT: return animWalkRight;
+            case WalkingDirState.BACK: return animWalkBack;
+            case WalkingDirState.FRONT: return animWalkFront;
+            default: return idleAnim;
+        }
+    }
     bool isShooting = false;
+    [SerializeField]
+    protected int shoot;
+    protected float singleShootTimer;
+
+    protected override void updateFixedLogic()
+    {
+        base.updateFixedLogic();
+        if (isShooting)
+        {
+            fire();
+        }
+    }
+
+    void fire()
+    {
+
+        if (singleShootTimer <= 0 && shoot > 0 && player != null && currentHealth > 0)
+        {
+
+            var angle = Maths.getAngleFromTo(transform.position, player.transform.position);
+            GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
+            shoot--;
+            singleShootTimer = singleShootGap;
+
+        }
+        else singleShootTimer -= Time.deltaTime;
+
+        if (shoot <= 0)
+        {
+            onAttackFinished();
+        }
+    }
 
     protected override void Start()
     {
@@ -32,9 +80,15 @@ public class RemoteAttackEnemy : enemy
         // print(stateMachine.currentType);
     }
 
+    public override void setAttacking()
+    {
+        if (isAttackState) return;
+        base.setAttacking();
+    }
+
     public override void onAttackFinished()
     {
-        if (shouldShoot > 0)
+        if (shoot > 0)
         {
             return;
         }
@@ -50,7 +104,7 @@ public class RemoteAttackEnemy : enemy
         if (walkTimer > 0f) return;
 
         walkTimer = walkCD;
-        if (Random.Range(0, 100) > 60) return;
+        if (UnityEngine.Random.Range(0, 100) > 60) return;
 
         walk();
     }
@@ -64,24 +118,20 @@ public class RemoteAttackEnemy : enemy
         float sign = related.magnitude <= dirGap ? -1f : 1f;
 
         selfRb.linearVelocity = related.normalized * speed * sign;
-
-        if (selfRb.linearVelocityX > 0) transform.eulerAngles = new Vector3(0, 180, 0);
-        else transform.eulerAngles = new Vector3(0, 0, 0);
     }
 
     public override void dealDamage()
     {
         base.dealDamage();
-        if (player != null && currentHealth > 0)
-        {
 
-            var angle = Maths.getAngleFromTo(transform.position, player.transform.position);
-            GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
-            shouldShoot--;
-            if (shouldShoot <= 0)
-            {
-                onAttackFinished();
-            }
-        }
+        isShooting = true;
+        shoot = shouldShoot;
+
+    }
+
+    public void attack(LivingEntity attacker, float damage)
+    {
+        
+        hurt(damage);
     }
 }

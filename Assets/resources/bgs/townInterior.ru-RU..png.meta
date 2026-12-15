@@ -190,6 +190,182 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._4
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 242
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7a8a5165f7e684b81fca3ed38b593d
+      internalID: -399659252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._5
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 224
+        width: 31
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c066d19ad80d9a745ab039a08aaf1aea
+      internalID: 1603540784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 163
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4dfc5bb546aa0749985796467e85674
+      internalID: -1605557312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 175
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6fbe93dfa6e1534d9a85ae18f6edb62
+      internalID: 1329134383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._8
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 464
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c7d5d6bac71b241860115d52b626b4
+      internalID: 969996032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 399
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d83a487654baa4a8643225f5c8e77b
+      internalID: -549731442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._10
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 306
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 860b1e3fa983ebc4684ca5a56fb28d58
+      internalID: -1640603190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 271
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad2cfc7639b7294fb840a52747d87b2
+      internalID: -762554494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -206,8 +382,16 @@ TextureImporter:
     nameFileIdTable:
       townInterior.ru-RU._0: -2702545328006996366
       townInterior.ru-RU._1: -259454219470658600
+      townInterior.ru-RU._10: -1640603190
+      townInterior.ru-RU._11: -762554494
       townInterior.ru-RU._2: -2096811508
       townInterior.ru-RU._3: -2110649834
+      townInterior.ru-RU._4: -399659252
+      townInterior.ru-RU._5: 1603540784
+      townInterior.ru-RU._6: -1605557312
+      townInterior.ru-RU._7: 1329134383
+      townInterior.ru-RU._8: 969996032
+      townInterior.ru-RU._9: -549731442
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
