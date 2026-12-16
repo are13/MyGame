@@ -27,6 +27,14 @@ public class EnemyIdle : EnemyStateBase
             stateMachine.changeState(EnemyStateTypes.TRACK);
             return;
         }
+        if (enemyController is Hecatia hecatia)
+        {
+            if (hecatia.canSpawn())
+            {
+                stateMachine.changeState(EnemyStateTypes.SPAWN_BALL);
+                return;
+            }
+        }
 
         enemyController.searchTimer -= deltaTime;
         if (enemyController.searchTimer <= 0f)
@@ -38,6 +46,7 @@ public class EnemyIdle : EnemyStateBase
         // idleTimer -= deltaTime;
         enemyController.wanderTimer -= deltaTime;
         if (enemyController.wanderTimer <= 0f) stateMachine.changeState(EnemyStateTypes.WANDER);
+
     }
 
     public override void onUpdate(float deltaTime)

@@ -47,7 +47,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
         }
     }
 
-    void fire()
+    protected virtual void fire()
     {
 
         if (singleShootTimer <= 0 && shoot > 0 && player != null && currentHealth > 0)

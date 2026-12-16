@@ -11,7 +11,7 @@ public abstract class Bullet : MonoBehaviour
     public float baseDamage = 20;
     public float lifeTime = 2f;
     public Rigidbody2D rb;
-    string tagToCmp = "Player";
+    protected string tagToCmp = "Player";
     protected float timer;
     protected bool isDead;
     protected Vector2 velocity;
@@ -26,7 +26,7 @@ public abstract class Bullet : MonoBehaviour
     protected virtual void FixedUpdate()
     {
 
-        if (GameManager.manager.isFrozen) return;
+        // if (GameManager.manager.isFrozen) return;
         FixedUpdateLogic();
     }
 
@@ -110,7 +110,7 @@ public abstract class Bullet : MonoBehaviour
     }
 
 
-    public void setOwner(LivingEntity owner)
+    public virtual void setOwner(LivingEntity owner)
     {
 
         this.owner = owner;

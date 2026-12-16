@@ -1,10 +1,5 @@
-using System.Collections.Generic;
-using NUnit.Framework;
-using Unity.VisualScripting;
-using UnityEditor.Rendering;
+
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 
 public abstract class enemy : LivingEntity
@@ -142,9 +137,10 @@ public abstract class enemy : LivingEntity
 
     bool isReleased;
 
-    public virtual void beginAttack()
+    //attack point
+    public virtual bool beginAttack()
     {
-
+        return !hasAttackAnimation;
     }
 
     //attack

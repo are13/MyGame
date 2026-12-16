@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: e9df61811629f714a96ae51ca7e06a9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3411328785721398298
+    second: blessing_0
+  - first:
+      213: -1463532227117936618
+    second: blessing_1
+  - first:
+      213: -5303701462995687562
+    second: blessing_2
+  - first:
+      213: -4939411581952926374
+    second: blessing_3
+  - first:
+      213: 5614786335344468893
+    second: blessing_4
+  - first:
+      213: -2170207802458678340
+    second: blessing_5
+  - first:
+      213: 2333623060254902461
+    second: blessing_6
+  - first:
+      213: -5130122033033071657
+    second: blessing_7
+  - first:
+      213: 275514159630922415
+    second: blessing_8
+  - first:
+      213: 52585699607246453
+    second: blessing_9
+  - first:
+      213: 7360313275915674442
+    second: blessing_10
+  - first:
+      213: -635112167162274576
+    second: blessing_11
+  - first:
+      213: 1535441203953441824
+    second: blessing_12
+  - first:
+      213: 2057892102017918592
+    second: blessing_13
+  - first:
+      213: 2380823232062133522
+    second: blessing_14
+  - first:
+      213: -4011703413088430135
+    second: blessing_15
+  - first:
+      213: 2324284178609589690
+    second: blessing_16
+  - first:
+      213: -8328329231701277889
+    second: blessing_17
+  - first:
+      213: -5524157870960448569
+    second: blessing_18
+  - first:
+      213: -6892926679248197801
+    second: blessing_19
+  - first:
+      213: 698573067338080688
+    second: blessing_20
+  - first:
+      213: 4416956658961812812
+    second: blessing_21
+  - first:
+      213: -4821988423459910185
+    second: blessing_22
+  - first:
+      213: -1818142969103369396
+    second: blessing_23
+  - first:
+      213: -5532592204684708509
+    second: blessing_24
+  - first:
+      213: -1497260601329018666
+    second: blessing_25
+  - first:
+      213: -2987580234479792408
+    second: blessing_26
+  - first:
+      213: -551732055468385941
+    second: blessing_27
+  - first:
+      213: -6568158716906112131
+    second: blessing_28
+  - first:
+      213: 5734444720324625882
+    second: blessing_29
+  - first:
+      213: -432739058101256385
+    second: blessing_30
+  - first:
+      213: 4343489830549194493
+    second: blessing_31
+  - first:
+      213: 3481760747277246710
+    second: blessing_32
+  - first:
+      213: 5169597731997199292
+    second: blessing_33
+  - first:
+      213: -6519628868981499932
+    second: blessing_34
+  - first:
+      213: 6242469875633256870
+    second: blessing_35
+  - first:
+      213: 3405982870131636013
+    second: blessing_36
+  - first:
+      213: 1250020253032055443
+    second: blessing_37
+  - first:
+      213: 2510119532144263894
+    second: blessing_38
+  - first:
+      213: -1710008445197779812
+    second: blessing_39
+  - first:
+      213: 8893551027077119157
+    second: blessing_40
+  - first:
+      213: -1537935224022037928
+    second: blessing_41
+  - first:
+      213: 5503559622556225445
+    second: blessing_42
+  - first:
+      213: -7774328958054761729
+    second: blessing_43
+  - first:
+      213: 2576662245603702872
+    second: blessing_44
+  - first:
+      213: -886352461187061499
+    second: blessing_45
+  - first:
+      213: 7622005336659228323
+    second: blessing_46
+  - first:
+      213: 9060314756936019729
+    second: blessing_47
+  - first:
+      213: -7874798410688175718
+    second: blessing_48
+  - first:
+      213: -4162647093620156299
+    second: blessing_49
+  - first:
+      213: 4470923793004423860
+    second: blessing_50
+  - first:
+      213: 248438984768590326
+    second: blessing_51
+  - first:
+      213: -8722958678940878909
+    second: blessing_52
+  - first:
+      213: -4146496566372929812
+    second: blessing_53
+  - first:
+      213: -1494318559283729398
+    second: blessing_54
+  - first:
+      213: 5448034960777196591
+    second: blessing_55
+  - first:
+      213: -5658686237409599108
+    second: blessing_56
+  - first:
+      213: 6479499979474272033
+    second: blessing_57
+  - first:
+      213: -1786571293811576467
+    second: blessing_58
+  - first:
+      213: 7945593154932453092
+    second: blessing_59
+  - first:
+      213: 3222411290684707085
+    second: blessing_60
+  - first:
+      213: -6288784910366117926
+    second: blessing_61
+  - first:
+      213: -8581611951211259058
+    second: blessing_62
+  - first:
+      213: 3438314906380434912
+    second: blessing_63
+  - first:
+      213: -1869593563294564991
+    second: blessing_64
+  - first:
+      213: 713618950363380597
+    second: blessing_65
+  - first:
+      213: 114301087898736724
+    second: blessing_66
+  - first:
+      213: 5241693447755730500
+    second: blessing_67
+  - first:
+      213: -2772989752733963863
+    second: blessing_68
+  - first:
+      213: -9899673010008003
+    second: blessing_69
+  - first:
+      213: -5185539147841442669
+    second: blessing_70
+  - first:
+      213: -4496367820334697416
+    second: blessing_71
+  - first:
+      213: -5871784296445782080
+    second: blessing_72
+  - first:
+      213: -8696952291789281804
+    second: blessing_73
+  - first:
+      213: 9090969702353543753
+    second: blessing_74
+  - first:
+      213: 7466917509783493955
+    second: blessing_75
+  - first:
+      213: 8728167322925604243
+    second: blessing_76
+  - first:
+      213: -5230474248595260778
+    second: blessing_77
+  - first:
+      213: -8873756683723203478
+    second: blessing_78
+  - first:
+      213: -1612625669429183845
+    second: blessing_79
+  - first:
+      213: 7170288750930377006
+    second: blessing_80
+  - first:
+      213: 5244091036563745348
+    second: blessing_81
+  - first:
+      213: 4010680562173540175
+    second: blessing_82
+  - first:
+      213: -1693832615102263076
+    second: blessing_83
+  - first:
+      213: -4225674118561167280
+    second: blessing_84
+  - first:
+      213: 7311908934958683731
+    second: blessing_85
+  - first:
+      213: -8476688679854126862
+    second: blessing_86
+  - first:
+      213: -1627754667251394767
+    second: blessing_87
+  - first:
+      213: -247495827434183199
+    second: blessing_88
+  - first:
+      213: -2899178097627583118
+    second: blessing_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blessing_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a141df4e479775f20800000000000000
+      internalID: 3411328785721398298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6109c4d813d70bbe0800000000000000
+      internalID: -1463532227117936618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_2
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6772c6f9e977566b0800000000000000
+      internalID: -5303701462995687562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_3
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dde3a165fa37bb0800000000000000
+      internalID: -4939411581952926374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_4
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93acef6c6abbed40800000000000000
+      internalID: 5614786335344468893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_5
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb5bad708fd1e1e0800000000000000
+      internalID: -2170207802458678340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_6
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8472a2fc1b26020800000000000000
+      internalID: 2333623060254902461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_7
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3b8a601352ec8b0800000000000000
+      internalID: -5130122033033071657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_8
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2346f1ba2d2d300800000000000000
+      internalID: 275514159630922415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_9
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576fa594a62dab000800000000000000
+      internalID: 52585699607246453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_10
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43ab868de5152660800000000000000
+      internalID: 7360313275915674442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc93c359d0af27f0800000000000000
+      internalID: -635112167162274576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_12
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c942fc3abfe4510800000000000000
+      internalID: 1535441203953441824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_13
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0862cdea6f91f8c10800000000000000
+      internalID: 2057892102017918592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_14
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2159f0c8d126a0120800000000000000
+      internalID: 2380823232062133522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_15
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c754ae20019358c0800000000000000
+      internalID: -4011703413088430135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_16
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdc5175524814020800000000000000
+      internalID: 2324284178609589690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_17
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3381fb60b4db6c80800000000000000
+      internalID: -8328329231701277889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_18
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb69324faf3653b0800000000000000
+      internalID: -5524157870960448569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_19
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757299c94b76750a0800000000000000
+      internalID: -6892926679248197801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_20
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b16758e084d1b900800000000000000
+      internalID: 698573067338080688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_21
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d07b5edae2c4d30800000000000000
+      internalID: 4416956658961812812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_22
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 897
+        width: 54
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd40aca31bd41db0800000000000000
+      internalID: -4821988423459910185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_23
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 769
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b38bf3a98a4c6e0800000000000000
+      internalID: -1818142969103369396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3653ca8e3b84833b0800000000000000
+      internalID: -5532592204684708509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_25
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d898997a69a83be0800000000000000
+      internalID: -1497260601329018666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_26
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee8ad90b9bf986d0800000000000000
+      internalID: -2987580234479792408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_27
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b695c966e9ad758f0800000000000000
+      internalID: -551732055468385941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_28
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bfc62527639d4a0800000000000000
+      internalID: -6568158716906112131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_29
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5401b3717d49f40800000000000000
+      internalID: 5734444720324625882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_30
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fff619e1a9ef9f0800000000000000
+      internalID: -432739058101256385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_31
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df60863fcfc274c30800000000000000
+      internalID: 4343489830549194493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_32
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0eb56d3f2b15030800000000000000
+      internalID: 3481760747277246710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_33
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbab5f5fb91eb740800000000000000
+      internalID: 5169597731997199292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_34
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7d9fc0610a585a0800000000000000
+      internalID: -6519628868981499932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_35
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a972322745b1a650800000000000000
+      internalID: 6242469875633256870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_36
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27f24def5b744f20800000000000000
+      internalID: 3405982870131636013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_37
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39205081cc6f85110800000000000000
+      internalID: 1250020253032055443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_38
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d28a315a6cb5d220800000000000000
+      internalID: 2510119532144263894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_39
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c711d0164d448e0800000000000000
+      internalID: -1710008445197779812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_40
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcfdb00a8d3c6b70800000000000000
+      internalID: 8893551027077119157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_41
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a0b94ef0828aae0800000000000000
+      internalID: -1537935224022037928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_42
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af85ae4152906c40800000000000000
+      internalID: 5503559622556225445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_43
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffafc18b0090c1490800000000000000
+      internalID: -7774328958054761729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_44
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8587e5f19a422c320800000000000000
+      internalID: 2576662245603702872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_45
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509e625f12b03b3f0800000000000000
+      internalID: -886352461187061499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_46
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 641
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a674b7787dc6c960800000000000000
+      internalID: 7622005336659228323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_47
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 513
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fa6609444bcbd70800000000000000
+      internalID: 9060314756936019729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_48
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91ee15619817b290800000000000000
+      internalID: -7874798410688175718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_49
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5785573e58e4b36c0800000000000000
+      internalID: -4162647093620156299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_50
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baeed37089eb0e30800000000000000
+      internalID: 4470923793004423860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_51
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f19d7bb0f1a27300800000000000000
+      internalID: 248438984768590326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_52
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c771573c43d1f680800000000000000
+      internalID: -8722958678940878909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_53
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceee6fa875fa476c0800000000000000
+      internalID: -4146496566372929812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_54
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cae94003d134be0800000000000000
+      internalID: -1494318559283729398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_55
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24b8019eee4b9b40800000000000000
+      internalID: 5448034960777196591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_56
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c712fcb19de4871b0800000000000000
+      internalID: -5658686237409599108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_57
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ff6b6c6eecbe950800000000000000
+      internalID: 6479499979474272033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_58
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61737abfd2d437e0800000000000000
+      internalID: -1786571293811576467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_59
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee268970ea644e60800000000000000
+      internalID: 7945593154932453092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_60
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01587deefd48bc20800000000000000
+      internalID: 3222411290684707085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_61
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf6ac4817fb9b8a0800000000000000
+      internalID: -6288784910366117926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_62
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b5ecfc56df7e880800000000000000
+      internalID: -8581611951211259058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_63
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed7cbcb03957bf20800000000000000
+      internalID: 3438314906380434912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_64
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d78794f8edd06e0800000000000000
+      internalID: -1869593563294564991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_65
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b756987a847e900800000000000000
+      internalID: 713618950363380597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_66
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45815addb34169100800000000000000
+      internalID: 114301087898736724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_67
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e09f64b6c3eb840800000000000000
+      internalID: 5241693447755730500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_68
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a96e76038c5489d0800000000000000
+      internalID: -2772989752733963863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_69
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3098d2cc44dcdff0800000000000000
+      internalID: -9899673010008003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_70
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 385
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c67048e934908b0800000000000000
+      internalID: -5185539147841442669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_71
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 257
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834f3794a41b991c0800000000000000
+      internalID: -4496367820334697416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_72
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7d1acda4b338ea0800000000000000
+      internalID: -5871784296445782080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_73
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5616318f73e4780800000000000000
+      internalID: -8696952291789281804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_74
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9422f9c37cc992e70800000000000000
+      internalID: 9090969702353543753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_75
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d1ac9e9e1df9760800000000000000
+      internalID: 7466917509783493955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_76
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d1727bfeda02970800000000000000
+      internalID: 8728167322925604243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_77
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ab6a5126f9967b0800000000000000
+      internalID: -5230474248595260778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_78
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c1e63bf451ad480800000000000000
+      internalID: -8873756683723203478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_79
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a3ff96f7dce99e0800000000000000
+      internalID: -1612625669429183845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_80
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e293f2011abf18360800000000000000
+      internalID: 7170288750930377006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_81
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a213c6301c6c840800000000000000
+      internalID: 5244091036563745348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_82
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47fae7c8bcc8a730800000000000000
+      internalID: 4010680562173540175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_83
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0dbdbf53c4e78e0800000000000000
+      internalID: -1693832615102263076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_84
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058899a17c36b55c0800000000000000
+      internalID: -4225674118561167280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_85
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356973aaf6e197560800000000000000
+      internalID: 7311908934958683731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_86
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f848bd9e80cc5a80800000000000000
+      internalID: -8476688679854126862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_87
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1371ffc11cd0969e0800000000000000
+      internalID: -1627754667251394767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_88
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5e4623bd7b09cf0800000000000000
+      internalID: -247495827434183199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blessing_89
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 129
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27da05671ec04c7d0800000000000000
+      internalID: -2899178097627583118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blessing_0: 3411328785721398298
+      blessing_1: -1463532227117936618
+      blessing_10: 7360313275915674442
+      blessing_11: -635112167162274576
+      blessing_12: 1535441203953441824
+      blessing_13: 2057892102017918592
+      blessing_14: 2380823232062133522
+      blessing_15: -4011703413088430135
+      blessing_16: 2324284178609589690
+      blessing_17: -8328329231701277889
+      blessing_18: -5524157870960448569
+      blessing_19: -6892926679248197801
+      blessing_2: -5303701462995687562
+      blessing_20: 698573067338080688
+      blessing_21: 4416956658961812812
+      blessing_22: -4821988423459910185
+      blessing_23: -1818142969103369396
+      blessing_24: -5532592204684708509
+      blessing_25: -1497260601329018666
+      blessing_26: -2987580234479792408
+      blessing_27: -551732055468385941
+      blessing_28: -6568158716906112131
+      blessing_29: 5734444720324625882
+      blessing_3: -4939411581952926374
+      blessing_30: -432739058101256385
+      blessing_31: 4343489830549194493
+      blessing_32: 3481760747277246710
+      blessing_33: 5169597731997199292
+      blessing_34: -6519628868981499932
+      blessing_35: 6242469875633256870
+      blessing_36: 3405982870131636013
+      blessing_37: 1250020253032055443
+      blessing_38: 2510119532144263894
+      blessing_39: -1710008445197779812
+      blessing_4: 5614786335344468893
+      blessing_40: 8893551027077119157
+      blessing_41: -1537935224022037928
+      blessing_42: 5503559622556225445
+      blessing_43: -7774328958054761729
+      blessing_44: 2576662245603702872
+      blessing_45: -886352461187061499
+      blessing_46: 7622005336659228323
+      blessing_47: 9060314756936019729
+      blessing_48: -7874798410688175718
+      blessing_49: -4162647093620156299
+      blessing_5: -2170207802458678340
+      blessing_50: 4470923793004423860
+      blessing_51: 248438984768590326
+      blessing_52: -8722958678940878909
+      blessing_53: -4146496566372929812
+      blessing_54: -1494318559283729398
+      blessing_55: 5448034960777196591
+      blessing_56: -5658686237409599108
+      blessing_57: 6479499979474272033
+      blessing_58: -1786571293811576467
+      blessing_59: 7945593154932453092
+      blessing_6: 2333623060254902461
+      blessing_60: 3222411290684707085
+      blessing_61: -6288784910366117926
+      blessing_62: -8581611951211259058
+      blessing_63: 3438314906380434912
+      blessing_64: -1869593563294564991
+      blessing_65: 713618950363380597
+      blessing_66: 114301087898736724
+      blessing_67: 5241693447755730500
+      blessing_68: -2772989752733963863
+      blessing_69: -9899673010008003
+      blessing_7: -5130122033033071657
+      blessing_70: -5185539147841442669
+      blessing_71: -4496367820334697416
+      blessing_72: -5871784296445782080
+      blessing_73: -8696952291789281804
+      blessing_74: 9090969702353543753
+      blessing_75: 7466917509783493955
+      blessing_76: 8728167322925604243
+      blessing_77: -5230474248595260778
+      blessing_78: -8873756683723203478
+      blessing_79: -1612625669429183845
+      blessing_8: 275514159630922415
+      blessing_80: 7170288750930377006
+      blessing_81: 5244091036563745348
+      blessing_82: 4010680562173540175
+      blessing_83: -1693832615102263076
+      blessing_84: -4225674118561167280
+      blessing_85: 7311908934958683731
+      blessing_86: -8476688679854126862
+      blessing_87: -1627754667251394767
+      blessing_88: -247495827434183199
+      blessing_89: -2899178097627583118
+      blessing_9: 52585699607246453
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

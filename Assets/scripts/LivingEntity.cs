@@ -81,13 +81,11 @@ public class LivingEntity : MonoBehaviour
     {
 
         if (GameManager.manager.isFrozen) return;
-        if (!GameManager.manager.isFrozen)
-        {
 
-            // print(HurtTimer);
-            HurtTimer -= Time.deltaTime;
-            attackTimer -= Time.deltaTime;
-        }
+        // print(HurtTimer);
+        HurtTimer -= Time.deltaTime;
+        attackTimer -= Time.deltaTime;
+
 
         // if(isDie) afterDie();
     }
@@ -143,7 +141,7 @@ public class LivingEntity : MonoBehaviour
 
     public virtual void setMaxHealth(float maxHealth)
     {
-        
+
         this.maxHealth = maxHealth;
     }
 

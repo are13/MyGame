@@ -22,16 +22,14 @@ public class EnemyStateMachine
 
         if (!states.TryGetValue(targetType, out var next))
         {
-            Debug.LogError($"EnemyStateMachine: {targetType} 没有注册");
+            Debug.LogError($"EnemyStateMachine: {targetType} did not register!");
             return;
         }
 
         if (currentState != null)
         {
-            //********changed********* 同一状态不重入：死亡动画事件触发多次时，DIE.onEnter 也只会跑一次（不会重复掉落）
             if (currentType == targetType) return;
 
-            //********changed********* 死亡是终态，只有 isForced（onSpawn 重生）能离开
             if (currentType == EnemyStateTypes.DIE && !isForced) return;
         }
 
