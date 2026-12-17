@@ -33,7 +33,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
             default: return idleAnim;
         }
     }
-    bool isShooting = false;
+    protected bool isShooting = false;    
     [SerializeField]
     protected int shoot;
     protected float singleShootTimer;
@@ -63,7 +63,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
 
         if (shoot <= 0)
         {
-            onAttackFinished();
+            endAttack();
         }
     }
 
@@ -88,7 +88,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
 
     public override void onAttackFinished()
     {
-        if (shoot > 0)
+        if (shouldShoot > 0)
         {
             return;
         }

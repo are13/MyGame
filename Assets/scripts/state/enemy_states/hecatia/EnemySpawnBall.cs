@@ -35,5 +35,6 @@ public class EnemySpawnBall : EnemyStateBase
         
         hecatia.resetSpawn();
         hecatia.playSpawningAnim(false);
+        hecatia.resetAttackTimer();
     }
 }

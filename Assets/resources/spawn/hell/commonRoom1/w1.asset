@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawnData
   EntityData:
   - {fileID: 11400000, guid: d38ba0f770e3f7948afcbc08e27312bf, type: 2}
-  maxSpawn: 1
-  minSpawn: 1
+  - {fileID: 11400000, guid: eec1fac20f7656c4fb04e7b61cc1ddd9, type: 2}
+  maxSpawn: 5
+  minSpawn: 2

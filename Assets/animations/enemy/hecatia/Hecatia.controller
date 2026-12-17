@@ -140,22 +140,22 @@ AnimatorStateMachine:
     m_Position: {x: 500, y: -50, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -8169652232631556446}
-    m_Position: {x: 427.9731, y: 257.81857, z: 0}
+    m_Position: {x: 480, y: 180, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -5447475904348515159}
-    m_Position: {x: 437.9731, y: 267.81857, z: 0}
+    m_Position: {x: 230, y: 190, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 3948775055087546017}
-    m_Position: {x: 447.9731, y: 277.81857, z: 0}
+    m_Position: {x: 720, y: 270, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 7890526705230900346}
-    m_Position: {x: 457.9731, y: 287.81857, z: 0}
+    m_Position: {x: 300, y: 390, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 2387716982936280747}
-    m_Position: {x: 467.9731, y: 297.81857, z: 0}
+    m_Position: {x: 690, y: 10, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -2933452772765499247}
-    m_Position: {x: 477.9731, y: 307.81857, z: 0}
+    m_Position: {x: 700, y: 370, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 7874727200660440586}
     m_Position: {x: 487.9731, y: 317.81857, z: 0}
@@ -255,7 +255,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: idle
-  m_Speed: 1
+  m_Speed: 0.4
   m_CycleOffset: 0
   m_Transitions: []
   m_StateMachineBehaviours: []

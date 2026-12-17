@@ -13,6 +13,7 @@ public class EnemyAttack : EnemyStateBase
         {
             enemyController.dealDamage();
             timer = 0.05f;
+            stateMachine.changeState(EnemyStateTypes.IDLE);
             return;
         }
 

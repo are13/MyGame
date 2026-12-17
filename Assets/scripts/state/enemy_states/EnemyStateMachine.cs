@@ -17,7 +17,7 @@ public class EnemyStateMachine
         states[state] = enemyState;
     }
 
-    public void changeState(EnemyStateTypes targetType, bool isForced=false)
+    public void changeState(EnemyStateTypes targetType, bool isForced = false)
     {
 
         if (!states.TryGetValue(targetType, out var next))
@@ -32,6 +32,12 @@ public class EnemyStateMachine
 
             if (currentType == EnemyStateTypes.DIE && !isForced) return;
         }
+
+    //     UnityEngine.Debug.Log(
+    //     $"[FSM] {currentType} -> {targetType}\n" +
+    //     $"Frame: {Time.frameCount}\n" +
+    //     $"Call Stack:\n{System.Environment.StackTrace}"
+    // );
 
         currentState?.onExit();
         currentState = next;

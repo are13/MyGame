@@ -11,6 +11,7 @@ public abstract class Bullet : MonoBehaviour
     public float baseDamage = 20;
     public float lifeTime = 2f;
     public Rigidbody2D rb;
+    [SerializeField]
     protected string tagToCmp = "Player";
     protected float timer;
     protected bool isDead;
@@ -108,7 +109,6 @@ public abstract class Bullet : MonoBehaviour
         isDead = true;
         onDespawn();
     }
-
 
     public virtual void setOwner(LivingEntity owner)
     {

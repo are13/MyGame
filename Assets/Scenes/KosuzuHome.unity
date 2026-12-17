@@ -2177,6 +2177,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: test
       objectReference: {fileID: 0}
+    - target: {fileID: 382302209298681987, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1257432151528602285, guid: da4d3f1a738f40541b89ac7a5b9b3db4, type: 3}
       propertyPath: to
       value: AncientHell
@@ -5332,7 +5336,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1449476219
 Transform:
   m_ObjectHideFlags: 0

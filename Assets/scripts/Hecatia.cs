@@ -8,11 +8,12 @@ public class Hecatia : RemoteAttackEnemy
     public float rX = 20f;
     public float rY = 10f;
     public float spawnGap;
-    public float spawnTime;
+    public float spawnTime = 3f;
     public GameObject spawningAnim;
     public Color[] ballColor;
     public float ballHeight = 10f;
     public float shootSpeed = 6;
+    public override bool hasAttackAnimation => false;
     [SerializeField]
     float spawnTimer;
     [SerializeField]
@@ -21,15 +22,16 @@ public class Hecatia : RemoteAttackEnemy
     HecatiaBullet ball2;
     [SerializeField]
     HecatiaBullet shootBall;
-    float riseTime = 3f;
+    public float riseTime = 3f;
     float rose = 0;
     Vector3 riseStart;
-
+    [SerializeField]
+    bool isRising;
     protected override void Awake()
     {
         base.Awake();
+        // shoot = 0;          
         stateMachine.register(EnemyStateTypes.SPAWN_BALL, new EnemySpawnBall(this));
-        // stateMachine.register(EnemyStateTypes.THROW_BALL, new EnemyB)
     }
 
     protected override void updateFixedLogic()
@@ -41,10 +43,11 @@ public class Hecatia : RemoteAttackEnemy
             spawnTimer -= Time.deltaTime;
         }
 
-        if (stateMachine.currentType == EnemyStateTypes.ATTACK)
-        {
-            moveBall();
-        }
+    }
+
+    public override void dealDamage()
+    {
+        if (stateMachine.currentType != EnemyStateTypes.ATTACK) return;
     }
 
 
@@ -64,6 +67,7 @@ public class Hecatia : RemoteAttackEnemy
         HecatiaBullet ball = (HecatiaBullet)GameManager.manager.spawnBullet(bullet, offset, 0, this);
         if (ball == null) return;
         ball.setRevove(isRevoving);
+        ball.setOrbit(rX, rY);
         if (ball1 == null) { ball1 = ball; ball1.setColor(ballColor[1]); }
         else { ball2 = ball; ball2.setColor(ballColor[0]); }
     }
@@ -77,52 +81,73 @@ public class Hecatia : RemoteAttackEnemy
         if (shootBall == ball) shootBall = null;
     }
 
-    //returns if attack continue
     public override bool beginAttack()
     {
+//         Debug.Log(
+//     $"shootBall ID: {(shootBall != null ? shootBall.GetInstanceID() : -1)} | " +
+//     $"ball1 ID: {(ball1 != null ? ball1.GetInstanceID() : -1)} | " +
+//     $"ball2 ID: {(ball2 != null ? ball2.GetInstanceID() : -1)} | " +
+//     $"ball1 == ball2: {ball1 != null && ball2 != null && ball1 == ball2}"
+// );
 
-        if (shootBall != null) return false;
+        if (shootBall != null)
+        {
+            Debug.LogWarning("beginAttack failed: shootBall is not null!");
+            return false;
+        }
 
         if (ball1 == null) shootBall = ball2;
         else shootBall = ball1;
 
-        if (shootBall == null) return false;
+        if (shootBall == null)
+        {
+            Debug.LogWarning("beginAttack failed: no available ball!");
+            return false;
+        }
+
         shootBall.setRevove(false);
         shootBall.rb.linearVelocity = Vector2.zero;
-        return true;
 
+        riseStart = shootBall.transform.position;
+        rose = 0f;
+        isRising = true;
+
+        Debug.Log("beginAttack success!");
+
+        return true;
     }
 
-    void moveBall()
+    public void moveBall()
     {
-        if(shootBall == null) {onAttackFinished(); return;}
-        if (riseStart == null) riseStart = shootBall.transform.position;
+        if (shootBall == null) { isRising = false; endAttack(); return; }
+
         rose += Time.deltaTime;
 
         float t = Mathf.Clamp01(rose / riseTime);
         Vector3 top = transform.position + new Vector3(0f, ballHeight, 0f);
-        shootBall.transform.position = Vector3.Lerp(riseStart, top, Mathf.SmoothStep(0f, 1f, t));
+        shootBall.transform.position = Vector3.Lerp(riseStart, top, t);
 
         if (t >= 1f)
         {
-            stateMachine.changeState(EnemyStateTypes.ATTACK, false);
+            isRising = false;
+            isShooting = true;
         }
     }
 
     protected override void fire()
     {
 
-        if (shootBall == null || !hasTarget) { onAttackFinished(); return; }
+        if (shootBall == null || !hasTarget) { endAttack(); return; }
 
         shootBall.rb.linearVelocity = (player.transform.position - shootBall.transform.position).normalized * shootSpeed;
         shouldShoot--;
-        // onAttackFinished();
-        stateMachine.changeState(EnemyStateTypes.IDLE);
+        endAttack();
 
     }
 
     public override void onAttackFinished()
     {
+        if (isRising) return;
         base.onAttackFinished();
         releaseShoot();
     }
@@ -135,12 +160,22 @@ public class Hecatia : RemoteAttackEnemy
         shootBall = null;
     }
 
+    // public override void setAttacking()
+    // {
+    //     if (isRising)
+    //     {
+    //         return;
+    //     }
+    //     base.setAttacking();
+    // }
+
     public float getSpawnGap() => spawnGap;
     public void setSpawnGap(float newGap) => spawnGap = newGap;
     public float getSpawnTime() => spawnTime;
     public void setSpawnTime(float newTime) => spawnTime = newTime;
-    public bool canSpawn() => spawnTimer <= 0 && (ball1 == null || ball2 == null);   
+    public bool canSpawn() => spawnTimer <= 0 && (ball1 == null || ball2 == null);
     public void resetSpawn() => spawnTimer = spawnGap;
     public void playSpawningAnim(bool play) => spawningAnim.SetActive(play);
     public void resetAttackTimer() => attackTimer = attackCD;
+    public bool getIsRising() => isRising;
 }

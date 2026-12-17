@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 205aa2508af509b4a83e046bc9f650c1, type: 3}
+  m_Name: MainMenu
+  m_EditorClassIdentifier: Assembly-CSharp::AudioLoadData
+  id: MainMenu
+  priority: 0
+  clip: {fileID: 8300000, guid: d82a5def77fafc143b4c97985959cc15, type: 3}
+  loop: 1
+  volume: 0.8

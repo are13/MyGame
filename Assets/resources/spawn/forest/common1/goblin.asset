@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dae1525c0d036a842ba91618d2c0d3b0, type: 3}
   m_Name: goblin
   m_EditorClassIdentifier: Assembly-CSharp::SingleEntityData
-  entity: {fileID: 6460865706559072892, guid: 1172748bf6094a74ebc5f6522ef7b53a, type: 3}
+  entity: {fileID: 6460865706559072892, guid: 8b26117389b72af4c9e8d588c9929002, type: 3}
   maxAmount: 3
   minAmount: 1
   chance: 1

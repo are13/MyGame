@@ -41,6 +41,7 @@ public class HecatiaBullet : Bullet
                 // if (collision.gameObject == gameObject) return;
                 // print("aaasss");
                 attackAble.attack(owner, baseDamage * owner.getDamage());
+                print("collision");
                 if (!isRevoving) pool?.Release(this);
             }
         }
@@ -73,25 +74,35 @@ public class HecatiaBullet : Bullet
     public override void setOwner(LivingEntity owner)
     {
         base.setOwner(owner);
-        if(owner != null && owner.TryGetComponent<SpriteRenderer>(out var sprite))
+        if (owner != null && owner.gameObject.TryGetComponent<SpriteRenderer>(out var sprite))
         {
             ownerSprite = sprite;
         }
     }
 
+
+    public void setOrbit(float RX, float RY)
+    {
+        rX = RX;
+        rY = RY;
+    }
+
     public void setRevove(bool isRevoving)
     {
         this.isRevoving = isRevoving;
+        if(!isRevoving) rb.linearVelocity = Vector2.zero;
     }
 
     public override void onSpawn(LivingEntity owner, Vector3 position, float angle, float speed, float baseDamage, float lifeTime = -1)
     {
         base.onSpawn(owner, position, angle, speed, baseDamage, lifeTime);
         angle = startAngle;
+        transform.localScale = new Vector3(0.5f, 0.5f, 0.5f);
     }
 
     public void setColor(Color color)
     {
+        color.a = 1;
         sprite.color = color;
     }
 }

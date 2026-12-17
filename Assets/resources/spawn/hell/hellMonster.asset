@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: hellMonster
   m_EditorClassIdentifier: Assembly-CSharp::SingleEntityData
   entity: {fileID: 6460865706559072892, guid: 107e2a362f6555b4983bbf2a39142e85, type: 3}
-  maxAmount: 1
-  minAmount: 1
+  maxAmount: 4
+  minAmount: 2
   chance: 1
   spawnTime: 0

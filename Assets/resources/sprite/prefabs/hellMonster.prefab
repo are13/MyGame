@@ -437,7 +437,7 @@ MonoBehaviour:
   bullet: {fileID: 5367658136443244001, guid: 917aee985758bf341980b2cff5421159, type: 3}
   spawnHeight: 1.5
   walkCD: 2
-  dirGap: 5
+  dirGap: 2
   shouldShoot: 3
   singleShootGap: 0.3
   attackRange: 30

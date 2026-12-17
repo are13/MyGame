@@ -21,7 +21,13 @@ public class EnemyIdle : EnemyStateBase
     public override void onFixedUpdate(float deltaTime)
     {
 
-        // enemyController.searchTarget();
+        enemyController.searchTimer -= deltaTime;
+        if (enemyController.searchTimer <= 0f)
+        {
+            enemyController.searchTimer = enemyController.getSearchInterval();
+            enemyController.searchTarget();
+        }
+        
         if (enemyController.hasTarget)
         {
             stateMachine.changeState(EnemyStateTypes.TRACK);
@@ -36,12 +42,8 @@ public class EnemyIdle : EnemyStateBase
             }
         }
 
-        enemyController.searchTimer -= deltaTime;
-        if (enemyController.searchTimer <= 0f)
-        {
-            enemyController.searchTimer = enemyController.getSearchInterval();
-            enemyController.searchTarget();
-        }
+
+
 
         // idleTimer -= deltaTime;
         enemyController.wanderTimer -= deltaTime;

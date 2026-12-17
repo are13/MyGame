@@ -12,13 +12,14 @@ GameObject:
   - component: {fileID: 8577577062945499553}
   - component: {fileID: 9201108985230296900}
   - component: {fileID: 7393343394657073526}
+  - component: {fileID: 3015607537229070178}
   m_Layer: 9
   m_Name: ball2
   m_TagString: pill
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3470060670690216671
 Transform:
   m_ObjectHideFlags: 0
@@ -108,11 +109,12 @@ MonoBehaviour:
   pillPrefab: {fileID: 0}
   owner: {fileID: 0}
   speed: 5
-  baseDamage: 20
+  baseDamage: 2
   lifeTime: 1200
-  rb: {fileID: 0}
-  rX: 2
-  rY: 1
+  rb: {fileID: 7393343394657073526}
+  tagToCmp: Player
+  rX: 1
+  rY: 0.6
   ballAngleSpeed: 90
   startAngle: 0
   useSortingOrder: 1
@@ -147,3 +149,49 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!61 &3015607537229070178
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1361105166168902824}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0

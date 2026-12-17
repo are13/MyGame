@@ -1,4 +1,7 @@
 
+
+using UnityEngine;
+
 public class EnemyTrack : EnemyMoveState
 {
 
@@ -12,22 +15,30 @@ public class EnemyTrack : EnemyMoveState
 
     public override void onFixedUpdate(float deltaTime)
     {
+        enemyController.updateTrackDetection();
         if (!enemyController.hasTarget)
         {
+
+            // Debug.Log("asdadadaaefefaf");
             stateMachine.changeState(EnemyStateTypes.IDLE);
             return;
         }
 
 
-        enemyController.updateTrackDetection();
         enemyController.updatePath(deltaTime);
 
         enemyController.trackTarget(deltaTime);
 
-        if(enemyController is Hecatia hecatia)
+        if (enemyController is Hecatia hecatia)
         {
-            if(hecatia.canSpawn()) stateMachine.changeState(EnemyStateTypes.SPAWN_BALL);
-            return;
+            if (hecatia.canSpawn())
+            {
+
+                // Debug.Print($"here");
+                stateMachine.changeState(EnemyStateTypes.SPAWN_BALL);
+
+                return;
+            }
         }
         if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
     }

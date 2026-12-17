@@ -1,4 +1,6 @@
 
+using System.Diagnostics;
+
 public class EnemyAttackPoint : EnemyStateBase
 {
 
@@ -13,15 +15,10 @@ public class EnemyAttackPoint : EnemyStateBase
         {
             enemyController.stopMove();
             enemyController.playAnimation(enemyController.attackAnim, 0f);
-        }
-
-        enemyController.beginAttack();
-
-        if (!enemyController.hasAttackAnimation)
-        {
             stateMachine.changeState(EnemyStateTypes.ATTACK);
-            return;
         }
+
+        if(!enemyController.beginAttack()) stateMachine.changeState(EnemyStateTypes.IDLE);
 
         timer = enemyController.attackWindup;
     }
@@ -32,6 +29,15 @@ public class EnemyAttackPoint : EnemyStateBase
     {
         timer -= deltaTime;
         if (timer > 0f) return;
+
+        if (enemyController is Hecatia hecatia)
+        {
+            if (hecatia.getIsRising())
+            {
+                hecatia.moveBall();
+                return;
+            }
+        }
 
         stateMachine.changeState(EnemyStateTypes.ATTACK);
     }

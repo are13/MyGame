@@ -158,6 +158,7 @@ public abstract class enemy : LivingEntity
     public virtual bool canBeginAttack()
     {
         if (isAttackState) return false;
+        // print($"{this} to here");
         if (attackTimer > 0f) return false;
 
         return isTargetInAttackRange();
@@ -170,15 +171,15 @@ public abstract class enemy : LivingEntity
             stateMachine.currentType != EnemyStateTypes.ATTACK) return;
 
         isAttackState = true;
-        stateMachine.changeState(EnemyStateTypes.ATTACK);
+        if(!hasAttackAnimation) stateMachine.changeState(EnemyStateTypes.ATTACK);
     }
 
     // animation use
     // public virtual void doDamage()
     // {
-        
 
-        // dealDamage();
+
+    // dealDamage();
     // }
 
     // animation use
@@ -187,13 +188,15 @@ public abstract class enemy : LivingEntity
         if (stateMachine.currentType != EnemyStateTypes.ATTACK &&
             stateMachine.currentType != EnemyStateTypes.ATTACK_POINT) return;
 
+
         stateMachine.changeState(hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
     }
 
-    public virtual void dealDamage() {
-        
+    public virtual void dealDamage()
+    {
+
         if (stateMachine.currentType != EnemyStateTypes.ATTACK) return;
-        
+
     }
 
     public virtual void onAttackFinished()
@@ -226,7 +229,7 @@ public abstract class enemy : LivingEntity
     {
 
         Player found = FindFirstObjectByType<Player>();
-        if(found == null) return;
+        if (found == null) return;
         float sqrDistance = (found.transform.position - transform.position).sqrMagnitude;
 
         // print("f");
