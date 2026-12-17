@@ -41,7 +41,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     protected override void updateFixedLogic()
     {
         base.updateFixedLogic();
-        if (isShooting)
+        if (isShooting && shouldShoot > 0)
         {
             fire();
         }

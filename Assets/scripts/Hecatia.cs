@@ -11,16 +11,17 @@ public class Hecatia : RemoteAttackEnemy
     public float spawnTime;
     public GameObject spawningAnim;
     public Color[] ballColor;
-    public override bool hasAttackAnimation => false;
     public float ballHeight = 10f;
     public float shootSpeed = 6;
-    int curBall = 0;
     [SerializeField]
     float spawnTimer;
+    [SerializeField]
     HecatiaBullet ball1;
+    [SerializeField]
     HecatiaBullet ball2;
+    [SerializeField]
     HecatiaBullet shootBall;
-    float riseTime;
+    float riseTime = 3f;
     float rose = 0;
     Vector3 riseStart;
 
@@ -34,11 +35,13 @@ public class Hecatia : RemoteAttackEnemy
     protected override void updateFixedLogic()
     {
         base.updateFixedLogic();
+        print(stateMachine.currentType);
         if (stateMachine.currentType != EnemyStateTypes.SPAWN_BALL)
         {
             spawnTimer -= Time.deltaTime;
         }
-        else
+
+        if (stateMachine.currentType == EnemyStateTypes.ATTACK)
         {
             moveBall();
         }
@@ -47,7 +50,8 @@ public class Hecatia : RemoteAttackEnemy
 
     public void generateBall(bool isRevoving)
     {
-        if (curBall == 2 || isDie) return;
+        if (isDie) return;
+        if (ball1 != null && ball2 != null) return;
 
         var temp = (ball1 == null) ? ball2 : ball1;
         Vector3 offset = transform.position;
@@ -58,14 +62,27 @@ public class Hecatia : RemoteAttackEnemy
         else offset = new Vector3(offset.x + rX, offset.y, offset.z);
 
         HecatiaBullet ball = (HecatiaBullet)GameManager.manager.spawnBullet(bullet, offset, 0, this);
+        if (ball == null) return;
         ball.setRevove(isRevoving);
-        if (ball1 != null) { ball2 = ball; ball2.setColor(ballColor[0]); }
-        else { ball1 = ball; ball1.setColor(ballColor[1]); }
+        if (ball1 == null) { ball1 = ball; ball1.setColor(ballColor[1]); }
+        else { ball2 = ball; ball2.setColor(ballColor[0]); }
+    }
+
+    public void onBallDespawn(HecatiaBullet ball)
+    {
+        if (ball == null) return;
+
+        if (ball1 == ball) ball1 = null;
+        if (ball2 == ball) ball2 = null;
+        if (shootBall == ball) shootBall = null;
     }
 
     //returns if attack continue
     public override bool beginAttack()
     {
+
+        if (shootBall != null) return false;
+
         if (ball1 == null) shootBall = ball2;
         else shootBall = ball1;
 
@@ -78,7 +95,7 @@ public class Hecatia : RemoteAttackEnemy
 
     void moveBall()
     {
-
+        if(shootBall == null) {onAttackFinished(); return;}
         if (riseStart == null) riseStart = shootBall.transform.position;
         rose += Time.deltaTime;
 
@@ -95,11 +112,13 @@ public class Hecatia : RemoteAttackEnemy
     protected override void fire()
     {
 
-        if (shootBall == null || !hasTarget) onAttackFinished();
+        if (shootBall == null || !hasTarget) { onAttackFinished(); return; }
 
         shootBall.rb.linearVelocity = (player.transform.position - shootBall.transform.position).normalized * shootSpeed;
         shouldShoot--;
-        onAttackFinished();
+        // onAttackFinished();
+        stateMachine.changeState(EnemyStateTypes.IDLE);
+
     }
 
     public override void onAttackFinished()
@@ -111,15 +130,17 @@ public class Hecatia : RemoteAttackEnemy
     public void releaseShoot()
     {
         if (shootBall == null) return;
-        else if (shootBall == ball1) ball1 = null;
-        else ball2 = null;
+        if (shootBall == ball1) ball1 = null;
+        if (shootBall == ball2) ball2 = null;
+        shootBall = null;
     }
 
     public float getSpawnGap() => spawnGap;
     public void setSpawnGap(float newGap) => spawnGap = newGap;
     public float getSpawnTime() => spawnTime;
     public void setSpawnTime(float newTime) => spawnTime = newTime;
-    public bool canSpawn() => spawnTimer <= 0;
+    public bool canSpawn() => spawnTimer <= 0 && (ball1 == null || ball2 == null);   
     public void resetSpawn() => spawnTimer = spawnGap;
     public void playSpawningAnim(bool play) => spawningAnim.SetActive(play);
+    public void resetAttackTimer() => attackTimer = attackCD;
 }

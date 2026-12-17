@@ -14,11 +14,23 @@ public class HecatiaBullet : Bullet
     public SpriteRenderer sprite;
     public SpriteRenderer ownerSprite;
 
-
+    [SerializeField]
     bool isRevoving = false;
 
     [SerializeField]
     float angle = 0;
+
+    protected override void Start()
+    {
+        angle = startAngle;
+    }
+
+    public override void onDespawn()
+    {
+        if (owner is Hecatia hecatia) hecatia.onBallDespawn(this);
+
+        base.onDespawn();
+    }
 
     protected override void OnTriggerEnter2D(Collider2D collision)
     {
@@ -70,6 +82,12 @@ public class HecatiaBullet : Bullet
     public void setRevove(bool isRevoving)
     {
         this.isRevoving = isRevoving;
+    }
+
+    public override void onSpawn(LivingEntity owner, Vector3 position, float angle, float speed, float baseDamage, float lifeTime = -1)
+    {
+        base.onSpawn(owner, position, angle, speed, baseDamage, lifeTime);
+        angle = startAngle;
     }
 
     public void setColor(Color color)

@@ -370,8 +370,6 @@ public class Player : LivingEntity, IAttackAble
 
         // print(_damage);
         if (isImmune) return;
-
-        //********changed********* 只有真的掉血才播受击（无敌帧 / 已经死了的时候 base.hurt 会 early-return）
         float before = currentHealth;
         base.hurt(_damage);
 

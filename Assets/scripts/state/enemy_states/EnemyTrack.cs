@@ -1,9 +1,4 @@
 
-/// <summary>
-/// 追击：追一个会动的目标（玩家），所以每 pathFindGap 秒要重算一次路径。
-/// 进入攻击距离就切 ATTACK_POINT；目标丢失 → IDLE。
-/// 行走动画由 EnemyMoveState 统一处理（onEnter 播一次，方向变了才补播）。
-/// </summary>
 public class EnemyTrack : EnemyMoveState
 {
 
@@ -29,6 +24,11 @@ public class EnemyTrack : EnemyMoveState
 
         enemyController.trackTarget(deltaTime);
 
+        if(enemyController is Hecatia hecatia)
+        {
+            if(hecatia.canSpawn()) stateMachine.changeState(EnemyStateTypes.SPAWN_BALL);
+            return;
+        }
         if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
     }
 

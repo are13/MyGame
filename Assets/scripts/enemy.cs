@@ -94,8 +94,8 @@ public abstract class enemy : LivingEntity
     {
 
         base.Start();
-        playerObject = GameObject.FindGameObjectWithTag("Player");
-        player = playerObject.transform.GetComponent<Player>();
+        // playerObject = GameObject.FindGameObjectWithTag("Player");
+        // player = playerObject.transform.GetComponent<Player>();
 
         //UI
         healthBarCs.init(maxHealth, currentHealth);

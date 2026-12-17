@@ -47,7 +47,7 @@ public abstract class Bullet : MonoBehaviour
     }
 
     public void setPool(IObjectPool<Bullet> pool) => this.pool = pool;
-    public void onDespawn()
+    public virtual void onDespawn()
     {
         if (rb != null) rb.linearVelocity = Vector2.zero;
 

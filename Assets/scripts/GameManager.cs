@@ -235,4 +235,9 @@ public class GameManager : MonoBehaviour
         playerObj.starts(false);
         playerObj.gameObject.SetActive(false);
     }
+
+    public void onPlayerDie()
+    {
+        shouldFrozen();
+    }
 }
