@@ -198,10 +198,30 @@ public class Player : LivingEntity, IAttackAble, IFeetEntity
         }
         else playerAnime.SetBool(isWalking, false);
 
-        if (!isInteracting && Mouse.current.rightButton.isPressed)
+        if (!isInteracting && Mouse.current.rightButton.wasPressedThisFrame)
         {
 
             playerAnime.SetBool(isCharging, true);
+            var temp = storer.getItem(idxSelected);
+
+            if (temp != null && temp.item is IUsable usable && temp.item is not ILeftClickUsable)
+            {
+
+                // print("usable");
+
+                // temp.amount--;
+                // if (temp.amount < 0) storer.setItem(idxSelected, null);
+                usable.use(this, temp);
+                // onPlayerInventoryChange?.Invoke(inventory, new List<int> { idxSelected });
+            }
+            else if (chargeTimer <= 0)
+            {
+                charge();
+                chargeTimer = chargeCD;
+                playerAnime.SetBool(isCharging, true);
+            }
+
+
         }
 
         // if (inventory[idxSelected] != null && inventory[idxSelected].amount <= 0) inventory[idxSelected] = null;
@@ -244,15 +264,15 @@ public class Player : LivingEntity, IAttackAble, IFeetEntity
                 {
 
                     // print("usable");
-                    usable.use(this, temp);
-                    temp.amount--;
-                    if (temp.amount < 0) storer.setItem(idxSelected, null);
+
+                    // temp.amount--;
+                    // if (temp.amount < 0) storer.setItem(idxSelected, null);
                     // onPlayerInventoryChange?.Invoke(inventory, new List<int> { idxSelected });
                 }
                 else
                 {
-                    charge();
-                    chargeTimer = chargeCD;
+                    // charge();
+                    // chargeTimer = chargeCD;
                 }
 
             }
@@ -512,6 +532,16 @@ public class Player : LivingEntity, IAttackAble, IFeetEntity
         var dir = mouseWorld - (Vector2)transform.position;
 
         return dir.sqrMagnitude < 1e-4f ? (Vector2)transform.right : dir.normalized;
+    }
+
+    public void eatFood(float hpRecover, float powerRecover)
+    {
+
+        if (!isDie && power != null)
+        {
+            setHealth(currentHealth + hpRecover);
+            power.restore(powerRecover);
+        }
     }
 }
 

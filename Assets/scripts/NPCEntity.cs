@@ -7,9 +7,7 @@ public abstract class NPCEntity : MonoBehaviour, IInteractable
 
     public int id;
     public String disPlayname;
-    // ***********added**************
     [SerializeReference] public DialogContent dialogs;
-    // ***********added**************
     protected bool hasInit = false;
 
     public virtual void init()

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c38ffaf734b052f478e15f1ebdc406af, type: 3}
+  m_Name: rice
+  m_EditorClassIdentifier: Assembly-CSharp::itemLoadData
+  id: rice
+  displayName: Rice
+  description: Eat to recover your health and power
+  maxStackNum: 64
+  icon: {fileID: 3514213634008630315, guid: a58502a32fc987848a55c08a2e55d62e, type: 3}
+  type: 1
+  preFab: {fileID: 3429765052664259354, guid: b3578370797e57c4cb879459b5043151, type: 3}

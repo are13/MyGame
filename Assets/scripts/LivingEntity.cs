@@ -142,8 +142,9 @@ public class LivingEntity : MonoBehaviour
     public virtual void setHealth(float newHealth)
     {
 
-        onEntityHealthChanged?.Invoke(newHealth, newHealth - currentHealth);
-        currentHealth = newHealth;
+        float actual = Mathf.Clamp(newHealth, 0, maxHealth);
+        onEntityHealthChanged?.Invoke(actual, actual - currentHealth);
+        currentHealth = actual;
     }
 
     public virtual void setMaxHealth(float maxHealth)

@@ -811,7 +811,7 @@ MonoBehaviour:
   obstacles: {fileID: 0}
   ground: {fileID: 0}
   isAttackState: 0
-  lootTable: {fileID: 11400000, guid: d345c04772d0290448408eef6f0069b2, type: 2}
+  lootTable: {fileID: 11400000, guid: be5883ff53de7ad4c88a015743270353, type: 2}
   searchTimer: 0
   searchGap: 0.5
   detectRange: 8

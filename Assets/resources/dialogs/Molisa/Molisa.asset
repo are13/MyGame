@@ -17,6 +17,8 @@ MonoBehaviour:
   dialogs:
   - rid: 2999462676692467783
   - rid: 2999462676692467784
+  - rid: 9107529002567598191
+  - rid: 9107529002567598192
   references:
     version: 2
     RefIds:
@@ -28,7 +30,7 @@ MonoBehaviour:
         id: a04e9626-1fe0-407e-82e9-343c7db47984
         next:
           rid: 2999462676692467784
-        position: {x: 213.6, y: 188.80002}
+        position: {x: 591.2, y: -1.6000004}
         actions:
         - rid: 2999462676692467788
     - rid: 2999462676692467784
@@ -37,7 +39,7 @@ MonoBehaviour:
         id: 33976a1c-db25-40b9-9e09-28e6706e0b44
         next:
           rid: -2
-        position: {x: 547.2, y: 188.8}
+        position: {x: 870.4, y: 180}
     - rid: 2999462676692467788
       type: {class: DropItemAction, ns: , asm: Assembly-CSharp}
       data:
@@ -48,3 +50,21 @@ MonoBehaviour:
           chance: 1
         pos: []
         isHere: 1
+    - rid: 9107529002567598191
+      type: {class: DialogText, ns: , asm: Assembly-CSharp}
+      data:
+        id: 7dc5b5f4-094c-414b-803c-85704a9b3721
+        next:
+          rid: 9107529002567598192
+        position: {x: 268, y: 219.20001}
+        speaker: Molisa
+        text: Long time no see,
+    - rid: 9107529002567598192
+      type: {class: DialogText, ns: , asm: Assembly-CSharp}
+      data:
+        id: b3f47aae-2dfa-428c-8bfa-4552f271a432
+        next:
+          rid: 2999462676692467783
+        position: {x: 538.4, y: 385.6}
+        speaker: Molisa
+        text: 'Here I found something interesting, '

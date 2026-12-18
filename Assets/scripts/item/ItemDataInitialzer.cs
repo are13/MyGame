@@ -53,6 +53,11 @@ public class ItemDataInitializer : MonoBehaviour
                         construt(typeof(SpellCardItem), data);
                         break;
                     }
+                case "rice":
+                    {
+                        construt(typeof(Rice), data);
+                        break;
+                    }
             }
         }
     }
