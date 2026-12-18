@@ -521,9 +521,9 @@ MonoBehaviour:
       m_Calls: []
   speed: 5
   damage: 30
-  maxHealth: 150
+  maxHealth: 300
   hurtCD: 0.3
-  attackCD: 10
+  attackCD: 6
   PreFab: 
   healthBar: {fileID: 8599956927345277171}
   doesHealthBarFollow: 0
@@ -533,7 +533,7 @@ MonoBehaviour:
   spriteRenderer: {fileID: 4237328687282074933}
   animator: {fileID: 4865362039341736330}
   initColor: {r: 0, g: 0, b: 0, a: 0}
-  initScale: {x: 0, y: 0}
+  initScale: {x: 0, y: 0, z: 0}
   attackTimer: 0
   playerObject: {fileID: 0}
   grid: {fileID: 0}
@@ -578,7 +578,7 @@ MonoBehaviour:
   ball1: {fileID: 0}
   ball2: {fileID: 0}
   shootBall: {fileID: 0}
-  riseTime: 3
+  riseTime: 1
   isRising: 0
 --- !u!1 &7627943739070888990
 GameObject:

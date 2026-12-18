@@ -3,14 +3,13 @@ using UnityEngine;
 
 public class SpellCardItem : Item, ILeftClickUsable
 {
-    public float powerUse = 30;
+    public float powerUse = 5f;
 
     public int bulletCost = 1;
     public string bulletId = Items.SPELL_BULLET_ID;
 
     public int cardCount = 3;
     public float spreadAngle = 20f;
-
     public float bulletSpeed = 14f;
     public float bulletDamage = 8f;
     public float muzzleOffset = 1.2f;
@@ -34,7 +33,7 @@ public class SpellCardItem : Item, ILeftClickUsable
         if (!player.power.has(powerUse))
         {
 
-            Debug.Log($"SpellCard: 能量不足（{player.power.current:0}/{powerUse:0}）");
+            Debug.Log($"lack of power（{player.power.current:0}/{powerUse:0}）");
             return;
         }
 
@@ -42,7 +41,7 @@ public class SpellCardItem : Item, ILeftClickUsable
         if (storer == null || !storer.hasItem(bulletId, bulletCost))
         {
 
-            Debug.Log($"SpellCard: 符弹不足（需要 {bulletCost} 个 {bulletId}）");
+            Debug.Log($"lack of bullet（needs {bulletCost}  {bulletId}s）");
             return;
         }
 

@@ -446,7 +446,7 @@ MonoBehaviour:
   singleShootGap: 0.3
   attackRange: 30
   walkTimer: 0
-  shoot: 0
+  shoot: 2
 --- !u!1001 &3841959442599927845
 PrefabInstance:
   m_ObjectHideFlags: 0

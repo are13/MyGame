@@ -713,9 +713,9 @@ MonoBehaviour:
         m_CallState: 2
   speed: 5
   damage: 1.5
-  maxHealth: 100
+  maxHealth: 120
   hurtCD: 1
-  attackCD: 6
+  attackCD: 3
   PreFab: 
   healthBar: {fileID: 4670612106772593149}
   doesHealthBarFollow: 0

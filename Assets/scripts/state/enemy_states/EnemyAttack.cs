@@ -20,7 +20,11 @@ public class EnemyAttack : EnemyStateBase
         // }
 
         // timer = tim
-        timer = enemyController.hasAttackAnimation ? enemyController.attackDuration : 0;
+        timer = enemyController.attackDuration;
+        if (enemyController.hasAttackAnimation)
+        {
+            enemyController.playAnimation(enemyController.attackAnim);
+        }
     }
 
     //attack -> track/idle

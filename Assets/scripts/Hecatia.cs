@@ -49,6 +49,8 @@ public class Hecatia : RemoteAttackEnemy
     public override void dealDamage()
     {
         if (stateMachine.currentType != EnemyStateTypes.ATTACK) return;
+
+        base.dealDamage();
     }
 
 
@@ -141,7 +143,7 @@ public class Hecatia : RemoteAttackEnemy
         if (shootBall == null || !hasTarget) { endAttack(); return; }
 
         shootBall.rb.linearVelocity = (player.transform.position - shootBall.transform.position).normalized * shootSpeed;
-        shouldShoot--;
+        shoot--;
         endAttack();
 
     }

@@ -46,22 +46,14 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     protected virtual void fire()
     {
 
-        if (singleShootTimer <= 0 && shoot > 0 && player != null && currentHealth > 0)
+        if (player != null && currentHealth > 0)
         {
 
             var angle = Maths.getAngleFromTo(transform.position, player.transform.position);
             GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
             shoot--;
-            // singleShootTimer = singleShootGap;
-            if (shoot <= 0) isShooting = false;
 
         }
-        // else singleShootTimer -= Time.deltaTime;
-
-        // if (shoot <= 0)
-        // {
-        //     endAttack();
-        // }
     }
 
     protected override void Start()
@@ -85,7 +77,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
 
     public override void onAttackFinished()
     {
-        if (shouldShoot > 0)
+        if (shoot > 0)
         {
             return;
         }
@@ -135,7 +127,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     public override bool canAttack()
     {
 
-        if (singleShootTimer <= 0 && isShooting && shouldShoot > 0)
+        if (singleShootTimer <= 0 && shoot > 0)
         {
             singleShootTimer = singleShootGap;
             return true;
@@ -149,9 +141,10 @@ public class RemoteAttackEnemy : enemy, IAttackAble
         if (shoot <= 0 && !isShooting)
         {
             shoot = shouldShoot;
-            return true;
+            attackTimer = attackCD;
+            return base.shouldAttackEnd();
         }
 
-        return base.shouldAttackEnd();
+        return false;
     }
 }
