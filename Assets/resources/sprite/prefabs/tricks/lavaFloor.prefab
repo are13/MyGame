@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2210258422076431122}
   - component: {fileID: 8779312935881854208}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: summer_beach._0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2944968520443637242}
   - component: {fileID: 9138941618991892046}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: summer_beach._5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -192,7 +192,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5933169896774176615}
   - component: {fileID: 4977028068114420821}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: summer_beach._6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -284,9 +284,9 @@ GameObject:
   - component: {fileID: 8892684622276259814}
   - component: {fileID: 3335435822727109401}
   - component: {fileID: 5356038642069183415}
-  m_Layer: 8
+  m_Layer: 15
   m_Name: lavaFloor
-  m_TagString: Untagged
+  m_TagString: groundTrick
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -379,7 +379,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8914890637012082039}
   - component: {fileID: 2200147537004093613}
-  m_Layer: 0
+  m_Layer: 15
   m_Name: summer_beach._4
   m_TagString: Untagged
   m_Icon: {fileID: 0}

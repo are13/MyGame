@@ -2,7 +2,7 @@
 using JetBrains.Annotations;
 using UnityEngine;
 
-public class Hecatia : RemoteAttackEnemy
+public class Hecatia : RemoteAttackEnemy, IFeetEntity
 {
 
     public float rX = 20f;
@@ -16,6 +16,10 @@ public class Hecatia : RemoteAttackEnemy
     public override bool hasAttackPoint => true;
     public override bool hasAttackAnimation => false;
     [SerializeField]
+    public float riseTime = 3f;
+
+    [field: SerializeField]
+    public GameObject feetObj { set; get; }
     float spawnTimer;
     [SerializeField]
     HecatiaBullet ball1;
@@ -23,7 +27,6 @@ public class Hecatia : RemoteAttackEnemy
     HecatiaBullet ball2;
     [SerializeField]
     HecatiaBullet shootBall;
-    public float riseTime = 3f;
     float rose = 0;
     Vector3 riseStart;
     [SerializeField]

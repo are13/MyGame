@@ -13,6 +13,7 @@ TagManager:
   - zoom
   - NPC
   - Particle
+  - bodyParts
   layers:
   - Default
   - TransparentFX
@@ -29,7 +30,7 @@ TagManager:
   - camara
   - Particle
   - flyable
-  - 
+  - feet
   - 
   - 
   - 

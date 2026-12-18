@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class enemy_cirno : enemy, IAttackAble
+public class enemy_cirno : enemy, IAttackAble, IFeetEntity
 {
 
     public GameObject[] pillTypes;
@@ -11,6 +11,9 @@ public class enemy_cirno : enemy, IAttackAble
     public int minShoot = 2;
 
     public float attackRange = 30f;
+
+    [field: SerializeField]
+    public GameObject feetObj {set;get;}
 
     GameObject isReleasingIce;
     [SerializeField]

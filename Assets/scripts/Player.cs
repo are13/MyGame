@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
@@ -6,7 +7,7 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.Tilemaps;
 
-public class Player : LivingEntity, IAttackAble
+public class Player : LivingEntity, IAttackAble, IFeetEntity
 {
 
     public float chargeSpeed;
@@ -33,6 +34,8 @@ public class Player : LivingEntity, IAttackAble
     public float maxPower = 200;
     public PowerSystem power = new PowerSystem();
     public PlayerObj playerObj;
+    [field: SerializeField]
+    public GameObject feetObj { set; get; }
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;

@@ -19,7 +19,7 @@ public class LavaFloor : MonoBehaviour
             return;
         }
         
-        if(collision.gameObject.TryGetComponent<IAttackAble>(out var attackAble))
+        if(collision.gameObject.TryGetComponent<IFeetEntity>(out _) && collision.gameObject.TryGetComponent<IAttackAble>(out var attackAble))
         {
             
             attackAble.attack(null,damage);

@@ -5,11 +5,13 @@ using UnityEngine;
 using UnityEngine.Pool;
 using UnityEngine.Tilemaps;
 
-public class Goblin : enemy, IAttackAble, INearAttackable
+public class Goblin : enemy, IAttackAble, INearAttackable, IFeetEntity
 {
 
     [field: SerializeField]
     public float attackRange { set; get; }
+    [field: SerializeField]
+    public GameObject feetObj { set; get; }
 
     List<Vector3Int> path;
     public float arriveDistance = 0.1f;

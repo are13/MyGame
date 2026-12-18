@@ -294,6 +294,84 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.66893005, y: 0.44744873}
   m_EdgeRadius: 0
+--- !u!1 &6045595468668154550
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5917107205336958107}
+  - component: {fileID: 5849166231508142499}
+  m_Layer: 15
+  m_Name: feet
+  m_TagString: bodyParts
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5917107205336958107
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6045595468668154550}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.327458, y: -7.693998, z: 0}
+  m_LocalScale: {x: 1.6964219, y: 1.6964219, z: 13.571375}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 401746844196174609}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &5849166231508142499
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6045595468668154550}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.007814083, y: 0.025609657}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.10199662, y: 0.10727812}
+  m_EdgeRadius: 0
 --- !u!1 &6460865706559072892
 GameObject:
   m_ObjectHideFlags: 0
@@ -333,6 +411,7 @@ Transform:
   - {fileID: 1629405386563330422}
   - {fileID: 1105533216809534746}
   - {fileID: 7670125255356735446}
+  - {fileID: 5917107205336958107}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4237328687282074933
@@ -574,11 +653,11 @@ MonoBehaviour:
   - {r: 0.8806473, g: 0.9245283, b: 0.61925954, a: 0}
   ballHeight: 2
   shootSpeed: 6
-  spawnTimer: 0
+  riseTime: 1
+  <feetObj>k__BackingField: {fileID: 6045595468668154550}
   ball1: {fileID: 0}
   ball2: {fileID: 0}
   shootBall: {fileID: 0}
-  riseTime: 1
   isRising: 0
 --- !u!1 &7627943739070888990
 GameObject:
