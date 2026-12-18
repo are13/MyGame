@@ -41,10 +41,6 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     protected override void updateFixedLogic()
     {
         base.updateFixedLogic();
-        if (isShooting && shouldShoot > 0)
-        {
-            fire();
-        }
     }
 
     protected virtual void fire()
@@ -57,6 +53,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
             GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
             shoot--;
             // singleShootTimer = singleShootGap;
+            if (shoot <= 0) isShooting = false;
 
         }
         // else singleShootTimer -= Time.deltaTime;
@@ -125,7 +122,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
         base.dealDamage();
 
         isShooting = true;
-        shoot = shouldShoot;
+        fire();
 
     }
 
@@ -138,7 +135,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     public override bool canAttack()
     {
 
-        if (singleShootTimer <= 0)
+        if (singleShootTimer <= 0 && isShooting && shouldShoot > 0)
         {
             singleShootTimer = singleShootGap;
             return true;
@@ -148,6 +145,13 @@ public class RemoteAttackEnemy : enemy, IAttackAble
 
     public override bool shouldAttackEnd()
     {
-        return shoot <= 0;
+
+        if (shoot <= 0 && !isShooting)
+        {
+            shoot = shouldShoot;
+            return true;
+        }
+
+        return base.shouldAttackEnd();
     }
 }

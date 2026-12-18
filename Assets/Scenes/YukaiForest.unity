@@ -187477,7 +187477,7 @@ PrefabInstance:
     - target: {fileID: 1820731543433784231, guid: c698dae975ff8274b88b46477028434b, type: 3}
       propertyPath: lootTable
       value: 
-      objectReference: {fileID: 11400000, guid: 440aca48203741049bb48438d2d79b83, type: 2}
+      objectReference: {fileID: 11400000, guid: 4739612d9e9817c46af48fed314e750d, type: 2}
     - target: {fileID: 3870970449535393167, guid: c698dae975ff8274b88b46477028434b, type: 3}
       propertyPath: 'unlockOnFinish.Array.data[0]'
       value: 
@@ -187633,6 +187633,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2956323223893962923, guid: c05a64ab515d91e488ab9978d16d0461, type: 3}
+      propertyPath: lootTable
+      value: 
+      objectReference: {fileID: 11400000, guid: 4739612d9e9817c46af48fed314e750d, type: 2}
     - target: {fileID: 3338872569761320603, guid: c05a64ab515d91e488ab9978d16d0461, type: 3}
       propertyPath: m_Name
       value: teleportal

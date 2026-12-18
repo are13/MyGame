@@ -723,16 +723,18 @@ MonoBehaviour:
   cameraCache: {fileID: 0}
   selfRb: {fileID: 5758767866377916342}
   animator: {fileID: 2233824408397241659}
+  attackTimer: 0
   playerObject: {fileID: 0}
   grid: {fileID: 0}
   obstacles: {fileID: 0}
   ground: {fileID: 0}
   isAttackState: 0
-  lootTable: {fileID: 0}
+  lootTable: {fileID: 11400000, guid: d345c04772d0290448408eef6f0069b2, type: 2}
   searchTimer: 0
   searchGap: 0.5
   detectRange: 8
   loseRange: 100
+  pathFindGap: 0.5
   wanderGap: 3
   wanderRadius: 6
   wanderDuration: 5
@@ -749,6 +751,8 @@ MonoBehaviour:
   spawnHeight: 1.5
   walkCD: 2
   dirGap: 4
+  maxShoot: 5
+  minShoot: 2
   attackRange: 30
   walkTimer: 0
 --- !u!61 &7218220228661159990

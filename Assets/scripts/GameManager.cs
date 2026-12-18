@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
@@ -46,6 +47,8 @@ public class GameManager : MonoBehaviour
     public bool isFrozen;
     public bool isTranforming = false;
     // public Dictionary<GameObject,IAttackAble>
+
+    public GameObject over;
 
     void Awake()
     {
@@ -245,11 +248,14 @@ public class GameManager : MonoBehaviour
         transformScene("MainMenu", "");
         playerObj.starts(false);
         playerObj.gameObject.SetActive(false);
+        over.SetActive(false);
     }
 
     public void onPlayerDie()
     {
         shouldFrozen();
+        over.SetActive(true);
+
     }
 
     public void showPlayerInfo(bool isShow)
@@ -258,5 +264,13 @@ public class GameManager : MonoBehaviour
         playerInfo.SetActive(isShow);
         if(isShow) shouldFrozen();
         else shouldResume();
+    }
+
+    public void onPlayerRespawn()
+    {
+        
+        player.restart();
+        transformScene("KosuzuHome","p1");
+        over.SetActive(false);
     }
 }

@@ -387,6 +387,7 @@ public class Player : LivingEntity, IAttackAble
             // Destroy(gameObject);
             gameObject.SetActive(false);
             hasDie = true;
+            GameManager.manager.onPlayerDie();
         }
     }
 
@@ -431,7 +432,9 @@ public class Player : LivingEntity, IAttackAble
         currentHealth = maxHealth;
         setHealth(maxHealth);
         power.refill();
-        transform.position = Vector2.zero;
+        // transform.position = Vector2.zero;
+
+        storer.removeAll();
     }
 
     // public List<ItemStack> GetInventory()

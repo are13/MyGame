@@ -862,6 +862,7 @@ MonoBehaviour:
   searchGap: 0.5
   detectRange: 8
   loseRange: 12
+  pathFindGap: 0.5
   wanderGap: 3
   wanderRadius: 6
   wanderDuration: 5
@@ -1207,12 +1208,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3514387523525653865, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
       propertyPath: unlockOnFinish.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3514387523525653865, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
       propertyPath: 'unlockOnFinish.Array.data[0]'
       value: 
       objectReference: {fileID: 3709336550869108083}
+    - target: {fileID: 3514387523525653865, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
+      propertyPath: 'unlockOnFinish.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3709336550869108084}
     - target: {fileID: 4146436858038119607, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
       propertyPath: to
       value: CottageStreet
@@ -1265,6 +1270,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9200189588454516696, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
+      propertyPath: lootTable
+      value: 
+      objectReference: {fileID: 11400000, guid: 4739612d9e9817c46af48fed314e750d, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1273,6 +1282,11 @@ PrefabInstance:
 --- !u!1 &3709336550869108083 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3293930604330927769, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
+  m_PrefabInstance: {fileID: 3709336550869108082}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3709336550869108084 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2310250353783399513, guid: b1c40c7c3d024d748be6744f43313a51, type: 3}
   m_PrefabInstance: {fileID: 3709336550869108082}
   m_PrefabAsset: {fileID: 0}
 --- !u!1839735485 &3772681256522312855 stripped
