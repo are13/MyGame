@@ -13,6 +13,7 @@ public class Hecatia : RemoteAttackEnemy
     public Color[] ballColor;
     public float ballHeight = 10f;
     public float shootSpeed = 6;
+    public override bool hasAttackPoint => true;
     public override bool hasAttackAnimation => false;
     [SerializeField]
     float spawnTimer;
@@ -81,19 +82,19 @@ public class Hecatia : RemoteAttackEnemy
         if (shootBall == ball) shootBall = null;
     }
 
-    public override bool beginAttack()
+    public override float beginAttack()
     {
-//         Debug.Log(
-//     $"shootBall ID: {(shootBall != null ? shootBall.GetInstanceID() : -1)} | " +
-//     $"ball1 ID: {(ball1 != null ? ball1.GetInstanceID() : -1)} | " +
-//     $"ball2 ID: {(ball2 != null ? ball2.GetInstanceID() : -1)} | " +
-//     $"ball1 == ball2: {ball1 != null && ball2 != null && ball1 == ball2}"
-// );
+        //         Debug.Log(
+        //     $"shootBall ID: {(shootBall != null ? shootBall.GetInstanceID() : -1)} | " +
+        //     $"ball1 ID: {(ball1 != null ? ball1.GetInstanceID() : -1)} | " +
+        //     $"ball2 ID: {(ball2 != null ? ball2.GetInstanceID() : -1)} | " +
+        //     $"ball1 == ball2: {ball1 != null && ball2 != null && ball1 == ball2}"
+        // );
 
         if (shootBall != null)
         {
             Debug.LogWarning("beginAttack failed: shootBall is not null!");
-            return false;
+            return 0;
         }
 
         if (ball1 == null) shootBall = ball2;
@@ -102,7 +103,7 @@ public class Hecatia : RemoteAttackEnemy
         if (shootBall == null)
         {
             Debug.LogWarning("beginAttack failed: no available ball!");
-            return false;
+            return 0;
         }
 
         shootBall.setRevove(false);
@@ -114,7 +115,7 @@ public class Hecatia : RemoteAttackEnemy
 
         Debug.Log("beginAttack success!");
 
-        return true;
+        return attackWindup;
     }
 
     public void moveBall()
@@ -168,6 +169,17 @@ public class Hecatia : RemoteAttackEnemy
     //     }
     //     base.setAttacking();
     // }
+
+    public override bool attackPoint()
+    {
+
+        if (isRising)
+        {
+            moveBall();
+            return true;
+        }
+        else return false;
+    }
 
     public float getSpawnGap() => spawnGap;
     public void setSpawnGap(float newGap) => spawnGap = newGap;

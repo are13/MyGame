@@ -19,7 +19,6 @@ public class EnemyTrack : EnemyMoveState
         if (!enemyController.hasTarget)
         {
 
-            // Debug.Log("asdadadaaefefaf");
             stateMachine.changeState(EnemyStateTypes.IDLE);
             return;
         }
@@ -40,7 +39,10 @@ public class EnemyTrack : EnemyMoveState
                 return;
             }
         }
-        if (enemyController.canBeginAttack()) stateMachine.changeState(EnemyStateTypes.ATTACK_POINT);
+        if (enemyController.canBeginAttack())
+        {
+            stateMachine.changeState(enemyController.hasAttackPoint ? EnemyStateTypes.ATTACK_POINT : EnemyStateTypes.ATTACK);
+        }
     }
 
     public override void onExit()

@@ -12,11 +12,13 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     public float attackRange { set; get; }
 
     List<Vector3Int> path;
-    public float pathFindGap = 0.5f;
     public float arriveDistance = 0.1f;
     public float slashPosition;
-    public override bool hasAttackAnimation => false;
-    float pathFindTimer;
+    public override bool hasAttackAnimation => true;
+    public override bool hasAttackPoint => false;
+    public GameObject attackSlash;
+    public float slashTime = 0.15f;
+    float slashTimer;
 
     //walk directions
     static readonly int animWalkBack = Animator.StringToHash("walk_back");
@@ -27,12 +29,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
     public override void updatePath(float deltaTime)
     {
-        if (pathFindTimer > 0f)
-        {
-            pathFindTimer -= deltaTime;
-            return;
-        }
-        // searchTarget();
         if (player != null)
         {
             path = AStarPathFinder.find(grid.WorldToCell(transform.position), grid.WorldToCell(player.transform.position), ground, obstacles);
@@ -61,11 +57,9 @@ public class Goblin : enemy, IAttackAble, INearAttackable
 
         var relatedDir = (player.transform.position - transform.position).normalized;
 
-        // var degAngle = Mathf.Atan2(relatedDir.y, relatedDir.x) * Mathf.Rad2Deg;
         var spawnPos = transform.position + relatedDir * slashPosition;
-        GameManager.manager.gameObjPoolManager.swordSlashPool.GetSlash(spawnPos, Quaternion.Euler(0, 0, Maths.getAngleRelated(relatedDir)));
-
-        // animator.SetBool(attackPointAnime,false);
+        attackSlash.SetActive(true);
+        attackSlash.transform.SetPositionAndRotation(spawnPos, Quaternion.Euler(0, 0, Maths.getAngleRelated(relatedDir)));
     }
 
     public override void dealDamage()
@@ -113,7 +107,6 @@ public class Goblin : enemy, IAttackAble, INearAttackable
         return true;
     }
 
-    //********changed********* 移动动作沿用老名字 trackTarget（TRACK 状态每物理帧调），deltaTime 由状态机传进来
     public override void trackTarget(float deltaTime)
     {
         if (isAttackState) return;
@@ -196,6 +189,43 @@ public class Goblin : enemy, IAttackAble, INearAttackable
     public override void hurt(float damage)
     {
         base.hurt(damage);
+    }
+
+    public override bool canAttack()
+    {
+
+        if (attackTimer <= 0 && canBeginAttack())
+        {
+            attackTimer = attackCD;
+            return true;
+        }
+        else
+        {
+            attackTimer -= Time.deltaTime;
+            return false;
+        }
+    }
+
+    public override bool shouldAttackEnd()
+    {
+
+        if (slashTimer <= 0)
+        {
+            slashTimer = slashTime;
+            return true;
+        }
+        else
+        {
+            slashTimer -= Time.deltaTime;
+            return false;
+        }
+
+    }
+
+    public override void onAttackFinished()
+    {
+        base.onAttackFinished();
+        attackSlash.SetActive(false);
     }
 
 }

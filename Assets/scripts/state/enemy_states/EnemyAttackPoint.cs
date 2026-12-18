@@ -11,16 +11,16 @@ public class EnemyAttackPoint : EnemyStateBase
     //attackPoint -> attack
     public override void onEnter()
     {
-        if (enemyController.hasAttackAnimation)
-        {
-            enemyController.stopMove();
-            enemyController.playAnimation(enemyController.attackAnim, 0f);
-            stateMachine.changeState(EnemyStateTypes.ATTACK);
-        }
+        // if (enemyController.hasAttackAnimation)
+        // {
+        //     enemyController.stopMove();
+        //     enemyController.playAnimation(enemyController.attackAnim, 0f);
+        //     stateMachine.changeState(EnemyStateTypes.ATTACK);
+        // }
 
-        if(!enemyController.beginAttack()) stateMachine.changeState(EnemyStateTypes.IDLE);
+        // if(!enemyController.beginAttack()) stateMachine.changeState(EnemyStateTypes.IDLE);
 
-        timer = enemyController.attackWindup;
+        timer = enemyController.beginAttack();
     }
 
 
@@ -30,14 +30,20 @@ public class EnemyAttackPoint : EnemyStateBase
         timer -= deltaTime;
         if (timer > 0f) return;
 
-        if (enemyController is Hecatia hecatia)
+        // if (enemyController is Hecatia hecatia)
+        // {
+        //     if (hecatia.getIsRising())
+        //     {
+        //         hecatia.moveBall();
+        //         return;
+        //     }
+        // }
+
+        if (enemyController.attackPoint())
         {
-            if (hecatia.getIsRising())
-            {
-                hecatia.moveBall();
-                return;
-            }
+            return;
         }
+
 
         stateMachine.changeState(EnemyStateTypes.ATTACK);
     }

@@ -14,10 +14,15 @@ public abstract class enemy : LivingEntity
 
     public EnemyStateMachine stateMachine;
 
+    [Header("Find Target")]
     public float searchTimer;
     public float searchGap = 0.5f;
     public float detectRange = 8f;
     public float loseRange = 12f;
+
+    [Header("Track")]
+    public float pathFindGap = 0.5f;
+    protected float pathFindTimer;
 
     [Header("Wander")]
     public float wanderGap = 3f;
@@ -27,6 +32,12 @@ public abstract class enemy : LivingEntity
     public float wanderTimer;
 
     public bool isTargetDetected { get; private set; }
+
+    [Header("Attack")]
+    public virtual bool hasAttackAnimation => false;
+    public virtual bool hasAttackPoint => false;
+    public virtual float getAttackRange() => loseRange;
+
 
 
     protected static readonly int isWalking = Animator.StringToHash("isWalking");
@@ -138,14 +149,11 @@ public abstract class enemy : LivingEntity
     bool isReleased;
 
     //attack point
-    public virtual bool beginAttack()
+    public virtual float beginAttack()
     {
-        return !hasAttackAnimation;
+        return attackWindup;
     }
 
-    //attack
-    public virtual bool hasAttackAnimation => true;
-    public virtual float getAttackRange() => loseRange;
 
     public bool isTargetInAttackRange()
     {
@@ -171,7 +179,7 @@ public abstract class enemy : LivingEntity
             stateMachine.currentType != EnemyStateTypes.ATTACK) return;
 
         isAttackState = true;
-        if(!hasAttackAnimation) stateMachine.changeState(EnemyStateTypes.ATTACK);
+        // if(!hasAttackAnimation) stateMachine.changeState(EnemyStateTypes.ATTACK);
     }
 
     // animation use
@@ -293,7 +301,14 @@ public abstract class enemy : LivingEntity
     public virtual bool hasTarget => player != null && isTargetDetected;
 
     public virtual float getSearchInterval() => searchGap;
-    public virtual void updatePath(float deltaTime) { }
+    public virtual void updatePath(float deltaTime) {
+        
+        if (pathFindTimer > 0 || !hasTarget)
+        {
+            pathFindTimer -= Time.deltaTime;
+            return;
+        }
+    }
 
     public virtual void trackTarget(float deltaTime) { }
     public virtual bool beginWander() { return false; }
@@ -322,6 +337,23 @@ public abstract class enemy : LivingEntity
         stateMachine.changeState(EnemyStateTypes.IDLE, true);
         healthBarCs.init(maxHealth, currentHealth);
         healthBarCs.onSpawn();
+    }
+
+    public virtual bool attackPoint()
+    {
+        
+        return false;
+    }
+
+    public virtual bool canAttack()
+    {
+        return true;
+    }
+
+    public virtual bool shouldAttackEnd()
+    {
+        
+        return true;
     }
 }
 

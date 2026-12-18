@@ -33,7 +33,7 @@ public class RemoteAttackEnemy : enemy, IAttackAble
             default: return idleAnim;
         }
     }
-    protected bool isShooting = false;    
+    protected bool isShooting = false;
     [SerializeField]
     protected int shoot;
     protected float singleShootTimer;
@@ -56,15 +56,15 @@ public class RemoteAttackEnemy : enemy, IAttackAble
             var angle = Maths.getAngleFromTo(transform.position, player.transform.position);
             GameManager.manager.spawnBullet(bullet, transform.position, angle, this);
             shoot--;
-            singleShootTimer = singleShootGap;
+            // singleShootTimer = singleShootGap;
 
         }
-        else singleShootTimer -= Time.deltaTime;
+        // else singleShootTimer -= Time.deltaTime;
 
-        if (shoot <= 0)
-        {
-            endAttack();
-        }
+        // if (shoot <= 0)
+        // {
+        //     endAttack();
+        // }
     }
 
     protected override void Start()
@@ -131,7 +131,23 @@ public class RemoteAttackEnemy : enemy, IAttackAble
 
     public void attack(LivingEntity attacker, float damage)
     {
-        
+
         hurt(damage);
+    }
+
+    public override bool canAttack()
+    {
+
+        if (singleShootTimer <= 0)
+        {
+            singleShootTimer = singleShootGap;
+            return true;
+        }
+        else { singleShootTimer -= Time.deltaTime; return false; }
+    }
+
+    public override bool shouldAttackEnd()
+    {
+        return shoot <= 0;
     }
 }
