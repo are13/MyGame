@@ -570,7 +570,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7627544461419456147
 Transform:
   m_ObjectHideFlags: 0
@@ -722,7 +722,10 @@ MonoBehaviour:
   HEALTH_BAR_OFFSET: 0
   cameraCache: {fileID: 0}
   selfRb: {fileID: 5758767866377916342}
+  spriteRenderer: {fileID: 2123472936751496412}
   animator: {fileID: 2233824408397241659}
+  initColor: {r: 0, g: 0, b: 0, a: 0}
+  initScale: {x: 0, y: 0, z: 0}
   attackTimer: 0
   playerObject: {fileID: 0}
   grid: {fileID: 0}

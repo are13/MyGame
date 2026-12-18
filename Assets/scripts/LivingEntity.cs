@@ -19,7 +19,10 @@ public class LivingEntity : MonoBehaviour
     public float HEALTH_BAR_OFFSET;
     public Camera cameraCache;
     public Rigidbody2D selfRb;
+    public SpriteRenderer spriteRenderer;
     public Animator animator;
+    public Color initColor;
+    public Vector3 initScale;
 
 
     protected HealthBarUIController healthBarCs;
@@ -36,10 +39,14 @@ public class LivingEntity : MonoBehaviour
     {
         if (selfRb == null) selfRb = GetComponent<Rigidbody2D>();
         if (animator == null) animator = GetComponent<Animator>();
+
+        initColor = spriteRenderer.color;
+        initScale = transform.localScale;
     }
 
     protected virtual void Start()
     {
+
         currentHealth = maxHealth;
         cameraCache = Camera.main;
         if (doesHealthBarFollow) healthBar.transform.position = new Vector3(transform.position.x, transform.position.y + HEALTH_BAR_OFFSET, transform.position.z);
@@ -149,9 +156,17 @@ public class LivingEntity : MonoBehaviour
 
     public virtual void onSpawn(Vector3 position, float hp = -1, float maxHp = -1)
     {
-        selfRb.linearVelocity = Vector2.zero;
+        transform.localScale = initScale;
+        spriteRenderer.color = initColor;
 
         gameObject.SetActive(true);
+
+        if (animator != null)
+        {
+            animator.Rebind();
+            animator.Update(0f);
+        }
+
 
         isDie = false;
 
@@ -176,8 +191,8 @@ public class LivingEntity : MonoBehaviour
     public void onDespawn()
     {
 
-        // print("die");
-        transform.localScale = new Vector3(1,1,1);
+        transform.localScale = initScale;
+        spriteRenderer.color = initColor;
         gameObject.SetActive(false);
     }
 

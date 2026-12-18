@@ -414,7 +414,10 @@ MonoBehaviour:
   HEALTH_BAR_OFFSET: 0
   cameraCache: {fileID: 0}
   selfRb: {fileID: 3051542383206418358}
+  spriteRenderer: {fileID: 4237328687282074933}
   animator: {fileID: 4865362039341736330}
+  initColor: {r: 0, g: 0, b: 0, a: 0}
+  initScale: {x: 0, y: 0}
   attackTimer: 0
   playerObject: {fileID: 0}
   grid: {fileID: 0}

@@ -269,8 +269,9 @@ public class GameManager : MonoBehaviour
     public void onPlayerRespawn()
     {
         
-        player.restart();
+        playerObj.respawn();
         transformScene("KosuzuHome","p1");
         over.SetActive(false);
+        shouldResume();
     }
 }

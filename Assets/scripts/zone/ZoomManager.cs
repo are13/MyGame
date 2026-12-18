@@ -24,6 +24,7 @@ public class ZoneManager : MonoBehaviour
     public BoxCollider2D box;
     public GameObject[] scales;
     public float offset = 2.5f;
+    public BoxCollider2D spawnArea;
 
     [Header("Music")]
     public AudioLoadData battleMusic;
@@ -50,8 +51,8 @@ public class ZoneManager : MonoBehaviour
     {
 
         // left = total;
-        minP = ground.WorldToCell(box.bounds.min);
-        maxP = ground.WorldToCell(box.bounds.max);
+        minP = ground.WorldToCell(spawnArea.bounds.min);
+        maxP = ground.WorldToCell(spawnArea.bounds.max);
         startPoint = new List<Vector3> { new Vector2(0, -offset), new Vector2(offset, 0), new Vector2(0, offset), new Vector2(-offset, 0) };
 
         waveController = new WaveController(new List<WaveSpawnData>(waveDatas));

@@ -433,15 +433,12 @@ public class Player : LivingEntity, IAttackAble
         setHealth(maxHealth);
         power.refill();
         // transform.position = Vector2.zero;
+        transform.localScale = initScale;
+        spriteRenderer.color = initColor;
+        healthBar.SetActive(true);
 
         storer.removeAll();
     }
-
-    // public List<ItemStack> GetInventory()
-    // {
-
-    //     return inventory;
-    // }
 
     public ItemStack removeItemWithoutDestory(int idx)
     {
