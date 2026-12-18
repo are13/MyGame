@@ -125,15 +125,21 @@ public class Player : LivingEntity, IAttackAble
                 GameManager.manager.shouldResume();
                 interactingType = state.NONE;
             }
-            else if(interactingType == state.NONE)
+            else if (interactingType == state.NONE)
             {
                 GameManager.manager.shouldFrozen(true);
                 interactingType = state.SETTINGS;
-            }else if(interactingType == state.CONTAINER)
+            }
+            else if (interactingType == state.CONTAINER)
             {
                 GameManager.manager.containerManager.close();
                 interactingType = state.NONE;
             }
+        }
+
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+        {
+            GameManager.manager.showPlayerInfo(!GameManager.manager.isFrozen);
         }
     }
 
@@ -495,7 +501,7 @@ public class Player : LivingEntity, IAttackAble
     public float getCurrentPower => power.current;
     public Vector2 getAimDirection()
     {
-        
+
         var cam = playerObj.playerCam;
         if (cam == null || Mouse.current == null) return transform.right;
 

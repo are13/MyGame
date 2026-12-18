@@ -234,7 +234,6 @@ MonoBehaviour:
   maxHealth: 15
   hurtCD: 0.5
   attackCD: 1
-  dieAnimationTime: 1
   PreFab: 
   healthBar: {fileID: 2155223381740180519}
   doesHealthBarFollow: 1
@@ -242,14 +241,28 @@ MonoBehaviour:
   cameraCache: {fileID: 0}
   selfRb: {fileID: 4857028694055223401}
   animator: {fileID: 3711202635622745194}
+  attackTimer: 0
   playerObject: {fileID: 0}
   grid: {fileID: 0}
   obstacles: {fileID: 0}
   ground: {fileID: 0}
   isAttackState: 0
   lootTable: {fileID: 0}
-  <attackRange>k__BackingField: 0.6
+  searchTimer: 0
   searchGap: 0.3
+  detectRange: 8
+  loseRange: 12
+  wanderGap: 3
+  wanderRadius: 6
+  wanderDuration: 5
+  wanderSpeedScale: 0.6
+  wanderTimer: 0
+  attackWindup: 0.3
+  attackDuration: 0.6
+  hurtStateTime: 0.2
+  dieStateTime: 2
+  <attackRange>k__BackingField: 0.6
+  wanderTurnGap: 1.5
 --- !u!61 &1746590800994757640
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -514,6 +527,10 @@ PrefabInstance:
       propertyPath: entity
       value: 
       objectReference: {fileID: 5732274994670031450}
+    - target: {fileID: 4423121023232488464, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
+      propertyPath: smoothSpeed
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

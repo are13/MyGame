@@ -579,7 +579,7 @@ PrefabInstance:
       objectReference: {fileID: 6995903365309220123}
     - target: {fileID: 4423121023232488464, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: smoothSpeed
-      value: 10
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4548089065987604823, guid: ab28d8c27f83ec3489c3550d82762313, type: 3}
       propertyPath: m_Pivot.x

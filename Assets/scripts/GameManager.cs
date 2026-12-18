@@ -12,6 +12,12 @@ public class GameManager : MonoBehaviour
     public static GameManager manager;
     public int CELL_SIZE = 3;
 
+    public GameObject playerInfo;
+
+    [Header("Menu")]
+    public Button play;
+    public Button settings;
+
     [Header("Events")]
     public UnityEvent onGameFrozen;
     public UnityEvent onGameResume;
@@ -31,7 +37,7 @@ public class GameManager : MonoBehaviour
     public GameSettingsManager gameSettingsManager;
     public MusicManager musicManager;
 
-    public GameObject frozenUI;
+    // public GameObject frozenUI;
 
     [Header("Player Instance")]
     public PlayerObj playerObj;
@@ -70,23 +76,16 @@ public class GameManager : MonoBehaviour
     {
         onGameFrozen?.Invoke();
         musicManager.duck(0.5f);
-        frozenUI.SetActive(isShowFrozenUI);
+        if (isShowFrozenUI) gameSettingsManager.showFrame();
         isFrozen = true;
         print($"is frozen : {isFrozen}");
         StartCoroutine(Fade(0, 0.5f, true));
-
-        if (isShowFrozenUI)
-        {
-            // containerManager.close();
-            gameSettingsManager.showFrame();
-        }
     }
 
     public void shouldResume()
     {
         onGameResume?.Invoke();
         musicManager.unduck();
-        frozenUI.SetActive(false);
         isFrozen = false;
 
         StartCoroutine(Fade(0.5f, 0, true));
@@ -176,6 +175,14 @@ public class GameManager : MonoBehaviour
         }
         temp.a = to;
         fading.color = temp;
+
+        if(to <= 0.05f && SceneManager.GetActiveScene().name == "MainMenu") showMenuOpts(true);
+    }
+
+    void showMenuOpts(bool isShow)
+    {
+        play.gameObject.SetActive(isShow);
+        settings.gameObject.SetActive(isShow);
     }
 
     //the prefab is used for creating itemEntity and storing stack info.
@@ -222,6 +229,7 @@ public class GameManager : MonoBehaviour
     {
 
         transformScene("KosuzuHome", "p1", true);
+        showMenuOpts(false);
     }
 
     public void onSettings()
@@ -232,6 +240,9 @@ public class GameManager : MonoBehaviour
 
     public void onGameInQuit()
     {
+
+        gameSettingsManager.closeFrame();
+        transformScene("MainMenu", "");
         playerObj.starts(false);
         playerObj.gameObject.SetActive(false);
     }
@@ -239,5 +250,13 @@ public class GameManager : MonoBehaviour
     public void onPlayerDie()
     {
         shouldFrozen();
+    }
+
+    public void showPlayerInfo(bool isShow)
+    {
+        
+        playerInfo.SetActive(isShow);
+        if(isShow) shouldFrozen();
+        else shouldResume();
     }
 }

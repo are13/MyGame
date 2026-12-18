@@ -1234,6 +1234,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerObj
   player: {fileID: 3161900385744228789}
+  playerCam: {fileID: 0}
 --- !u!1 &4181017683373403664
 GameObject:
   m_ObjectHideFlags: 0
@@ -1813,11 +1814,14 @@ MonoBehaviour:
   maxHealth: 50
   hurtCD: 0.1
   attackCD: 0.5
-  dieAnimationTime: 1
   PreFab: 
   healthBar: {fileID: 802904449049612711}
   doesHealthBarFollow: 0
   HEALTH_BAR_OFFSET: 0
+  cameraCache: {fileID: 0}
+  selfRb: {fileID: 0}
+  animator: {fileID: 0}
+  attackTimer: 0
   chargeSpeed: 12
   onPlayerSelectingOptions:
     m_PersistentCalls:
@@ -1838,6 +1842,7 @@ MonoBehaviour:
   ground: {fileID: 0}
   obstacles: {fileID: 0}
   maxPower: 200
+  playerObj: {fileID: 0}
 --- !u!95 &4792658585636566727
 Animator:
   serializedVersion: 7
@@ -3795,7 +3800,7 @@ MonoBehaviour:
   text: {fileID: 2467826467377500779}
   entity: {fileID: 3161900385744228789}
   format: '{0}/{1}'
-  smoothSpeed: 0
+  smoothSpeed: 5
   smooth: 0
 --- !u!114 &6287355868423839647
 MonoBehaviour:
@@ -3910,11 +3915,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4250403559543332641, guid: 0a7cac0c31dc14c4d9f4bf12ce32fafe, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.241713
+      value: 25.021713
       objectReference: {fileID: 0}
     - target: {fileID: 4250403559543332641, guid: 0a7cac0c31dc14c4d9f4bf12ce32fafe, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -20.954178
+      value: -20.784178
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
