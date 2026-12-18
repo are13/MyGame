@@ -8,6 +8,7 @@ public class ChestPanel : ContainerPanel
     int containerSize;
     // public Transform containerLayout;
     List<Slot> slots;
+    // ItemStorer storer;
     
     public override void init(int size , ItemStorer itemStorer)
     {
@@ -24,6 +25,7 @@ public class ChestPanel : ContainerPanel
                 temp.idx = i;
                 temp.notifySelect = updateSelected;
                 temp.notifyClick = click;
+                temp.notifyOut = updateOut;
                 temp.bind(itemStorer,i);
                 slots.Add(temp);
             }
@@ -34,6 +36,11 @@ public class ChestPanel : ContainerPanel
 
         slots[old_selected].select(true);
 
+    }
+
+    public void updateOut(int idx)
+    {
+        
     }
 
     public void updateSelected(int idx)

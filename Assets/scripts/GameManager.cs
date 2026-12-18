@@ -37,6 +37,7 @@ public class GameManager : MonoBehaviour
     public GameObjPoolManager gameObjPoolManager;
     public GameSettingsManager gameSettingsManager;
     public MusicManager musicManager;
+    public GameItemInfoManager gameItemInfoManager;
 
     // public GameObject frozenUI;
 

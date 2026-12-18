@@ -331,7 +331,7 @@ TextureImporter:
         width: 33
         height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,7 +353,7 @@ TextureImporter:
         width: 16
         height: 34
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -362,6 +362,50 @@ TextureImporter:
       bones: []
       spriteID: 8ad2cfc7639b7294fb840a52747d87b2
       internalID: -762554494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 543
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db5a8bf8d6438640ab501d5e0f0c655
+      internalID: -843796884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: townInterior.ru-RU._13
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 833
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7e40a43cc02d047a3b00e1d2e50bf0
+      internalID: 1683832625
       vertices: []
       indices: 
       edges: []
@@ -384,6 +428,8 @@ TextureImporter:
       townInterior.ru-RU._1: -259454219470658600
       townInterior.ru-RU._10: -1640603190
       townInterior.ru-RU._11: -762554494
+      townInterior.ru-RU._12: -843796884
+      townInterior.ru-RU._13: 1683832625
       townInterior.ru-RU._2: -2096811508
       townInterior.ru-RU._3: -2110649834
       townInterior.ru-RU._4: -399659252

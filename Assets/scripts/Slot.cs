@@ -15,6 +15,7 @@ public class Slot : MonoBehaviour ,IPointerEnterHandler,IPointerExitHandler,IPoi
     public int idx;
     public Action<int> notifySelect;
     public Action<int> notifyClick;
+    public Action<int> notifyOut;
 
     public void select(bool isSelected)
     {
@@ -81,12 +82,14 @@ public class Slot : MonoBehaviour ,IPointerEnterHandler,IPointerExitHandler,IPoi
         
         // print("entered");
         notifySelect?.Invoke(idx);
+        GameManager.manager.gameItemInfoManager.showItemInfo(itemStorer.getItem(idx));
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
         
-
+        notifyOut?.Invoke(idx);
+        GameManager.manager.gameItemInfoManager.closeItemInfo();
     }
 
     public void OnPointerClick(PointerEventData eventData)
