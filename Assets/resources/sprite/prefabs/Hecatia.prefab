@@ -631,7 +631,7 @@ MonoBehaviour:
   wanderSpeedScale: 0.6
   wanderTimer: 0
   attackWindup: 0.3
-  attackDuration: 0.6
+  attackDuration: 30
   hurtStateTime: 0.2
   dieStateTime: 2
   bullet: {fileID: 2822561250973233723, guid: 98297bae0231d1c4582f14a41aa62b24, type: 3}

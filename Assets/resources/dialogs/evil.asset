@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22d3d3a502ad864fbf26c4486b3471a, type: 3}
+  m_Name: evil
+  m_EditorClassIdentifier: Assembly-CSharp::DialogContent
+  start:
+    rid: 9107529002567598198
+  dialogs:
+  - rid: 9107529002567598198
+  - rid: 9107529002567598199
+  - rid: 9107529002567598200
+  - rid: 9107529002567598201
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 9107529002567598198
+      type: {class: DialogText, ns: , asm: Assembly-CSharp}
+      data:
+        id: 0c43efb8-59b6-4a88-bfff-673118cfbfee
+        next:
+          rid: 9107529002567598199
+        position: {x: 148, y: 173.60002}
+        speaker: Unknown Evil
+        text: Ahead is horrible Hecatia's home , be careful.
+    - rid: 9107529002567598199
+      type: {class: DialogText, ns: , asm: Assembly-CSharp}
+      data:
+        id: 7dfd0f8b-154f-4662-939b-2fdc2aab27eb
+        next:
+          rid: 9107529002567598200
+        position: {x: 660.8, y: 164.00002}
+        speaker: Unknown Evil
+        text: Here are some extra power.
+    - rid: 9107529002567598200
+      type: {class: ActionNode, ns: , asm: Assembly-CSharp}
+      data:
+        id: 65bdf5b5-40ab-4534-8c03-42ab89b7a212
+        next:
+          rid: 9107529002567598201
+        position: {x: 841.6, y: 463.2}
+        actions:
+        - rid: 9107529002567598203
+    - rid: 9107529002567598201
+      type: {class: EndNode, ns: , asm: Assembly-CSharp}
+      data:
+        id: 52a67ccf-0310-406e-b293-695d1af857ca
+        next:
+          rid: -2
+        position: {x: 1145.814, y: 420.02603}
+    - rid: 9107529002567598203
+      type: {class: GivePowerAction, ns: , asm: Assembly-CSharp}
+      data:
+        amount: 50

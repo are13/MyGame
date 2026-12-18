@@ -14,13 +14,15 @@ public class DialogManager : MonoBehaviour
     public UnityEvent onDialogStart;
     public UnityEvent onDialogEnd;
     public List<GameObject> gameObjectsToDisable;
+    public GameObject dialogUI;
     DialogNode currentNode;
     public void startDialog(DialogContent content, String speaker)
     {
 
 
         currentNode = content.start;
-        gameObjectsToDisable.ForEach(v => v.SetActive(true));
+        // gameObjectsToDisable.ForEach(v => v.SetActive(true));
+        dialogUI.SetActive(true);
         onDialogStart?.Invoke();
         GameManager.manager.shouldFrozen(false);
         updateNext();
@@ -82,6 +84,7 @@ public class DialogManager : MonoBehaviour
     public void resetBgs()
     {
 
-        gameObjectsToDisable.ForEach(v => v.SetActive(false));
+        // gameObjectsToDisable.ForEach(v => v.SetActive(false));
+        dialogUI.SetActive(false);
     }
 }

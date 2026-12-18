@@ -140,7 +140,7 @@ public abstract class enemy : LivingEntity
 
     [Header("Attack Timing (fallback)")]
     public float attackWindup = 0.3f;
-    public float attackDuration = 0.6f;
+    public float attackDuration = 30f;
 
     [Header("Hurt / Die Timing (fallback)")]
     public float hurtStateTime = 0.2f;

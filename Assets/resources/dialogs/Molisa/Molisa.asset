@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Molisa
   m_EditorClassIdentifier: Assembly-CSharp::DialogContent
   start:
-    rid: 2999462676692467783
+    rid: 9107529002567598191
   dialogs:
   - rid: 2999462676692467783
   - rid: 2999462676692467784

@@ -73,16 +73,15 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     {
         if (isAttackState) return;
         base.setAttacking();
+        shoot = shouldShoot;
     }
 
     public override void onAttackFinished()
     {
-        if (shoot > 0)
-        {
-            return;
-        }
         base.onAttackFinished();
         isShooting = false;
+        attackTimer = attackCD;
+
     }
 
     public override void trackTarget(float deltaTime)
@@ -138,10 +137,9 @@ public class RemoteAttackEnemy : enemy, IAttackAble
     public override bool shouldAttackEnd()
     {
 
-        if (shoot <= 0 && !isShooting)
+        if (shoot <= 0)
         {
-            shoot = shouldShoot;
-            attackTimer = attackCD;
+            // shoot = shouldShoot;
             return base.shouldAttackEnd();
         }
 

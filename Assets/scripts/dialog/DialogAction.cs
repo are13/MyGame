@@ -43,3 +43,14 @@ public class DropItemAction : DialogAction
         
     }
 }
+
+[Serializable]
+public class GivePowerAction : DialogAction
+{
+    
+    public float amount;
+    public override void execute(Player player, GameObject gameObject = null)
+    {
+        player.power.restore(amount);
+    }
+}
