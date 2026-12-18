@@ -5,28 +5,40 @@ public class EnemyAttack : EnemyStateBase
 
     float timer;
 
-    public EnemyAttack(enemy enemy) : base(enemy){}
-    
+    public EnemyAttack(enemy enemy) : base(enemy) { }
+
     public override void onEnter()
     {
-        if (!enemyController.hasAttackAnimation)
-        {
-            enemyController.dealDamage();
-            timer = 0.05f;
-            return;
-        }
+        // if (!enemyController.hasAttackAnimation)
+        // {
+        //     // enemyController.dealDamage();
+        //     // timer = 0.05f;
+        //     // stateMachine.changeState(EnemyStateTypes.IDLE);
+        //     // return;
 
-        timer = enemyController.attackDuration;
+
+        // }
+
+        // timer = tim
+        timer = enemyController.hasAttackAnimation ? enemyController.attackDuration : 0;
     }
 
     //attack -> track/idle
     public override void onFixedUpdate(float deltaTime)
     {
-        timer -= deltaTime;
-        if (timer > 0f) return;
+        if (enemyController.canAttack())
+        {
+            enemyController.playAnimation(enemyController.attackAnim);
+            enemyController.setAttacking();
+            enemyController.dealDamage();
+        }
 
-        enemyController.updateTrackDetection();
-        stateMachine.changeState(enemyController.hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
+
+        if (enemyController.shouldAttackEnd() || timer <= 0)
+            stateMachine.changeState(enemyController.hasTarget ? EnemyStateTypes.TRACK : EnemyStateTypes.IDLE);
+
+
+        timer -= deltaTime;
     }
 
     public override void onExit()

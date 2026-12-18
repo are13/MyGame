@@ -143,4 +143,14 @@ public class ItemStorer
 
         return stack.amount <= 0;
     }
+
+    public void removeAll()
+    {
+
+        for (int i = content.Count - 1; i > 0; i--)
+        {
+            content[i] = null;
+            notify(i);
+        }
+    }
 }

@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
@@ -11,6 +12,12 @@ public class GameManager : MonoBehaviour
 
     public static GameManager manager;
     public int CELL_SIZE = 3;
+
+    public GameObject playerInfo;
+
+    [Header("Menu")]
+    public Button play;
+    public Button settings;
 
     [Header("Events")]
     public UnityEvent onGameFrozen;
@@ -31,7 +38,7 @@ public class GameManager : MonoBehaviour
     public GameSettingsManager gameSettingsManager;
     public MusicManager musicManager;
 
-    public GameObject frozenUI;
+    // public GameObject frozenUI;
 
     [Header("Player Instance")]
     public PlayerObj playerObj;
@@ -40,6 +47,8 @@ public class GameManager : MonoBehaviour
     public bool isFrozen;
     public bool isTranforming = false;
     // public Dictionary<GameObject,IAttackAble>
+
+    public GameObject over;
 
     void Awake()
     {
@@ -70,23 +79,16 @@ public class GameManager : MonoBehaviour
     {
         onGameFrozen?.Invoke();
         musicManager.duck(0.5f);
-        frozenUI.SetActive(isShowFrozenUI);
+        if (isShowFrozenUI) gameSettingsManager.showFrame();
         isFrozen = true;
         print($"is frozen : {isFrozen}");
         StartCoroutine(Fade(0, 0.5f, true));
-
-        if (isShowFrozenUI)
-        {
-            // containerManager.close();
-            gameSettingsManager.showFrame();
-        }
     }
 
     public void shouldResume()
     {
         onGameResume?.Invoke();
         musicManager.unduck();
-        frozenUI.SetActive(false);
         isFrozen = false;
 
         StartCoroutine(Fade(0.5f, 0, true));
@@ -148,12 +150,12 @@ public class GameManager : MonoBehaviour
         }
         gameSaveManager.loadingScene(name);
 
-        yield return StartCoroutine(Fade(1f, 0f));
-        if(isFirstIn)
+        if (isFirstIn)
         {
             playerObj.gameObject.SetActive(true);
             playerObj.starts(true);
         }
+        yield return StartCoroutine(Fade(1f, 0f));
         isTranforming = false;
     }
 
@@ -176,6 +178,14 @@ public class GameManager : MonoBehaviour
         }
         temp.a = to;
         fading.color = temp;
+
+        if(to <= 0.05f && SceneManager.GetActiveScene().name == "MainMenu") showMenuOpts(true);
+    }
+
+    void showMenuOpts(bool isShow)
+    {
+        play.gameObject.SetActive(isShow);
+        settings.gameObject.SetActive(isShow);
     }
 
     //the prefab is used for creating itemEntity and storing stack info.
@@ -211,16 +221,18 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public SpellCardBullet spawnSpellCardBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed, float damage, float lifeTime = -1f)
+    public Bullet spawnBullet(GameObject prefab, Vector3 position, float angle, LivingEntity owner, float speed = -1, float damage = -1, float lifeTime = -1f)
     {
 
-        return gameObjPoolManager.spellCardBulletPool.get(prefab, position, angle, owner, speed, damage, lifeTime);
+
+        return gameObjPoolManager.spawnBullet(prefab, position, angle, owner, speed, damage, lifeTime);
     }
 
     public void onGamePlay()
     {
 
         transformScene("KosuzuHome", "p1", true);
+        showMenuOpts(false);
     }
 
     public void onSettings()
@@ -231,7 +243,34 @@ public class GameManager : MonoBehaviour
 
     public void onGameInQuit()
     {
+
+        gameSettingsManager.closeFrame();
+        transformScene("MainMenu", "");
         playerObj.starts(false);
         playerObj.gameObject.SetActive(false);
+        over.SetActive(false);
+    }
+
+    public void onPlayerDie()
+    {
+        shouldFrozen();
+        over.SetActive(true);
+
+    }
+
+    public void showPlayerInfo(bool isShow)
+    {
+        
+        playerInfo.SetActive(isShow);
+        if(isShow) shouldFrozen();
+        else shouldResume();
+    }
+
+    public void onPlayerRespawn()
+    {
+        
+        player.restart();
+        transformScene("KosuzuHome","p1");
+        over.SetActive(false);
     }
 }

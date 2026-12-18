@@ -7,13 +7,11 @@ public class Fly : enemy, IAttackAble, INearAttackable
 
     [field: SerializeField]
     public float attackRange { set; get; } = 1.5f;
-    // public Rigidbody2D visionRb;
-
-    //********changed********* searchGap / searchTimer 都在 enemy 基类了（prefab 里配的 searchGap: 0.3 会直接作用到基类字段）
-
-    //********changed********* Fly 控制器里没有 idle，待机/移动都播 fly
     static readonly int animFly = Animator.StringToHash("fly");
     public override int idleAnim => animFly;
+
+    public override bool hasAttackPoint => false;
+    public override bool hasAttackAnimation => false;
 
     protected override void Start()
     {
@@ -21,8 +19,6 @@ public class Fly : enemy, IAttackAble, INearAttackable
         // visionRb.transform.position = transform.position;
     }
 
-    //********changed********* 原来 Update 里的 searchTimer + trackTarget，现在由 IDLE / TRACK 状态驱动
-    //********changed********* 原来 trackTarget()，现在改成状态机调用的移动动作（每物理帧一次，比原来 0.3s 一次更顺）
 
     protected override void lateUpdateLogic()
     {
@@ -54,13 +50,8 @@ public class Fly : enemy, IAttackAble, INearAttackable
         }
     }
 
-    //********changed********* 攻击距离交给状态机判（原来写在 moveToTarget 里）
     public override float getAttackRange() => attackRange;
 
-    //********changed********* Fly 没有攻击动画：前摇/命中合并，伤害在 ATTACK.onEnter 里直接结算
-    public override bool hasAttackAnimation => false;
-
-    //********changed********* 原来的 beginAttack()（范围判定 + 伤害），改成"伤害判定"动作
     public override void dealDamage()
     {
         var livingEnetities = Physics2D.OverlapCircleAll(transform.position, attackRange);
@@ -75,7 +66,6 @@ public class Fly : enemy, IAttackAble, INearAttackable
         }
     }
 
-    //********changed********* 移动动作沿用老名字 trackTarget（TRACK 状态每物理帧调）
     public override void trackTarget(float deltaTime)
     {
         if (attackTimer > 0 || player == null) return;

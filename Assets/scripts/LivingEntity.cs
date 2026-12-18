@@ -26,6 +26,7 @@ public class LivingEntity : MonoBehaviour
     protected IObjectPool<LivingEntity> ownPool;
     protected float currentHealth;
     protected float HurtTimer;
+    [SerializeField]
     protected float attackTimer;
     protected bool isDie = false;
 
@@ -80,12 +81,11 @@ public class LivingEntity : MonoBehaviour
     {
 
         if (GameManager.manager.isFrozen) return;
-        if (!GameManager.manager.isFrozen)
-        {
 
-            HurtTimer -= Time.deltaTime;
-            attackTimer -= Time.deltaTime;
-        }
+        // print(HurtTimer);
+        HurtTimer -= Time.deltaTime;
+        attackTimer -= Time.deltaTime;
+
 
         // if(isDie) afterDie();
     }
@@ -141,7 +141,7 @@ public class LivingEntity : MonoBehaviour
 
     public virtual void setMaxHealth(float maxHealth)
     {
-        
+
         this.maxHealth = maxHealth;
     }
 
@@ -177,6 +177,7 @@ public class LivingEntity : MonoBehaviour
     {
 
         // print("die");
+        transform.localScale = new Vector3(1,1,1);
         gameObject.SetActive(false);
     }
 

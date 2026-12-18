@@ -21,23 +21,34 @@ public class EnemyIdle : EnemyStateBase
     public override void onFixedUpdate(float deltaTime)
     {
 
-        // enemyController.searchTarget();
-        if (enemyController.hasTarget)
-        {
-            stateMachine.changeState(EnemyStateTypes.TRACK);
-            return;
-        }
-
         enemyController.searchTimer -= deltaTime;
         if (enemyController.searchTimer <= 0f)
         {
             enemyController.searchTimer = enemyController.getSearchInterval();
             enemyController.searchTarget();
         }
+        
+        if (enemyController.hasTarget)
+        {
+            stateMachine.changeState(EnemyStateTypes.TRACK);
+            return;
+        }
+        if (enemyController is Hecatia hecatia)
+        {
+            if (hecatia.canSpawn())
+            {
+                stateMachine.changeState(EnemyStateTypes.SPAWN_BALL);
+                return;
+            }
+        }
+
+
+
 
         // idleTimer -= deltaTime;
         enemyController.wanderTimer -= deltaTime;
         if (enemyController.wanderTimer <= 0f) stateMachine.changeState(EnemyStateTypes.WANDER);
+
     }
 
     public override void onUpdate(float deltaTime)

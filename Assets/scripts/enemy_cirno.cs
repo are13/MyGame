@@ -7,6 +7,8 @@ public class enemy_cirno : enemy, IAttackAble
     public float spawnHeight = 1.5f;
     public float walkCD = 2f;
     public float dirGap = 10;
+    public int maxShoot = 5;
+    public int minShoot = 2;
 
     public float attackRange = 30f;
 
@@ -67,6 +69,8 @@ public class enemy_cirno : enemy, IAttackAble
 
     public override void dealDamage()
     {
+
+        base.dealDamage();
         if (player != null && isReleasingIce == null && currentHealth > 0)
         {
 

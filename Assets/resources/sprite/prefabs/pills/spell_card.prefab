@@ -13,9 +13,9 @@ GameObject:
   - component: {fileID: 3211460659454680702}
   - component: {fileID: 7469194348764520877}
   - component: {fileID: -1997589649982009566}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: spell_card
-  m_TagString: item
+  m_TagString: pill
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -151,7 +151,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -179,4 +179,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe3097f1a2044e94b9a613b20642cd1d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpellCardBullet
+  pillPrefab: {fileID: 3951123672961828238}
+  owner: {fileID: 0}
+  speed: 5
+  baseDamage: 1.5
   lifeTime: 2.5
+  rb: {fileID: 3211460659454680702}

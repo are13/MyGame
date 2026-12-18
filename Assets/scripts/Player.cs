@@ -31,8 +31,8 @@ public class Player : LivingEntity, IAttackAble
     public Tilemap ground;
     public Tilemap obstacles;
     public float maxPower = 200;
-    //********changed********* 能量系统接入：当前值/消耗/回复都在 PowerSystem 里，Player 只负责驱动和转发
     public PowerSystem power = new PowerSystem();
+    public PlayerObj playerObj;
     // List<ItemStack> inventory;
     List<IInteractable> nearBy;
     int idxSelected = 0;
@@ -125,15 +125,21 @@ public class Player : LivingEntity, IAttackAble
                 GameManager.manager.shouldResume();
                 interactingType = state.NONE;
             }
-            else if(interactingType == state.NONE)
+            else if (interactingType == state.NONE)
             {
                 GameManager.manager.shouldFrozen(true);
                 interactingType = state.SETTINGS;
-            }else if(interactingType == state.CONTAINER)
+            }
+            else if (interactingType == state.CONTAINER)
             {
                 GameManager.manager.containerManager.close();
                 interactingType = state.NONE;
             }
+        }
+
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+        {
+            GameManager.manager.showPlayerInfo(!GameManager.manager.isFrozen);
         }
     }
 
@@ -370,8 +376,6 @@ public class Player : LivingEntity, IAttackAble
 
         // print(_damage);
         if (isImmune) return;
-
-        //********changed********* 只有真的掉血才播受击（无敌帧 / 已经死了的时候 base.hurt 会 early-return）
         float before = currentHealth;
         base.hurt(_damage);
 
@@ -383,6 +387,7 @@ public class Player : LivingEntity, IAttackAble
             // Destroy(gameObject);
             gameObject.SetActive(false);
             hasDie = true;
+            GameManager.manager.onPlayerDie();
         }
     }
 
@@ -427,7 +432,9 @@ public class Player : LivingEntity, IAttackAble
         currentHealth = maxHealth;
         setHealth(maxHealth);
         power.refill();
-        transform.position = Vector2.zero;
+        // transform.position = Vector2.zero;
+
+        storer.removeAll();
     }
 
     // public List<ItemStack> GetInventory()
@@ -497,7 +504,8 @@ public class Player : LivingEntity, IAttackAble
     public float getCurrentPower => power.current;
     public Vector2 getAimDirection()
     {
-        var cam = Camera.main;
+
+        var cam = playerObj.playerCam;
         if (cam == null || Mouse.current == null) return transform.right;
 
         var mouseWorld = (Vector2)cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());

@@ -5,22 +5,23 @@ using UnityEngine.InputSystem;
 
 public class PlayerObj : MonoBehaviour
 {
-    
+
     public static PlayerObj Instance;
     public Player player;
     public Camera playerCam;
 
     void Awake()
     {
-        
-        if(Instance == null)
+
+        if (Instance == null)
         {
-            
+
             Instance = this;
             DontDestroyOnLoad(gameObject);
-        }else if(Instance != this)
+        }
+        else if (Instance != this)
         {
-            
+
             Destroy(this.gameObject);
             return;
         }
@@ -28,21 +29,18 @@ public class PlayerObj : MonoBehaviour
         gameObject.SetActive(false);
     }
 
-    void Update()
+    public void respawn()
     {
-        
-        if(player.hasDie && Keyboard.current.rKey.wasPressedThisFrame)
-        {
-            
-            player.gameObject.SetActive(true);
-            player.titleInfo.endShow();
-            player.restart();
-        }
+
+
+        player.gameObject.SetActive(true);
+        player.restart();
+
     }
 
     public void starts(bool b)
     {
-        
+
         player.gameObject.SetActive(b);
         playerCam.transform.parent.gameObject.SetActive(b);
     }
